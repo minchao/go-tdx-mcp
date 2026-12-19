@@ -1,0 +1,28 @@
+[
+ {
+  "StationUID": "THSR-1000",
+  "StationID": "1000",
+  "StationCode": "TPE",
+  "StationName": {
+   "Zh_tw": "台北",
+   "En": "Taipei"
+  },
+  "StationAddress": "a",
+  "OperatorID": "THSR",
+  "UpdateTime": "x",
+  "VersionID": 1
+ },
+ {
+  "StationUID": "THSR-1040",
+  "StationID": "1040",
+  "StationCode": "TAC",
+  "StationName": {
+   "Zh_tw": "台中",
+   "En": "Taichung"
+  },
+  "StationAddress": "a",
+  "OperatorID": "THSR",
+  "UpdateTime": "x",
+  "VersionID": 1
+ }
+]

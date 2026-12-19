@@ -1,0 +1,1557 @@
+{
+ "value": [
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "臺灣的公路系統完善，再加上地形優勢，騎著自行車時還可邊欣賞沿路壯闊美景，在臺灣單車環島是最方便又享受的旅遊行程！「臺灣自行車節」系列活動就是以自行車旅遊活動，結合了各縣市的觀光與交通資源力量，呈現出多元與在地的文化旅遊特色。在好山好水的陪伴下，吸引全世界自行車愛好者都能來朝聖，提供國內外遊客們多樣豐富休憩旅遊體驗。    國際自由車環台公路大賽「浪漫台三線站    2026台灣自行車旅遊節亮點品牌活動資訊",
+   "EndDateTime": "2027-12-31T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081977",
+   "EventName": "2027 臺灣自行車旅遊節",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2025臺灣KOM太平洋經典賽-海岸騎乘挑戰",
+     "URL": "https://www.taiwan.net.tw/att/event/b10127c3-1ab9-496b-b569-5fc41fe6c36a.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03534,
+   "PositionLon": 121.4765,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "2026年活動地點尚未確定",
+    "Town": "松山區",
+    "TownCode": "63000010",
+    "ZipCode": "105"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-09-01T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://taiwanbike.tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "臺北馬拉松自西元1986年首次舉辦，為臺北市年度重要國際運動賽事，融合城市觀光，納入臺北各大特色地標。活動並取得國際馬拉松總會賽道認證及世界田徑總會菁英標籤認證，為臺灣第一個取得標籤認證的「市區馬拉松」賽事，每年吸引國內外許多菁英好手齊聚。",
+   "EndDateTime": "2027-12-19T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081990",
+   "EventName": "2027 臺北馬拉松",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "臺北馬拉松正式開跑！選手們從起點線蜂湧而出！",
+     "URL": "https://www.taiwan.net.tw/att/event/d33e38e7-f5a1-409a-af49-2b0e42814c08.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03792,
+   "PositionLon": 121.5631,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "臺北市市民廣場",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-12-19T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.taipeicitymarathon.com/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "ART TAIPEI 台北國際藝術博覽會，每年透過邀請海內外畫廊的參展，帶來許多國際藝壇的重要作品，增進海內外藝術交流，並且推廣藝術生活和全民收藏。ART TAIPEI 台北國際藝術博覽會已是各畫廊和亞洲地區重要收藏家、畫廊、媒體互動的重要管道。有鑑於此，畫廊協會將會抱持著對藝術熱愛的精神，持續為臺灣藝術產業努力，不僅提供藝術家與藝術市場創造平台，更協助亞洲畫廊與國際畫廊多元交流。",
+   "EndDateTime": "2027-11-02T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081982",
+   "EventName": "2027 Art Taipei 台北國際藝術博覽會",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "台北國際藝術博覽會展場景色",
+     "URL": "https://www.taiwan.net.tw/att/event/c0e9f650-b9ff-4502-9f7a-09eed8244c2d.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03316,
+   "PositionLon": 121.5623,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "台北世界貿易中心展覽一館",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-10-30T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://2026.art-taipei.com/taipei/tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "為扶植時尚產業創新發展及提升我國時尚產業國際能見度與形象，自西元2018年起開始辦理，迄今辦理9屆，定位成為亞洲四大時裝週(東京、首爾、上海、臺北)之一。",
+   "EndDateTime": "2027-10-18T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081964",
+   "EventName": "2027 臺北時裝週",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2025 臺北時裝週 AW25 主視覺形象照",
+     "URL": "https://www.taiwan.net.tw/att/event/4e074398-68c7-4bba-b017-f79c20d9f420.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03931,
+   "PositionLon": 121.5389,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "空總臺灣當代文化實驗場",
+    "Town": "大安區",
+    "TownCode": "63000030",
+    "ZipCode": "106"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-03-25T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.facebook.com/tpefashionweek/?locale=zh_TW"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "透過導入「共學」與「共創」機制，連結返鄉青年與在地居民，共同發掘、詮釋並展現臺三線上豐富的文化內涵，期望藉由藝術季的舉辦，活化在地文化及提升在地居民的參與意識與自主性，為臺三線的未來發展注入創新活力，並成為臺灣地方創生與文化藝術結合的典範。",
+   "EndDateTime": "2027-10-01T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081906",
+   "EventName": "2027第3屆臺三線藝術季：共創客庄新藝徑",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "浪漫台三線站於新竹縣枋寮褒忠亭義民廟開賽",
+     "URL": "https://www.taiwan.net.tw/att/event/947e8250-fa9f-4145-ba40-2316d720b8e4.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03179,
+   "PositionLon": 121.5612,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "臺北地區",
+    "Town": "中正區",
+    "TownCode": "63000050",
+    "ZipCode": "100"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-09-01T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": ""
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "2024年首次試辦「潮臺北TRENDY TAIPEI」，整合公私部門資源，吸引民間共同響應參與，將演唱會經濟、產業趨勢及城市行動結合，2025年為第一屆，跨界整合將城市的文化潮流及底蘊拓展到世界，期許讓臺北成為潮流策源地及製造機。",
+   "EndDateTime": "2027-09-06T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_082108",
+   "EventName": "2027潮臺北TRENDY TAIPEI",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "JAM JAM ASIA 亞洲音樂節",
+     "URL": "https://www.taiwan.net.tw/att/event/3ac95b25-c1ad-4142-a90c-584fcf8515b9.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.05295,
+   "PositionLon": 121.599,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "臺北流行音樂中心",
+    "Town": "南港區",
+    "TownCode": "63000090",
+    "ZipCode": "115"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-08-22T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": ""
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "大稻埕夏日節在延平河濱公園(大稻埕碼頭)舉行，活動搭配水岸燈飾、精彩煙火秀、美食、音樂演出等，並與在地商圈業者合作推出專屬優惠活動，打造全臺最具代表性的夏季活動，邀請國內外旅客來臺北體驗臺北舊城風華及河岸風情。",
+   "EndDateTime": "2027-08-15T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_082102",
+   "EventName": "2027大稻埕夏日節",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "大稻埕夏日節主題煙火秀",
+     "URL": "https://www.taiwan.net.tw/att/event/c7d82c76-5176-42f3-9691-4241cf366517.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.0555,
+   "PositionLon": 121.5063,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "大稻埕河濱公園",
+    "Town": "大同區",
+    "TownCode": "63000060",
+    "ZipCode": "103"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-07-25T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": ""
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "臺灣文化創意博覽會自99年起首辦，以策展呈現當代文化趨勢，以商展打造文創商品與圖像授權交易平臺，經過逾10年的耕耘，已為臺灣最具規模的國際性文創展會。",
+   "EndDateTime": "2027-08-12T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_082106",
+   "EventName": "2027臺灣文化創意博覽會",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "主題展區",
+     "URL": "https://www.taiwan.net.tw/att/event/7248fec6-0a0e-47e1-bd15-ef3bfd0ba627.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.05682,
+   "PositionLon": 121.6181,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "南港展覽館1館",
+    "Town": "南港區",
+    "TownCode": "63000090",
+    "ZipCode": "115"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-08-06T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": ""
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "台灣美食展以食藝文化結合名廚料理、各地特產食材結合成在地美食，風格愈來愈多樣，除了色香味美的菜色，也有動態十足的廚藝競賽，遠從各國慕名參賽的名廚，讓美食展更國際化。",
+   "EndDateTime": "2027-08-02T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081974",
+   "EventName": "2027 台灣美食展",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "「客家品味緒」推動客家飲食文化，以更親近現代之大眾飲食風尚",
+     "URL": "https://www.taiwan.net.tw/att/event/427d6e56-6af2-49d4-aeea-25f07a2cca74.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03316,
+   "PositionLon": 121.5623,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "台北世界貿易中心展覽一館",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-07-30T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.tcetva.tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "以各種不同主題，帶領民眾進入閱讀的領域。並由各國輪流擔任書展主題國，並邀請各國出版社參加書展，使不同文化在書展會場中交流互動。每年均吸引來自超過30餘國、300家以上國內外出版社參展，50餘萬人次參觀，促進國內外出版、文化交流。",
+   "EndDateTime": "2027-02-21T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081957",
+   "EventName": "2027 台北國際書展",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2025 台北國際書展吸引超過 57 萬人次參觀",
+     "URL": "https://www.taiwan.net.tw/att/event/62603b1f-c189-48db-a0bf-2c0c3158c18a.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03316,
+   "PositionLon": 121.5623,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "台北世界貿易中心展覽一館",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2027-02-16T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.tibe.org.tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "於臺北市政府前市民廣場舉辦大型展演活動，邀請國內外知名藝人及表演團體輪番表演，並搭配101新年大秀，與全世界民眾一起倒數迎向新年。",
+   "EndDateTime": "2027-01-01T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081802",
+   "EventName": "2027臺北最HIGH新年城-跨年晚會",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "跨年晚會每年皆吸引許多民眾參與並拍攝台北101煙火",
+     "URL": "https://www.taiwan.net.tw/att/event/90ec97bc-2be3-4da8-8770-c2adedea5860.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03792,
+   "PositionLon": 121.5631,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "臺北市市民廣場",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-12-31T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.travel.taipei/zh-tw/event-calendar/details/66403"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "臺灣的公路系統完善，再加上地形優勢，騎著自行車時還可邊欣賞沿路壯闊美景，在臺灣單車環島是最方便又享受的旅遊行程！「臺灣自行車節」系列活動就是以自行車旅遊活動，結合了各縣市的觀光與交通資源力量，呈現出多元與在地的文化旅遊特色。在好山好水的陪伴下，吸引全世界自行車愛好者都能來朝聖，提供國內外遊客們多樣豐富休憩旅遊體驗。    國際自由車環台公路大賽「浪漫台三線站    2026台灣自行車旅遊節亮點品牌活動資訊",
+   "EndDateTime": "2026-12-31T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081733",
+   "EventName": "2026臺灣自行車旅遊節",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2025臺灣KOM太平洋經典賽-海岸騎乘挑戰",
+     "URL": "https://www.taiwan.net.tw/att/event/b10127c3-1ab9-496b-b569-5fc41fe6c36a.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03534,
+   "PositionLon": 121.4765,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "2026年活動地點尚未確定",
+    "Town": "松山區",
+    "TownCode": "63000010",
+    "ZipCode": "105"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-09-01T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://taiwanbike.tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "臺北馬拉松自西元1986年首次舉辦，為臺北市年度重要國際運動賽事，融合城市觀光，納入臺北各大特色地標。活動並取得國際馬拉松總會賽道認證及世界田徑總會菁英標籤認證，為臺灣第一個取得標籤認證的「市區馬拉松」賽事，每年吸引國內外許多菁英好手齊聚。※臺北馬拉松交通管制：詳情請參閱活動官網12/19，4點半至8點10分仁愛路12/20，2點半至9點半仁愛路、中山南北路，0點至14點堤頂大道、環東高架東往西、麥帥一、二橋、南京東路，3點50分至12點半塔悠路、河濱公園左岸",
+   "EndDateTime": "2026-12-20T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081706",
+   "EventName": "2026臺北馬拉松",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "臺北馬拉松正式開跑！選手們從起點線蜂湧而出！",
+     "URL": "https://www.taiwan.net.tw/att/event/d33e38e7-f5a1-409a-af49-2b0e42814c08.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03792,
+   "PositionLon": 121.5631,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "臺北市市民廣場",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-12-20T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.taipeicitymarathon.com/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "您有新的旅行邀請：2026，一起台灣起步走今年，我們從「步道」開始認識台灣。因為一條步道，從來不只是一條路。它可以沿著海岸前進、穿過聚落與田野，也可以走進森林、霧氣，一路來到雲海之上。沿著步道走，看見的不只是風景，還有地方的生活、文化、美食、物產，以及每一片土地自己的故事。這是「2026 ITF國家形象館」想帶大家體驗的旅行方式。交通部觀光署集結全台13個國家風景區，以 「台灣起步走 TAIWAN, LET‘S GO」 為主題，邀請大家從一條「步道」開始，重新認識台灣。️0m ●────●────●────● ▲ ️因為一條步道，從來不只是一條路。沿著步道走，看見的不只是風景，還有地方的生活、文化、美食、物產，以及每一片土地自己的故事。2026ITF國家形象館依循台灣不同海拔與地景，展開四種旅行風景： 海之起點⛰️ 島語淺山️ 霧的路徑☁️ 雲海之上從海拔0公尺到雲海之上，跟著全台灣13個國家風景區，一步一步找到屬於自己的台灣旅行方式。而且今年來到國家形象館，可不只是看風景。還有更多精彩內容： 跟著職人走進台灣步道專家吳雲天帶你走進淡蘭百年山徑，從北、中、南三路看見步道背後的歷史與地方故事；阿里山職人攝影師黃源明，則從鏡頭帶路，走進阿里山不同的風景。 跟著旅行創作者出發旅遊 YouTuber 肉比頭 分享屬於他們的步道旅行；登山專業 YouTuber 跑山獸 則帶來「安全上山，平安回家：登山前你一定要知道的事」，從裝備、路線到風險判斷，把安全也放進旅程裡。 用五感認識一條路台灣聲景藝術家吳燦政、野植風味學等不同領域職人，從聲音、植物與感官出發，帶大家發現：原來「走一條步道」，還可以有完全不同的打開方式。 把山林搬進旅展現場從山林共鳴、鄒族樂舞，到油水投影藝術、自然音景共生派對，不只是「介紹景點」，也讓山林的聲音、文化與藝術真正走進展場。 四天都有新玩法13個國家風景區輪番登場，還有山林小學堂、集章活動、旅宿與地方推薦、步道旅行人格測驗等主題活動。這次我們想做的不只是一場旅展，而是把一條條步道變成入口，找到你的下一趟旅行。11月，來南港跟我們一起從一條步道開始，讀懂島嶼的高度。－－－▍2026 ITF台灣國際旅展｜國家形象館 11.06 Fri. — 11.09 Mon. 台北南港展覽館1館  K1307 台灣起步走 TAIWAN, LET‘S GO",
+   "EndDateTime": "2026-11-09T18:00:00+08:00",
+   "EventClasses": [
+    2
+   ],
+   "EventID": "Event_A15010800H_003593",
+   "EventName": "2026ITF台灣國際旅展",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": null,
+     "Height": null,
+     "Keywords": [],
+     "Name": "2026ITF台灣國際旅展",
+     "URL": "https://www.ali-nsa.net/image/33933/640x480",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.05645,
+   "PositionLon": 121.61795,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "經貿二路1號",
+    "Town": "南港區",
+    "TownCode": "63000090",
+    "ZipCode": "115"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-11-06T12:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-10-22T10:35:21+08:00",
+   "WebsiteUrl": ""
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "2026 ITF台灣國際旅展 國家形象館115年11月6日（星期五）至11月9日（星期一）在台北南港展覽館1館熱鬧登場。展館以「垂直風景的旅行」為策展核心，精選全台13個國家風景區內親民、易達且適合大眾體驗的特色步道，並結合五感沉浸式體驗、主題講座與限定好禮，帶領民眾跨越海拔，從海岸一路走向雲海，重新探索台灣山海的多元魅力！【活動名稱】2026 ITF台灣國際旅展 國家形象館【日期】2026/11/6（星期五）- 2026/11/9（星期一）【時間】每日10:00至18:00(第一日自12:00開始)【地點】台北南港展覽館1館（攤位編號：K1307）【活動亮點】    四大沉浸式展間，五感體驗「從海岸一路走向雲海」台灣以山海為骨架，短距離內風景隨高度層層轉換。本次國家形象館將「垂直風景」概念實體化，依海拔高度規劃四大主題展間，分別為：【海之起點】、【島語淺山】、【霧的路徑】及【雲海之上】。    聚焦「T-walk」縱走臺灣核心計畫，56 條「步道大百科」一站收錄。為響應國家重點長距離綠道願景，國家形象館特別打造兩大亮點專區，分別是「縱走臺灣 T-walk」打造觀光新名片及「步道大百科」指南全攻略。    全台 13 個風景區深度漫遊，在地好物與嚴選遊程一網打盡國家形象館匯聚全台 13 個國家風景區的特色旅遊資源，從「食、宿、遊、購、行」延伸步道探索體驗，探索在地好物展售及多元遊程票券。    4 天 28 場精彩活動！職人講座、山林樂舞與限定好禮重磅職人講座：邀請國際登山專家「跑山獸」（Petr Novotny & Eva Lobo）分享登山安全指南、人氣旅遊創作者「肉比頭」暢談步道旅行，以及攝影名家黃源明、淡蘭古道專家吳雲天帶來深度山林故事，現場更有多場次特色藝文展演、步道旅行心理測驗、 UGC 照片募集抽好禮及展場滿額與體驗禮。",
+   "EndDateTime": "2026-11-09T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081955",
+   "EventName": "2026 ITF台灣國際旅展 國家形象館",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "臉書封面_大圖",
+     "URL": "https://www.taiwan.net.tw/att/event/6bb91012-c4fa-4d92-8c1d-c1b0e875ebde.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.05684,
+   "PositionLon": 121.6181,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "南港展覽館1館",
+    "Town": "南港區",
+    "TownCode": "63000090",
+    "ZipCode": "115"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-11-06T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.taiwan.net.tw/m1.aspx?sNo=0044613"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "ART TAIPEI 台北國際藝術博覽會，每年透過邀請海內外畫廊的參展，帶來許多國際藝壇的重要作品，增進海內外藝術交流，並且推廣藝術生活和全民收藏。ART TAIPEI 台北國際藝術博覽會已是各畫廊和亞洲地區重要收藏家、畫廊、媒體互動的重要管道。有鑑於此，畫廊協會將會抱持著對藝術熱愛的精神，持續為臺灣藝術產業努力，不僅提供藝術家與藝術市場創造平台，更協助亞洲畫廊與國際畫廊多元交流。",
+   "EndDateTime": "2026-11-02T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081694",
+   "EventName": "2026 Art Taipei 台北國際藝術博覽會",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "台北國際藝術博覽會展場景色",
+     "URL": "https://www.taiwan.net.tw/att/event/c0e9f650-b9ff-4502-9f7a-09eed8244c2d.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03316,
+   "PositionLon": 121.5623,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "台北世界貿易中心展覽一館",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-10-30T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://2026.art-taipei.com/taipei/tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "為扶植時尚產業創新發展及提升我國時尚產業國際能見度與形象，自西元2018年起開始辦理，迄今辦理9屆，定位成為亞洲四大時裝週(東京、首爾、上海、臺北)之一。",
+   "EndDateTime": "2026-10-18T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081684",
+   "EventName": "2026臺北時裝週",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2025 臺北時裝週 AW25 主視覺形象照",
+     "URL": "https://www.taiwan.net.tw/att/event/4e074398-68c7-4bba-b017-f79c20d9f420.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03931,
+   "PositionLon": 121.5389,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "空總臺灣當代文化實驗場",
+    "Town": "大安區",
+    "TownCode": "63000030",
+    "ZipCode": "106"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-03-26T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.facebook.com/tpefashionweek/?locale=zh_TW"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "2024年首次試辦「潮臺北TRENDY TAIPEI」，整合公私部門資源，吸引民間共同響應參與，將演唱會經濟、產業趨勢及城市行動結合，2025年為第一屆，跨界整合將城市的文化潮流及底蘊拓展到世界，期許讓臺北成為潮流策源地及製造機。",
+   "EndDateTime": "2026-09-06T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081903",
+   "EventName": "2026潮臺北TRENDY TAIPEI",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "JAM JAM ASIA 亞洲音樂節",
+     "URL": "https://www.taiwan.net.tw/att/event/3ac95b25-c1ad-4142-a90c-584fcf8515b9.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.05295,
+   "PositionLon": 121.599,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "臺北流行音樂中心",
+    "Town": "南港區",
+    "TownCode": "63000090",
+    "ZipCode": "115"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-08-22T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.travel.taipei/zh-tw/event-calendar/details/66385"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "仲夏來阿里山 × 台北車站 .ᐟ.ᐟ今年夏天，阿里山不只在山上。春天，阿里山走進了日本大阪阪急うめだ本店 B1 地下美食街，以高山茶、精品咖啡與特色伴手禮，讓日本消費者認識這片來自台灣山林的故事。而這一次，阿里山要在台北，完整展開。從在地小農、特色品牌，到旅行社、質感旅宿與山林體驗，超過 50 家阿里山業者齊聚台北車站——把整座山的風景、味道與旅行靈感，一次帶進城市。這次，不只是逛市集。更像是在台北車站，提前走進一場阿里山旅行。從一杯茶、一杯咖啡開始，讓「想去阿里山」，成為真正出發的理由。〰️〰️ 仲夏好運補給站 〰️〰️ 區｜西北廊道（16家） 區｜鄒族（8家）＋觀光圈（6家） 區｜台 18 地區（11家） 區｜旅行社（6家）＋飯店（2家）＋阿里山林鐵（1家）〰️〰️ 三重好禮 × 海拔尋寶 〰️〰️㊀ 海拔起點｜填個問卷就送環保袋！現場填寫旅遊問卷即送，每支手機限領一次㊁ 雲霧山腰｜消費滿 1,000 玩扭蛋！每 100 元累積 1 點，集滿 10 點就能轉扭蛋山上限定好物隨機帶回家㊂ 雲巔之境｜D 區累計消費滿 5,000 轉大獎！住宿券、購物金、精選好禮等 5 種大獎抽到直接安排嘉義住一晚 〰️〰️ 六大主題等你來 〰️〰️ 阿里山茶　☕ 精品咖啡　 森林鐵路 原民文化　 生態探秘　 浪漫婚拍交通也幫你安排好 .ᐟ.ᐟ .ᐟ.ᐟ 台灣好行 / 觀巴｜隨山嵐輕盈上行，與森林不期而遇⌖–––⭒–––⭑–––⭒–––⭑–––⭒–––⭑–––⌖️8/14(五) 11:00–21:00️8/15(六) 11:00–20:00臺北車站1樓大廳　仲夏限定登場⌖–––⭒–––⭑–––⭒–––⭑–––⭒–––⭑–––⌖揪朋友來順手分享給還沒去過阿里山的人 ️",
+   "EndDateTime": "2026-08-15T20:00:00+08:00",
+   "EventClasses": [
+    2
+   ],
+   "EventID": "Event_A15010800H_003510",
+   "EventName": "2026仲夏．來阿里山（產業展）",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": null,
+     "Height": null,
+     "Keywords": [],
+     "Name": "2026仲夏．來阿里山（產業展）",
+     "URL": "https://www.ali-nsa.net/image/32842/640x480",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.0473,
+   "PositionLon": 121.51984,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "北平西路3號(台北車站)",
+    "Town": "中正區",
+    "TownCode": "63000050",
+    "ZipCode": "100"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-08-14T11:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-09-09T17:11:33+08:00",
+   "WebsiteUrl": ""
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "大稻埕夏日節在延平河濱公園(大稻埕碼頭)舉行，活動搭配水岸燈飾、精彩煙火秀、美食、音樂演出等，並與在地商圈業者合作推出專屬優惠活動，打造全臺最具代表性的夏季活動，邀請國內外旅客來臺北體驗臺北舊城風華及河岸風情。",
+   "EndDateTime": "2026-08-15T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081668",
+   "EventName": "2026大稻埕夏日節",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "大稻埕夏日節主題煙火秀",
+     "URL": "https://www.taiwan.net.tw/att/event/c7d82c76-5176-42f3-9691-4241cf366517.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.0555,
+   "PositionLon": 121.5063,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "大稻埕河濱公園",
+    "Town": "大同區",
+    "TownCode": "63000060",
+    "ZipCode": "103"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-07-25T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.travel.taipei/zh-tw/event-calendar/details/66378"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "臺灣文化創意博覽會自99年起首辦，以策展呈現當代文化趨勢，以商展打造文創商品與圖像授權交易平臺，經過逾10年的耕耘，已為臺灣最具規模的國際性文創展會。",
+   "EndDateTime": "2026-08-12T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081676",
+   "EventName": "2026臺灣文化創意博覽會",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "主題展區",
+     "URL": "https://www.taiwan.net.tw/att/event/7248fec6-0a0e-47e1-bd15-ef3bfd0ba627.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.05682,
+   "PositionLon": 121.6181,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "南港展覽館1館",
+    "Town": "南港區",
+    "TownCode": "63000090",
+    "ZipCode": "115"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-08-06T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://creativexpo.tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "台灣美食展以食藝文化結合名廚料理、各地特產食材結合成在地美食，風格愈來愈多樣，除了色香味美的菜色，也有動態十足的廚藝競賽，遠從各國慕名參賽的名廚，讓美食展更國際化。",
+   "EndDateTime": "2026-08-03T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081731",
+   "EventName": "2026台灣美食展",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "「客家品味緒」推動客家飲食文化，以更親近現代之大眾飲食風尚",
+     "URL": "https://www.taiwan.net.tw/att/event/427d6e56-6af2-49d4-aeea-25f07a2cca74.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03316,
+   "PositionLon": 121.5623,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "台北世界貿易中心展覽一館",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-07-31T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.tcetva.tw/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "以交通部觀光署過去辦理部落觀光嘉年華活動為基礎，並彙整各相關部會及國家風景區管理處推動原住民族觀光之成果，辦理成果展示、部落特色產品及美食販售、旅行社遊程販售、DIY體驗、歌舞表演等具有特色之部落觀光成果發表會。",
+   "EndDateTime": "2026-06-28T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081941",
+   "EventName": "2026台灣部落觀光嘉年華",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2026台灣部落觀光嘉年華logo圖騰",
+     "URL": "https://www.taiwan.net.tw/att/event/d808a007-203b-4138-ad67-d4af891a65b8.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.04732,
+   "PositionLon": 121.516,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "北平西路3號",
+    "Town": "中正區",
+    "TownCode": "63000050",
+    "ZipCode": "100"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-06-26T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.facebook.com/TaiwanIndigenousTourismFestival/"
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "2026「台北燈節」玩新意，首次引進潮玩品牌合作，分別由兩大國際知名 IP 與國內外各式創意燈組共同展出，自 2026 年 2 月 25 日至 3 月 15 日於「西門展區」和「花博展區」熱鬧登場，今年的潮光之美不容錯過。",
+   "EndDateTime": "2026-03-15T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081923",
+   "EventName": "2026台北燈節",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2026台北燈節主視覺運用圓滾滾的「燈籠」光軌意象象徵傳統與現  代科技的完美融合，祈願新的一年凡事順利、圓滿。",
+     "URL": "https://www.taiwan.net.tw/att/event/a7ad2d8b-1697-49dc-b753-3aa10102f10d.png",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.04395,
+   "PositionLon": 121.5086,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "西門展區(捷運西門站、中華路一段、中山堂廣場)",
+    "Town": "中正區",
+    "TownCode": "63000050",
+    "ZipCode": "100"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-02-25T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": ""
+  },
+  {
+   "AlternateNames": [],
+   "CalendarURLs": [],
+   "Description": "以各種不同主題，帶領民眾進入閱讀的領域。並由各國輪流擔任書展主題國，並邀請各國出版社參加書展，使不同文化在書展會場中交流互動。每年均吸引來自超過30餘國、300家以上國內外出版社參展，50餘萬人次參觀，促進國內外出版、文化交流。",
+   "EndDateTime": "2026-02-08T00:00:00+08:00",
+   "EventClasses": [
+    1
+   ],
+   "EventID": "Event_A15010000H_081683",
+   "EventName": "2026台北國際書展",
+   "EventStatus": "EventScheduled",
+   "Facilities": [],
+   "FeeInfo": "",
+   "Geometry": null,
+   "Images": [
+    {
+     "Description": "",
+     "Height": null,
+     "Keywords": [],
+     "Name": "2025 台北國際書展吸引超過 57 萬人次參觀",
+     "URL": "https://www.taiwan.net.tw/att/event/62603b1f-c189-48db-a0bf-2c0c3158c18a.jpg",
+     "Width": null
+    }
+   ],
+   "IsAccessibleForFree": 0,
+   "LocatedCities": [],
+   "MapURLs": [],
+   "Organizations": [
+    {
+     "AgencyCode": "A15010000H",
+     "Class": "Provider",
+     "Email": null,
+     "Faxes": [],
+     "MobilePhones": [],
+     "Name": "交通部觀光署",
+     "TaxCode": null,
+     "URL": null
+    }
+   ],
+   "ParkingInfo": "",
+   "Participant": "",
+   "PaymentMethods": [],
+   "PositionLat": 25.03316,
+   "PositionLon": 121.5623,
+   "PostalAddress": {
+    "City": "臺北市",
+    "CityCode": "63000",
+    "StreetAddress": "台北世界貿易中心展覽一館",
+    "Town": "信義區",
+    "TownCode": "63000020",
+    "ZipCode": "110"
+   },
+   "PreviousStartDates": [],
+   "Remarks": "",
+   "ReservationURLs": [],
+   "SameAsURLs": [],
+   "SocialMediaURLs": [],
+   "StartDateTime": "2026-02-03T00:00:00+08:00",
+   "Tags": [],
+   "TrafficInfo": "",
+   "UpdateTime": "2026-12-19T02:00:03+08:00",
+   "WebsiteUrl": "https://www.tibe.org.tw/"
+  }
+ ]
+}

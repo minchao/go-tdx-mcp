@@ -1,0 +1,15 @@
+[
+ {
+  "StationUID": "TPE500101001",
+  "AvailableRentBikes": 7,
+  "AvailableReturnBikes": 33,
+  "AvailableRentBikesDetail": {
+   "GeneralBikes": 5,
+   "ElectricBikes": 2
+  },
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+  "UpdateTime": "x"
+ }
+]

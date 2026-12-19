@@ -1,0 +1,16 @@
+[
+ {
+  "StationUID": "TPE500101001",
+  "AvailableRentBikes": 7,
+  "AvailableReturnBikes": 33,
+  "ServiceStatus": 1,
+  "UpdateTime": "x"
+ },
+ {
+  "StationUID": "TPE500101002",
+  "AvailableRentBikes": 0,
+  "AvailableReturnBikes": 30,
+  "ServiceStatus": 1,
+  "UpdateTime": "x"
+ }
+]

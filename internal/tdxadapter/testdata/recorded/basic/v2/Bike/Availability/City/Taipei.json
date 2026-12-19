@@ -1,0 +1,422 @@
+[
+ {
+  "AvailableRentBikes": 45,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 42
+  },
+  "AvailableReturnBikes": 46,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101022",
+  "StationUID": "TPE500101022",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 11,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 0,
+   "GeneralBikes": 11
+  },
+  "AvailableReturnBikes": 40,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101026",
+  "StationUID": "TPE500101026",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 34,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 31
+  },
+  "AvailableReturnBikes": 42,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101095",
+  "StationUID": "TPE500101095",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 62,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 8,
+   "GeneralBikes": 54
+  },
+  "AvailableReturnBikes": 37,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101113",
+  "StationUID": "TPE500101113",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 23,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 5,
+   "GeneralBikes": 18
+  },
+  "AvailableReturnBikes": 36,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101127",
+  "StationUID": "TPE500101127",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 47,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 13,
+   "GeneralBikes": 34
+  },
+  "AvailableReturnBikes": 7,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101166",
+  "StationUID": "TPE500101166",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 25,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 0,
+   "GeneralBikes": 25
+  },
+  "AvailableReturnBikes": 73,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101181",
+  "StationUID": "TPE500101181",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 9,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 0,
+   "GeneralBikes": 9
+  },
+  "AvailableReturnBikes": 25,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101182",
+  "StationUID": "TPE500101182",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 28,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 5,
+   "GeneralBikes": 23
+  },
+  "AvailableReturnBikes": 5,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101203",
+  "StationUID": "TPE500101203",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 4,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 2,
+   "GeneralBikes": 2
+  },
+  "AvailableReturnBikes": 19,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101211",
+  "StationUID": "TPE500101211",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 22,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 1,
+   "GeneralBikes": 21
+  },
+  "AvailableReturnBikes": 10,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500101250",
+  "StationUID": "TPE500101250",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 10,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 4,
+   "GeneralBikes": 6
+  },
+  "AvailableReturnBikes": 47,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500103002",
+  "StationUID": "TPE500103002",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 10,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 7
+  },
+  "AvailableReturnBikes": 27,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500103008",
+  "StationUID": "TPE500103008",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 1,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 1,
+   "GeneralBikes": 0
+  },
+  "AvailableReturnBikes": 22,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500103013",
+  "StationUID": "TPE500103013",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 20,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 2,
+   "GeneralBikes": 18
+  },
+  "AvailableReturnBikes": 0,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500103051",
+  "StationUID": "TPE500103051",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 12,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 9
+  },
+  "AvailableReturnBikes": 0,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500103090",
+  "StationUID": "TPE500103090",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 9,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 4,
+   "GeneralBikes": 5
+  },
+  "AvailableReturnBikes": 39,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500104009",
+  "StationUID": "TPE500104009",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 40,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 1,
+   "GeneralBikes": 39
+  },
+  "AvailableReturnBikes": 9,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500104038",
+  "StationUID": "TPE500104038",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 3,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 0,
+   "GeneralBikes": 3
+  },
+  "AvailableReturnBikes": 14,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500104115",
+  "StationUID": "TPE500104115",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 24,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 21
+  },
+  "AvailableReturnBikes": 16,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500105001",
+  "StationUID": "TPE500105001",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 7,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 4
+  },
+  "AvailableReturnBikes": 7,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500105015",
+  "StationUID": "TPE500105015",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 8,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 1,
+   "GeneralBikes": 7
+  },
+  "AvailableReturnBikes": 16,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500105030",
+  "StationUID": "TPE500105030",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 4,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 1
+  },
+  "AvailableReturnBikes": 30,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500105061",
+  "StationUID": "TPE500105061",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 13,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 10
+  },
+  "AvailableReturnBikes": 71,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500105070",
+  "StationUID": "TPE500105070",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 15,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 2,
+   "GeneralBikes": 13
+  },
+  "AvailableReturnBikes": 5,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500106001",
+  "StationUID": "TPE500106001",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 3,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 0,
+   "GeneralBikes": 3
+  },
+  "AvailableReturnBikes": 8,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500106003",
+  "StationUID": "TPE500106003",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 9,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 1,
+   "GeneralBikes": 8
+  },
+  "AvailableReturnBikes": 3,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500106004",
+  "StationUID": "TPE500106004",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 29,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 26
+  },
+  "AvailableReturnBikes": 70,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500106055",
+  "StationUID": "TPE500106055",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 68,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 4,
+   "GeneralBikes": 64
+  },
+  "AvailableReturnBikes": 0,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500106067",
+  "StationUID": "TPE500106067",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AvailableRentBikes": 10,
+  "AvailableRentBikesDetail": {
+   "ElectricBikes": 3,
+   "GeneralBikes": 7
+  },
+  "AvailableReturnBikes": 7,
+  "ServiceStatus": 1,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationID": "500106080",
+  "StationUID": "TPE500106080",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ }
+]

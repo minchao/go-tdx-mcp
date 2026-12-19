@@ -1,0 +1,4 @@
+{"TrainDate":"2026-12-21","AvailableSeats":[
+ {"TrainNo":"0105","Direction":0,"OriginStationID":"1000","OriginStationCode":"TPE","OriginStationName":{"Zh_tw":"台北"},"DestinationStationID":"1040","DestinationStationCode":"TAC","DestinationStationName":{"Zh_tw":"台中"},"StandardSeatStatus":"X","BusinessSeatStatus":"X"},
+ {"TrainNo":"0601","Direction":0,"OriginStationID":"1000","OriginStationCode":"TPE","OriginStationName":{"Zh_tw":"台北"},"DestinationStationID":"1040","DestinationStationCode":"TAC","DestinationStationName":{"Zh_tw":"台中"},"StandardSeatStatus":"L","BusinessSeatStatus":"O"}],
+ "UpdateTime":"2026-12-21T08:00:00+08:00"}

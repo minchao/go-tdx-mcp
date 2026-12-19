@@ -1,0 +1,42 @@
+[
+ {
+  "StationID": "BL12",
+  "StationName": {
+   "Zh_tw": "台北車站"
+  },
+  "LineID": "BL",
+  "LineName": {
+   "Zh_tw": "板南線"
+  },
+  "DestinationStaionID": "BL23",
+  "DestinationStationID": "BL23",
+  "DestinationStationName": {
+   "Zh_tw": "南港展覽館"
+  },
+  "EstimateTime": 4,
+  "ServiceStatus": 0,
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+  "TripHeadSign": "x",
+  "UpdateTime": "x"
+ },
+ {
+  "StationID": "R10",
+  "StationName": {
+   "Zh_tw": "台北車站"
+  },
+  "LineID": "R",
+  "LineName": {
+   "Zh_tw": "淡水信義線"
+  },
+  "DestinationStaionID": "R28",
+  "DestinationStationID": "R28",
+  "DestinationStationName": {
+   "Zh_tw": "淡水"
+  },
+  "EstimateTime": 1,
+  "ServiceStatus": 0,
+  "SrcUpdateTime": "2026-12-19T08:00:05+08:00",
+  "TripHeadSign": "x",
+  "UpdateTime": "x"
+ }
+]

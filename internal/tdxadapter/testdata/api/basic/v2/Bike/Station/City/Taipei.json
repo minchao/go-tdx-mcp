@@ -1,0 +1,31 @@
+[
+ {
+  "StationUID": "TPE500101001",
+  "StationID": "500101001",
+  "StationName": {
+   "Zh_tw": "YouBike2.0_捷運公館站(2號出口)",
+   "En": "YouBike2.0_MRT Gongguan Sta.(Exit 2)"
+  },
+  "StationPosition": {
+   "PositionLat": 25.0147,
+   "PositionLon": 121.5342
+  },
+  "BikesCapacity": 40,
+  "ServiceType": 2,
+  "UpdateTime": "x"
+ },
+ {
+  "StationUID": "TPE500101002",
+  "StationID": "500101002",
+  "StationName": {
+   "Zh_tw": "YouBike2.0_臺大總圖"
+  },
+  "StationPosition": {
+   "PositionLat": 25.0174,
+   "PositionLon": 121.5405
+  },
+  "BikesCapacity": 30,
+  "ServiceType": 2,
+  "UpdateTime": "x"
+ }
+]

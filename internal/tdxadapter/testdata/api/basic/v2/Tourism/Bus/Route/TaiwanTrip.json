@@ -1,0 +1,9 @@
+[
+ {"RouteUID":"HUA9001","RouteID":"9001","City":"HualienCounty","DepartureStopNameZh":"測試轉運站","DestinationStopNameZh":"測試遊客中心","TicketPriceDescriptionZh":"全票 50 元","Operators":[{"OperatorName":{"Zh_tw":"測試客運"}}],"SubRoutes":[
+  {"Direction":0,"Headsign":"測試轉運站—測試遊客中心","FirstBusTime":"0700","LastBusTime":"1700","TaiwanTripName":{"Zh_tw":"測試峽谷線"}},
+  {"Direction":1,"Headsign":"測試遊客中心—測試轉運站","TaiwanTripName":{"Zh_tw":"測試峽谷線"}}],"AuthorityID":"1","BusRouteType":11,"HasSubRoutes":true,"OperatorIDs":[],"ProviderID":"1","UpdateTime":"2026-12-21T00:00:00+08:00"},
+ {"RouteUID":"NWT9002","RouteID":"9002","City":"NewTaipei","DepartureStopNameZh":"甲站","DestinationStopNameZh":"乙站","SubRoutes":[
+  {"Direction":0,"Headsign":"甲站—乙站","TaiwanTripName":{"Zh_tw":"測試海岸線"}}],"AuthorityID":"1","BusRouteType":11,"HasSubRoutes":true,"OperatorIDs":[],"Operators":[],"ProviderID":"1","UpdateTime":"2026-12-21T00:00:00+08:00"},
+ {"RouteUID":"NWT9003","RouteID":"9003","City":"NewTaipei","SubRoutes":[
+  {"Direction":0,"TaiwanTripName":{"Zh_tw":"測試海岸支線"}}],"AuthorityID":"1","BusRouteType":11,"HasSubRoutes":true,"OperatorIDs":[],"Operators":[],"ProviderID":"1","UpdateTime":"2026-12-21T00:00:00+08:00"}
+]

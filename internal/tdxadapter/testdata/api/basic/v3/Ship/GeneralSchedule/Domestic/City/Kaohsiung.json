@@ -1,0 +1,7 @@
+{"AuthorityCode":"KHH","GeneralSchedules":[
+ {"Direction":0,"EffectiveDate":"2026/01/01","ExpireDate":"2030/12/31","OperatorID":"X","RouteID":"K01","RouteName":{"Zh_tw":"測試渡輪線"},"TimeTables":[],
+  "Frequencies":[
+   {"StartTime":"05:00","EndTime":"07:00","MinHeadwayMins":30,"MaxHeadwayMins":30,"ServiceDay":{"Monday":1,"Tuesday":1,"Wednesday":1,"Thursday":1,"Friday":1,"Saturday":1,"Sunday":1,"NationalHolidays":1}},
+   {"StartTime":"07:00","EndTime":"22:00","MinHeadwayMins":6,"MaxHeadwayMins":10,"ServiceDay":{"Monday":1,"Tuesday":1,"Wednesday":1,"Thursday":1,"Friday":1,"Saturday":1,"Sunday":1,"NationalHolidays":1}}
+  ]}
+],"UpdateInterval":86400,"SrcUpdateInterval":86400,"SrcUpdateTime":"2026-12-01T00:00:00+08:00","VersionID":1}

@@ -1,0 +1,75 @@
+{
+ "AuthorityCode": "TRA",
+ "SrcUpdateInterval": 60,
+ "SrcUpdateTime": "2026-12-19T16:11:00+08:00",
+ "StationLiveBoards": [
+  {
+   "DelayTime": 0,
+   "Direction": 1,
+   "EndingStationID": "1040",
+   "EndingStationName": {
+    "En": "Shulin",
+    "Ja": "樹林",
+    "Kr": "수린",
+    "Zh_tw": "樹林"
+   },
+   "Platform": "",
+   "RunningStatus": 0,
+   "ScheduleArrivalTime": "16:20:00",
+   "ScheduleDepartureTime": "16:22:00",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Kr": "타이베이",
+    "Zh_tw": "臺北"
+   },
+   "TrainNo": "419",
+   "TrainTypeCode": "11",
+   "TrainTypeID": "110G",
+   "TrainTypeName": {
+    "En": "Tze-Chiang 3000 Express ",
+    "Ja": "自強(3000)",
+    "Kr": "즈창(3000)",
+    "Zh_tw": "自強(3000)"
+   },
+   "TripLine": 0,
+   "UpdateTime": "2026-12-19T16:10:14+08:00"
+  },
+  {
+   "DelayTime": 1,
+   "Direction": 0,
+   "EndingStationID": "0990",
+   "EndingStationName": {
+    "En": "Songshan",
+    "Ja": "松山",
+    "Kr": "송산",
+    "Zh_tw": "松山"
+   },
+   "Platform": "",
+   "RunningStatus": 1,
+   "ScheduleArrivalTime": "16:14:00",
+   "ScheduleDepartureTime": "16:17:00",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Kr": "타이베이",
+    "Zh_tw": "臺北"
+   },
+   "TrainNo": "124",
+   "TrainTypeCode": "2",
+   "TrainTypeID": "1107",
+   "TrainTypeName": {
+    "En": "Puyuma Express",
+    "Ja": "普悠瑪",
+    "Kr": "푸여우마",
+    "Zh_tw": "普悠瑪"
+   },
+   "TripLine": 1,
+   "UpdateTime": "2026-12-19T16:08:24+08:00"
+  }
+ ],
+ "UpdateInterval": 30,
+ "UpdateTime": "2026-12-19T16:11:30+08:00"
+}

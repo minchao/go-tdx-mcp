@@ -1,0 +1,1054 @@
+[
+ {
+  "AuthorityID": "022",
+  "BusRouteType": 11,
+  "City": "HualienCounty",
+  "CityCode": "HUA",
+  "DepartureStopNameEn": "Hualien Bus Station",
+  "DepartureStopNameZh": "花蓮轉運站",
+  "DestinationStopNameEn": "Taroko Visitor Center",
+  "DestinationStopNameZh": "太魯閣遊客中心",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "UnitedHighwayBus",
+    "OperatorID": "34",
+    "OperatorName": {
+     "En": "United Highway Bus Co., Ltd.",
+     "Zh_tw": "統聯客運"
+    },
+    "OperatorNo": "1201"
+   }
+  ],
+  "ProviderID": "010",
+  "RouteID": "0300",
+  "RouteMapImageUrl": "https://web.taiwanbus.tw/MISUploadData/Schematic/file/0300.jpg",
+  "RouteUID": "HUA0300",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "花蓮轉運站—太魯閣遊客中心",
+    "HeadsignEn": "Hualien Bus Station—Taroko Visitor Center",
+    "OperatorIDs": [
+     "34"
+    ],
+    "SubRouteID": "030001",
+    "SubRouteUID": "HUA030001",
+    "TaiwanTripName": {
+     "En": "Taroko  Route",
+     "Zh_tw": "太魯閣線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "太魯閣遊客中心—花蓮轉運站",
+    "HeadsignEn": "Taroko Visitor Center—Hualien Bus Station",
+    "OperatorIDs": [
+     "34"
+    ],
+    "SubRouteID": "030002",
+    "SubRouteUID": "HUA030002",
+    "TaiwanTripName": {
+     "En": "Taroko  Route",
+     "Zh_tw": "太魯閣線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T18:53:18+08:00"
+ },
+ {
+  "AuthorityID": "005",
+  "BusRouteType": 11,
+  "City": "NewTaipei",
+  "CityCode": "NWT",
+  "DepartureStopNameEn": "MRT Tamsui Station",
+  "DepartureStopNameZh": "捷運淡水站",
+  "DestinationStopNameEn": "Yehliu Geopark",
+  "DestinationStopNameZh": "野柳地質公園",
+  "FareBufferZoneDescriptionEn": "Tamsui-Qianshui Bay Sanzhi Visitor Center-Shipai Shimen Wedding Plaza-Shimen Arch Yun Garden-Juming Museum Jinshan Old Street-Jinshan Visitor Center(Shitoushan Park) Jiatou Village-Yehliu Geopark",
+  "FareBufferZoneDescriptionZh": "淡水-淺水灣 三芝遊客中心-白沙灣 石門婚紗廣場-石門洞 筠園-朱銘美術館 金山老街-金山遊客中心 加投里-野柳地質公園 ",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "TamshuiBus",
+    "OperatorID": "16186",
+    "OperatorName": {
+     "Zh_tw": "淡水客運"
+    },
+    "OperatorNo": "1104"
+   }
+  ],
+  "ProviderID": "015",
+  "RouteID": "17530",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0400086270",
+  "RouteUID": "NWT17530",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0800",
+    "HolidayFirstBusTime": "0800",
+    "HolidayLastBusTime": "1500",
+    "LastBusTime": "1500",
+    "OperatorIDs": [
+     "16186"
+    ],
+    "SubRouteID": "158904",
+    "SubRouteUID": "NWT158904",
+    "TaiwanTripName": {
+     "En": "Crown Northern Coast Shuttle Bus",
+     "Zh_tw": "皇冠北海岸線"
+    }
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "1015",
+    "HolidayFirstBusTime": "1015",
+    "HolidayLastBusTime": "1730",
+    "LastBusTime": "1730",
+    "OperatorIDs": [
+     "16186"
+    ],
+    "SubRouteID": "159899",
+    "SubRouteUID": "NWT159899",
+    "TaiwanTripName": {
+     "En": "Crown Northern Coast Shuttle Bus",
+     "Zh_tw": "皇冠北海岸線"
+    }
+   }
+  ],
+  "TicketPriceDescriptionEn": "6 segments",
+  "TicketPriceDescriptionZh": "六段票",
+  "UpdateTime": "2026-12-19T19:52:16+08:00"
+ },
+ {
+  "AuthorityID": "005",
+  "BusRouteType": 11,
+  "City": "NewTaipei",
+  "CityCode": "NWT",
+  "DepartureStopNameEn": "Muzha",
+  "DepartureStopNameZh": "木柵",
+  "DestinationStopNameEn": "Shifenliao",
+  "DestinationStopNameZh": "十分寮",
+  "FareBufferZoneDescriptionEn": "Shuangxiko-Wukeng",
+  "FareBufferZoneDescriptionZh": "雙溪口，五坑",
+  "HasSubRoutes": false,
+  "Operators": [
+   {
+    "OperatorCode": "TaipeiBus",
+    "OperatorID": "16176",
+    "OperatorName": {
+     "En": "Taipei Bus Co., Ltd.",
+     "Zh_tw": "臺北客運"
+    },
+    "OperatorNo": "1407"
+   }
+  ],
+  "ProviderID": "015",
+  "RouteID": "16757",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0400079500",
+  "RouteUID": "NWT16757",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0500",
+    "HolidayFirstBusTime": "0500",
+    "HolidayLastBusTime": "1910",
+    "LastBusTime": "1910",
+    "OperatorIDs": [
+     "16176"
+    ],
+    "SubRouteID": "157872",
+    "SubRouteUID": "NWT157872",
+    "TaiwanTripName": {
+     "En": "Muzha Pingxi Shuttle Bus(to Shifen)",
+     "Zh_tw": "木柵平溪線(往十分)"
+    }
+   }
+  ],
+  "TicketPriceDescriptionEn": "3 segments",
+  "TicketPriceDescriptionZh": "三段票",
+  "UpdateTime": "2026-12-19T19:52:16+08:00"
+ },
+ {
+  "AuthorityID": "005",
+  "BusRouteType": 11,
+  "City": "NewTaipei",
+  "CityCode": "NWT",
+  "DepartureStopNameEn": "Muzha",
+  "DepartureStopNameZh": "木柵",
+  "DestinationStopNameEn": "Pingxi",
+  "DestinationStopNameZh": "平溪",
+  "FareBufferZoneDescriptionEn": "Shuangxiko-Wukeng",
+  "FareBufferZoneDescriptionZh": "雙溪口，五坑",
+  "HasSubRoutes": false,
+  "Operators": [
+   {
+    "OperatorCode": "TaipeiBus",
+    "OperatorID": "16176",
+    "OperatorName": {
+     "En": "Taipei Bus Co., Ltd.",
+     "Zh_tw": "臺北客運"
+    },
+    "OperatorNo": "1407"
+   }
+  ],
+  "ProviderID": "015",
+  "RouteID": "16758",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0400079580",
+  "RouteUID": "NWT16758",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0450",
+    "HolidayFirstBusTime": "0620",
+    "HolidayLastBusTime": "2220",
+    "LastBusTime": "2220",
+    "OperatorIDs": [
+     "16176"
+    ],
+    "SubRouteID": "157873",
+    "SubRouteUID": "NWT157873",
+    "TaiwanTripName": {
+     "En": "Muzha Pingxi Shuttle Bus(to Pingxi)",
+     "Zh_tw": "木柵平溪線(往平溪)"
+    }
+   }
+  ],
+  "TicketPriceDescriptionEn": "3 segments",
+  "TicketPriceDescriptionZh": "三段票",
+  "UpdateTime": "2026-12-19T19:52:16+08:00"
+ },
+ {
+  "AuthorityID": "005",
+  "BusRouteType": 11,
+  "City": "NewTaipei",
+  "CityCode": "NWT",
+  "DepartureStopNameEn": "Banqiao",
+  "DepartureStopNameZh": "板橋",
+  "DestinationStopNameEn": "Jinguashi",
+  "DestinationStopNameZh": "金瓜石",
+  "FareBufferZoneDescriptionEn": "Shimin Blvd.Viaduct、Huandong Blvd.、Neihu Interchange、Dahua System Interchange、台62快速道路",
+  "FareBufferZoneDescriptionZh": "市民大道高架道路、環東大道、內湖交流道、大華系統交流道、台62快速道路",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "TaipeiBus",
+    "OperatorID": "16176",
+    "OperatorName": {
+     "En": "Taipei Bus Co., Ltd.",
+     "Zh_tw": "臺北客運"
+    },
+    "OperatorNo": "1407"
+   }
+  ],
+  "ProviderID": "015",
+  "RouteID": "17937",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0400096500",
+  "RouteUID": "NWT17937",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0600",
+    "HolidayFirstBusTime": "0700",
+    "HolidayLastBusTime": "2100",
+    "LastBusTime": "2100",
+    "OperatorIDs": [
+     "16176"
+    ],
+    "SubRouteID": "159432",
+    "SubRouteUID": "NWT159432",
+    "TaiwanTripName": {
+     "En": "Jiufen Jinguashi Route",
+     "Zh_tw": "九份金瓜石線"
+    }
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0600",
+    "HolidayFirstBusTime": "0700",
+    "HolidayLastBusTime": "2100",
+    "LastBusTime": "2100",
+    "OperatorIDs": [
+     "16176"
+    ],
+    "SubRouteID": "159433",
+    "SubRouteUID": "NWT159433",
+    "TaiwanTripName": {
+     "En": "Jiufen Jinguashi Route",
+     "Zh_tw": "九份金瓜石線"
+    }
+   }
+  ],
+  "TicketPriceDescriptionEn": "6 segment",
+  "TicketPriceDescriptionZh": "六段票",
+  "UpdateTime": "2026-12-19T19:52:16+08:00"
+ },
+ {
+  "AuthorityID": "007",
+  "BusRouteType": 11,
+  "City": "Taichung",
+  "CityCode": "TXG",
+  "DepartureStopNameEn": "Taichung Transfer Station Center (Platform G) - L",
+  "DepartureStopNameZh": "臺中轉運中心(G月台)-右環",
+  "DestinationStopNameEn": "Taichung Transfer Station Center (Platform F) - R",
+  "DestinationStopNameZh": "臺中轉運中心(F月台)-左環",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "TaichungBus",
+    "OperatorID": "1",
+    "OperatorName": {
+     "En": "Taichung Bus Co., Ltd.",
+     "Zh_tw": "台中客運"
+    },
+    "OperatorNo": "0501"
+   },
+   {
+    "OperatorCode": "ChuanHangBus",
+    "OperatorID": "5",
+    "OperatorName": {
+     "En": "Chuan Hang Bus Co., Ltd.",
+     "Zh_tw": "全航客運"
+    },
+    "OperatorNo": "0602"
+   },
+   {
+    "OperatorCode": "FengyuanBus",
+    "OperatorID": "6",
+    "OperatorName": {
+     "En": "Fengyuan Bus Co., Ltd.",
+     "Zh_tw": "豐原客運"
+    },
+    "OperatorNo": "1801"
+   }
+  ],
+  "ProviderID": "007",
+  "RouteID": "11",
+  "RouteMapImageUrl": "https://citybus.taichung.gov.tw/ebus/route-map/11",
+  "RouteUID": "TXG11",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "臺中轉運中心 - 科博館 - 臺中轉運中心",
+    "HeadsignEn": "Taichung Transfer Station Center - Science Museum - Taichung Transfer Station Center",
+    "OperatorIDs": [
+     "1",
+     "5",
+     "6"
+    ],
+    "SubRouteID": "11",
+    "SubRouteUID": "TXG11",
+    "TaiwanTripName": {
+     "En": "Taichung Midtown Bus Loop",
+     "Zh_tw": "臺中時尚城中城線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "臺中轉運中心 - 科博館 - 臺中轉運中心",
+    "HeadsignEn": "Taichung Transfer Station Center - Science Museum - Taichung Transfer Station Center",
+    "OperatorIDs": [
+     "1",
+     "5",
+     "6"
+    ],
+    "SubRouteID": "11",
+    "SubRouteUID": "TXG11",
+    "TaiwanTripName": {
+     "En": "Taichung Midtown Bus Loop",
+     "Zh_tw": "臺中時尚城中城線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T19:21:19+08:00"
+ },
+ {
+  "AuthorityID": "007",
+  "BusRouteType": 11,
+  "City": "Taichung",
+  "CityCode": "TXG",
+  "DepartureStopNameEn": "Taichung Airport",
+  "DepartureStopNameZh": "臺中國際機場",
+  "DestinationStopNameEn": "MRT Wenhua Senior High School Station(Wenxin Road)",
+  "DestinationStopNameZh": "捷運文華高中站(文心路)",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "",
+    "OperatorID": "25",
+    "OperatorName": {
+     "Zh_tw": "睿奕交通"
+    },
+    "OperatorNo": "1409"
+   }
+  ],
+  "ProviderID": "007",
+  "RouteID": "555",
+  "RouteMapImageUrl": "https://citybus.taichung.gov.tw/ebus/route-map/555",
+  "RouteUID": "TXG555",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "臺中國際機場 - 捷運文華高中站(文心路) - 臺中國際機場",
+    "HeadsignEn": "Taichung Airport - MRT Wenhua Senior High School Station(Wenxin Road) - Taichung Airport",
+    "OperatorIDs": [
+     "25"
+    ],
+    "SubRouteID": "555",
+    "SubRouteUID": "TXG555",
+    "TaiwanTripName": {
+     "En": "TAICHUNG AIRPORT EXPRESS ROUTE",
+     "Zh_tw": "臺中機場快捷線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "臺中國際機場 - 捷運文華高中站(文心路) - 臺中國際機場",
+    "HeadsignEn": "Taichung Airport - MRT Wenhua Senior High School Station(Wenxin Road) - Taichung Airport",
+    "OperatorIDs": [
+     "25"
+    ],
+    "SubRouteID": "555",
+    "SubRouteUID": "TXG555",
+    "TaiwanTripName": {
+     "En": "TAICHUNG AIRPORT EXPRESS ROUTE",
+     "Zh_tw": "臺中機場快捷線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T19:21:19+08:00"
+ },
+ {
+  "AuthorityID": "007",
+  "BusRouteType": 11,
+  "City": "Taichung",
+  "CityCode": "TXG",
+  "DepartureStopNameEn": "Xinzheng-Da'an Port Intersection",
+  "DepartureStopNameZh": "新政大安港路口",
+  "DestinationStopNameEn": "Taichung Airport",
+  "DestinationStopNameZh": "臺中國際機場",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "",
+    "OperatorID": "25",
+    "OperatorName": {
+     "Zh_tw": "睿奕交通"
+    },
+    "OperatorNo": "1409"
+   }
+  ],
+  "ProviderID": "007",
+  "RouteID": "679",
+  "RouteUID": "TXG679",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "新政大安港路口 - 臺中國際機場",
+    "HeadsignEn": "Xinzheng-Da'an Port Intersection - Taichung Airport",
+    "OperatorIDs": [
+     "25"
+    ],
+    "SubRouteID": "679",
+    "SubRouteUID": "TXG679",
+    "TaiwanTripName": {
+     "En": "Taichung Dynamic Coast Route",
+     "Zh_tw": "臺中活力海洋線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "新政大安港路口 - 臺中國際機場",
+    "HeadsignEn": "Xinzheng-Da'an Port Intersection - Taichung Airport",
+    "OperatorIDs": [
+     "25"
+    ],
+    "SubRouteID": "679",
+    "SubRouteUID": "TXG679",
+    "TaiwanTripName": {
+     "En": "Taichung Dynamic Coast Route",
+     "Zh_tw": "臺中活力海洋線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T19:21:19+08:00"
+ },
+ {
+  "AuthorityID": "016",
+  "BusRouteType": 11,
+  "City": "NantouCounty",
+  "CityCode": "NAN",
+  "DepartureStopNameEn": "HSR Taichung Station",
+  "DepartureStopNameZh": "高鐵台中站",
+  "DestinationStopNameEn": "Tea Two Finger Story House",
+  "DestinationStopNameZh": "茶二指故事館",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ChangHuaBus",
+    "OperatorID": "60",
+    "OperatorName": {
+     "En": "Chang Hua Bus Co., Ltd.",
+     "Zh_tw": "彰化客運"
+    },
+    "OperatorNo": "1403"
+   }
+  ],
+  "ProviderID": "010",
+  "RouteID": "0803",
+  "RouteMapImageUrl": "https://web.taiwanbus.tw/MISUploadData/Schematic/file/0803.jpg",
+  "RouteUID": "NAN0803",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "高鐵臺中站→南投→松柏嶺→茶二指故事館(經國道3號)(台灣好行八卦山線—台中出發)",
+    "HeadsignEn": "High—speed Rail Taichung Station — Nantou — Songbailing— Finger Tea (via National Highway No. 3) (Taiwan Haoxing Bagua Mountain Line — from Taichung)",
+    "OperatorIDs": [
+     "60"
+    ],
+    "SubRouteID": "080301",
+    "SubRouteUID": "NAN080301",
+    "TaiwanTripName": {
+     "En": "Mt. Bagua Route - From Taichung",
+     "Zh_tw": "八卦山線-台中出發"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "茶二指故事館→松柏嶺→南投→高鐵臺中站(經國道3號)(台灣好行八卦山線—台中出發)",
+    "HeadsignEn": "Finger Tea—Songbailing—Nantou—High—speed Rail Taichung Station(via National Highway No. 3) (Taiwan Haoxing Bagua Mountain Line — from Taichung)",
+    "OperatorIDs": [
+     "60"
+    ],
+    "SubRouteID": "080302",
+    "SubRouteUID": "NAN080302",
+    "TaiwanTripName": {
+     "En": "Mt. Bagua Route - From Taichung",
+     "Zh_tw": "八卦山線-台中出發"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T18:53:18+08:00"
+ },
+ {
+  "AuthorityID": "010",
+  "BusRouteType": 12,
+  "DepartureStopNameEn": "Gancheng Station",
+  "DepartureStopNameZh": "干城站",
+  "DestinationStopNameEn": "Shuili",
+  "DestinationStopNameZh": "水里",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "AllDayBus",
+    "OperatorID": "53",
+    "OperatorName": {
+     "En": "All Day Bus Co., Ltd.",
+     "Zh_tw": "總達客運"
+    },
+    "OperatorNo": "1702"
+   }
+  ],
+  "ProviderID": "010",
+  "RouteID": "6333",
+  "RouteMapImageUrl": "https://web.taiwanbus.tw/MISUploadData/Schematic/file/6333.jpg",
+  "RouteUID": "THB6333",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→水里[台灣好行集集線]",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Shuili(Taiwan Tourist)",
+    "OperatorIDs": [
+     "53"
+    ],
+    "SubRouteID": "6333D1",
+    "SubRouteUID": "THB6333D1",
+    "TaiwanTripName": {
+     "En": "Jiji Route",
+     "Zh_tw": "集集線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "水里→高鐵臺中站→臺中[台灣好行集集線]",
+    "HeadsignEn": "Shuili→HSR Taichung Station→Taichung(Taiwan Tourist)",
+    "OperatorIDs": [
+     "53"
+    ],
+    "SubRouteID": "6333D2",
+    "SubRouteUID": "THB6333D2",
+    "TaiwanTripName": {
+     "En": "Jiji Route",
+     "Zh_tw": "集集線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T18:53:18+08:00"
+ },
+ {
+  "AuthorityID": "010",
+  "BusRouteType": 12,
+  "DepartureStopNameEn": "Caotun",
+  "DepartureStopNameZh": "草屯",
+  "DestinationStopNameEn": "Taiya Resort",
+  "DestinationStopNameZh": "泰雅渡假村",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "NantouBus",
+    "OperatorID": "64",
+    "OperatorName": {
+     "En": "Nantou Bus Co., Ltd.",
+     "Zh_tw": "南投客運"
+    },
+    "OperatorNo": "0902"
+   }
+  ],
+  "ProviderID": "010",
+  "RouteID": "6653",
+  "RouteMapImageUrl": "https://web.taiwanbus.tw/MISUploadData/Schematic/file/6653.jpg",
+  "RouteUID": "THB6653",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "草屯→泰雅渡假村(延駛高鐵臺中站)(台灣好行北港溪線)",
+    "HeadsignEn": "HSR Taichung Station－Caotun－Ayayal Resort(Beigang River Shuttle bus)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6653C1",
+    "SubRouteUID": "THB6653C1",
+    "TaiwanTripName": {
+     "En": "Beigang River Route",
+     "Zh_tw": "北港溪線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "泰雅渡假村→草屯(延駛高鐵臺中站)(台灣好行北港溪線）",
+    "HeadsignEn": "Ayayal Resort－Caotun－HSR Taichung Station(Beigang River Shuttle bus)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6653C2",
+    "SubRouteUID": "THB6653C2",
+    "TaiwanTripName": {
+     "En": "Beigang River Route",
+     "Zh_tw": "北港溪線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T18:53:18+08:00"
+ },
+ {
+  "AuthorityID": "010",
+  "BusRouteType": 12,
+  "DepartureStopNameEn": "Taichung Transit Center",
+  "DepartureStopNameZh": "臺中轉運中心",
+  "DestinationStopNameEn": "Sun Moon Lake",
+  "DestinationStopNameZh": "日月潭",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "NantouBus",
+    "OperatorID": "64",
+    "OperatorName": {
+     "En": "Nantou Bus Co., Ltd.",
+     "Zh_tw": "南投客運"
+    },
+    "OperatorNo": "0902"
+   }
+  ],
+  "ProviderID": "010",
+  "RouteID": "6670",
+  "RouteMapImageUrl": "https://web.taiwanbus.tw/MISUploadData/Schematic/file/6670.jpg",
+  "RouteUID": "THB6670",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→埔里→日月潭[經國道6號、九族文化村]",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Puli→Sun Moon Lake(Via National Freeway No.6、Formosa Aboriginal Culture Village)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670A1",
+    "SubRouteUID": "THB6670A1",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "日月潭→埔里→高鐵臺中站→臺中[經國道6號、九族文化村]",
+    "HeadsignEn": "Sun Moon Lake→Puli→HSR Taichung Station→Taichung(Via National Freeway No.6、Formosa Aboriginal Culture Village)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670A2",
+    "SubRouteUID": "THB6670A2",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→日月潭[台灣好行日月潭線]",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Sun Moon Lake(Taiwan Tourist Shuttle Sun Moon Lake Route)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670B1",
+    "SubRouteUID": "THB6670B1",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "日月潭→高鐵臺中站→臺中[台灣好行日月潭線]",
+    "HeadsignEn": "Sun Moon Lake→HSR Taichung Station→Taichung(Taiwan Tourist Shuttle Sun Moon Lake Route)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670B2",
+    "SubRouteUID": "THB6670B2",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→埔里→日月潭(台灣好行日月潭線繞駛中台禪寺)",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Puli→Sun Moon Lake( Taiwan Tourist Shuttle Sun Moon Lake Route VIA Chung Tai Chan Monastery)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670C1",
+    "SubRouteUID": "THB6670C1",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "日月潭→埔里→高鐵臺中站→臺中[經國道6號、繞駛中台禪寺]",
+    "HeadsignEn": "Sun Moon Lake→Puli→HSR Taichung Station→Taichung(Via National Freeway No. 6、Chung Tai Chan Monastery)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670C2",
+    "SubRouteUID": "THB6670C2",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→埔里→日月潭[經國道6號]",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Puli→Sun Moon Lake(Via National Freeway No.6)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670D1",
+    "SubRouteUID": "THB6670D1",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "日月潭→埔里→高鐵臺中站→臺中[經國道6號]",
+    "HeadsignEn": "Sun Moon Lake→Puli→HSR Taichung Station→Taichung(Via National Freeway No.6)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670D2",
+    "SubRouteUID": "THB6670D2",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→日月潭[台灣好行日月潭線延駛臺中航空站]",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Sun Moon Lake(Taiwan Tourist Shuttle Sun Moon Lake Route VIA Taichung Airport)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670E1",
+    "SubRouteUID": "THB6670E1",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "日月潭→高鐵臺中站→臺中[台灣好行日月潭線延駛臺中航空站]",
+    "HeadsignEn": "Sun Moon Lake→HSR Taichung Station→Taichung(Taiwan Tourist Shuttle Sun Moon Lake Route VIA Taichung Airport)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670E2",
+    "SubRouteUID": "THB6670E2",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→日月潭[台灣好行日月潭線延駛向山行政中心]",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Sun Moon Lake(Taiwan Tourist Shuttle Sun Moon Lake Route VIA Xiangshan Visitor Center)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670F1",
+    "SubRouteUID": "THB6670F1",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "日月潭→高鐵臺中站→臺中[台灣好行日月潭線延駛向山行政中心]",
+    "HeadsignEn": "Sun Moon Lake→HSR Taichung Station→Taichung(Taiwan Tourist Shuttle Sun Moon Lake Route VIA Xiangshan Visitor Center)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670F2",
+    "SubRouteUID": "THB6670F2",
+    "TaiwanTripName": {
+     "En": "Sun Moon Lake Route",
+     "Zh_tw": "日月潭線"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "臺中→高鐵臺中站→埔里(經國道6號)[台灣好行埔里線]",
+    "HeadsignEn": "Taichung→HSR Taichung Station→Puli[Via National Freeway No.6](Taiwan Tourist Shuttle Puli Route)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670H1",
+    "SubRouteUID": "THB6670H1",
+    "TaiwanTripName": {
+     "En": "Puli Route",
+     "Zh_tw": "埔里線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "埔里→高鐵臺中站→臺中(經國道6號)[台灣好行埔里線]",
+    "HeadsignEn": "Puli→HSR Taichung Station→Taichung[Via National Freeway No.6](Taiwan Tourist Shuttle Puli Route)",
+    "OperatorIDs": [
+     "64"
+    ],
+    "SubRouteID": "6670H2",
+    "SubRouteUID": "THB6670H2",
+    "TaiwanTripName": {
+     "En": "Puli Route",
+     "Zh_tw": "埔里線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T18:53:18+08:00"
+ },
+ {
+  "AuthorityID": "010",
+  "BusRouteType": 12,
+  "DepartureStopNameEn": "Taichung Transit Center",
+  "DepartureStopNameZh": "臺中轉運中心",
+  "DestinationStopNameEn": "Xitou",
+  "DestinationStopNameZh": "溪頭",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ChangHuaBus",
+    "OperatorID": "60",
+    "OperatorName": {
+     "En": "Chang Hua Bus Co., Ltd.",
+     "Zh_tw": "彰化客運"
+    },
+    "OperatorNo": "1403"
+   },
+   {
+    "OperatorCode": "YuanLinBus",
+    "OperatorID": "61",
+    "OperatorName": {
+     "En": "Yuan Lin Bus Co., Ltd.",
+     "Zh_tw": "員林客運"
+    },
+    "OperatorNo": "1001"
+   },
+   {
+    "OperatorCode": "NantouBus",
+    "OperatorID": "64",
+    "OperatorName": {
+     "En": "Nantou Bus Co., Ltd.",
+     "Zh_tw": "南投客運"
+    },
+    "OperatorNo": "0902"
+   }
+  ],
+  "ProviderID": "010",
+  "RouteID": "6883",
+  "RouteMapImageUrl": "https://web.taiwanbus.tw/MISUploadData/Schematic/file/6883.jpg",
+  "RouteUID": "THB6883",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "臺中→溪頭(經高鐵臺中站)(台灣好行溪頭線)",
+    "HeadsignEn": "Taichung→Xitou(Via HSR Taichung Station)(Taiwan Tourist Xitou Route)",
+    "OperatorIDs": [
+     "60",
+     "61",
+     "64"
+    ],
+    "SubRouteID": "688301",
+    "SubRouteUID": "THB688301",
+    "TaiwanTripName": {
+     "En": "Xitou Line – Departing from Taichung",
+     "Zh_tw": "溪頭線-台中出發"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "溪頭→臺中(經高鐵臺中站)(台灣好行溪頭線)",
+    "HeadsignEn": "Xitou→Taichung(Via HSR Taichung Station)(Taiwan Tourist Xitou Route)",
+    "OperatorIDs": [
+     "60",
+     "61",
+     "64"
+    ],
+    "SubRouteID": "688302",
+    "SubRouteUID": "THB688302",
+    "TaiwanTripName": {
+     "En": "Xitou Line – Departing from Taichung",
+     "Zh_tw": "溪頭線-台中出發"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "干城站→溪頭(經霧峰及國道3號)",
+    "HeadsignEn": "Taichung→Xitou(Via Wufeng and National Freeway No.3)",
+    "OperatorIDs": [
+     "61"
+    ],
+    "SubRouteID": "6883C1",
+    "SubRouteUID": "THB6883C1",
+    "TaiwanTripName": {
+     "En": "Xitou Route-From Taichung(Via Wufeng)",
+     "Zh_tw": "溪頭線-台中出發(經霧峰)"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "溪頭→干城站(經霧峰及國道3號)",
+    "HeadsignEn": "Xitou→Taichung(Via Wufeng and National Freeway No.3)",
+    "OperatorIDs": [
+     "61"
+    ],
+    "SubRouteID": "6883C2",
+    "SubRouteUID": "THB6883C2",
+    "TaiwanTripName": {
+     "En": "Xitou Route-From Taichung(Via Wufeng)",
+     "Zh_tw": "溪頭線-台中出發(經霧峰)"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T18:53:18+08:00"
+ },
+ {
+  "AuthorityID": "010",
+  "BusRouteType": 12,
+  "DepartureStopNameEn": "HSR Taichung Station",
+  "DepartureStopNameZh": "高鐵臺中站",
+  "DestinationStopNameEn": "Taiwan Glass Gallery",
+  "DestinationStopNameZh": "臺灣玻璃博物館",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ChangHuaBus",
+    "OperatorID": "60",
+    "OperatorName": {
+     "En": "Chang Hua Bus Co., Ltd.",
+     "Zh_tw": "彰化客運"
+    },
+    "OperatorNo": "1403"
+   }
+  ],
+  "ProviderID": "010",
+  "RouteID": "6936",
+  "RouteMapImageUrl": "https://web.taiwanbus.tw/MISUploadData/Schematic/file/6936.jpg",
+  "RouteUID": "THB6936",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "Headsign": "高鐵臺中站→鹿港(台灣好行鹿港祈福線)",
+    "HeadsignEn": "HSR Taichung Station→Lugang(Taiwan Tourist Lukang Route)",
+    "OperatorIDs": [
+     "60"
+    ],
+    "SubRouteID": "693601",
+    "SubRouteUID": "THB693601",
+    "TaiwanTripName": {
+     "En": "Lukang Blessing Line",
+     "Zh_tw": "鹿港祈福線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "鹿港→高鐵臺中站(台灣好行鹿港祈福線)",
+    "HeadsignEn": "Lugang→HSR Taichung Station(Taiwan Tourist Lukang Route)",
+    "OperatorIDs": [
+     "60"
+    ],
+    "SubRouteID": "693602",
+    "SubRouteUID": "THB693602",
+    "TaiwanTripName": {
+     "En": "Lukang Blessing Line",
+     "Zh_tw": "鹿港祈福線"
+    }
+   },
+   {
+    "Direction": 0,
+    "Headsign": "高鐵台中站→鹿港(經國道1號)(台灣好行鹿港祈福快線)",
+    "HeadsignEn": "HSR Taichung Station→Lugang(Via Freeway No.1)(Taiwan Tourist Lukang Blessing Express)",
+    "OperatorIDs": [
+     "60"
+    ],
+    "SubRouteID": "6936A1",
+    "SubRouteUID": "THB6936A1",
+    "TaiwanTripName": {
+     "En": "Lukang Blessing Express Line",
+     "Zh_tw": "鹿港祈福快線"
+    }
+   },
+   {
+    "Direction": 1,
+    "Headsign": "鹿港→高鐵台中站(經國道1號)(台灣好行鹿港祈福快線)",
+    "HeadsignEn": "Lugang→ HSR Taichung Station(Via Freeway No.1)(Taiwan Tourist Lukang Blessing Express)",
+    "OperatorIDs": [
+     "60"
+    ],
+    "SubRouteID": "6936A2",
+    "SubRouteUID": "THB6936A2",
+    "TaiwanTripName": {
+     "En": "Lukang Blessing Express Line",
+     "Zh_tw": "鹿港祈福快線"
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T18:53:18+08:00"
+ }
+]

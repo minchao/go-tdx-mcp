@@ -1,0 +1,36 @@
+[
+ {
+  "AirportID": "TSA",
+  "AirportName": {
+   "En": "Songshan Airport",
+   "Zh_tw": "臺北松山國際機場"
+  },
+  "Ceiling": "800 FT",
+  "CityName": {
+   "En": "Taipei",
+   "Zh_tw": "臺北"
+  },
+  "CountryName": {
+   "En": "Taiwan",
+   "Zh_tw": "臺灣"
+  },
+  "MetarText": "METAR RCSS 191130Z 11005KT 9000 -RA FEW008 SCT025 BKN040 19/18 Q1019 NOSIG RMK A3010(J)=",
+  "MetarTime": "2026-12-19T19:30:00+08:00",
+  "ObservationTime": "2026-12-19T19:30:00+08:00",
+  "StationID": "RCSS",
+  "StationPosition": {
+   "GeoHash": "wsqqtgzcd",
+   "PositionLat": 25.06972,
+   "PositionLon": 121.5525
+  },
+  "Temperature": "19°C",
+  "UpdateTime": "2026-12-19T19:58:50+08:00",
+  "Visibility": "9000 M",
+  "WeatherDescription": {
+   "En": "Rain",
+   "Zh_tw": "雨"
+  },
+  "WindDirection": "110 degree",
+  "WindSpeed": "5 KT"
+ }
+]

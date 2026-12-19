@@ -1,0 +1,549 @@
+{
+ "AuthorityCode": "TRA",
+ "SrcUpdateInterval": -1,
+ "SrcUpdateTime": "2026-12-19T04:00:00+08:00",
+ "Stations": [
+  {
+   "StationAddress": "807001高雄市三民區港西里建國二路 318 號",
+   "StationClass": "0",
+   "StationID": "4400",
+   "StationName": {
+    "En": "Kaohsiung",
+    "Ja": "高雄",
+    "Kr": "까오숑",
+    "Zh_tw": "高雄"
+   },
+   "StationPhone": "07-2352376",
+   "StationPosition": {
+    "PositionLat": 22.63946,
+    "PositionLon": 120.30292
+   },
+   "StationUID": "TRA-4400",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/4400"
+  },
+  {
+   "StationAddress": "813014高雄市左營區翠華路1050號地下1層",
+   "StationClass": "4",
+   "StationID": "4350",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左営",
+    "Kr": "줘잉",
+    "Zh_tw": "左營"
+   },
+   "StationPhone": "07-5887835",
+   "StationPosition": {
+    "PositionLat": 22.67445,
+    "PositionLon": 120.29401
+   },
+   "StationUID": "TRA-4350",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/4350"
+  },
+  {
+   "StationAddress": "115018臺北市南港區南港里南港路一段313號",
+   "StationClass": "1",
+   "StationID": "0980",
+   "StationName": {
+    "En": "Nangang",
+    "Ja": "南港",
+    "Kr": "난강",
+    "Zh_tw": "南港"
+   },
+   "StationPhone": "02-27838645",
+   "StationPosition": {
+    "PositionLat": 25.05348,
+    "PositionLon": 121.60706
+   },
+   "StationUID": "TRA-0980",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/0980"
+  },
+  {
+   "StationAddress": "110417臺北市信義區松山路 11 號B1F",
+   "StationClass": "1",
+   "StationID": "0990",
+   "StationName": {
+    "En": "Songshan",
+    "Ja": "松山",
+    "Kr": "송산",
+    "Zh_tw": "松山"
+   },
+   "StationPhone": "02-27673819",
+   "StationPosition": {
+    "PositionLat": 25.04927,
+    "PositionLon": 121.57906
+   },
+   "StationUID": "TRA-0990",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/0990"
+  },
+  {
+   "StationAddress": "100230臺北市中正區黎明里北平西路 3 號",
+   "StationClass": "0",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Kr": "타이베이",
+    "Zh_tw": "臺北"
+   },
+   "StationPhone": "02-23713558",
+   "StationPosition": {
+    "PositionLat": 25.04775,
+    "PositionLon": 121.51711
+   },
+   "StationUID": "TRA-1000",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/1000"
+  },
+  {
+   "StationAddress": "100230臺北市中正區",
+   "StationClass": "4",
+   "StationID": "1001",
+   "StationName": {
+    "En": "Taipei Surround Island",
+    "Ja": "台北サラウンドアイランド",
+    "Kr": "타이베이 서라운드 아일랜드",
+    "Zh_tw": "臺北-環島"
+   },
+   "StationPhone": "",
+   "StationPosition": {
+    "PositionLat": 25.04774,
+    "PositionLon": 121.51711
+   },
+   "StationUID": "TRA-1001",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/1001"
+  },
+  {
+   "StationAddress": "108220臺北市萬華區富福里康定路 382 號",
+   "StationClass": "1",
+   "StationID": "1010",
+   "StationName": {
+    "En": "Wanhua",
+    "Ja": "萬華",
+    "Kr": "완화",
+    "Zh_tw": "萬華"
+   },
+   "StationPhone": "02-23020481",
+   "StationPosition": {
+    "PositionLat": 25.03339,
+    "PositionLon": 121.49996
+   },
+   "StationUID": "TRA-1010",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/1010"
+  },
+  {
+   "StationAddress": "437105臺中市大甲區孟春里中山路二段 140 巷 8 號",
+   "StationClass": "4",
+   "StationID": "2190",
+   "StationName": {
+    "En": "Rinan",
+    "Ja": "日南",
+    "Kr": "르난",
+    "Zh_tw": "日南"
+   },
+   "StationPhone": "04-26816113",
+   "StationPosition": {
+    "PositionLat": 24.37815,
+    "PositionLon": 120.65412
+   },
+   "StationUID": "TRA-2190",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2190"
+  },
+  {
+   "StationAddress": "437003臺中市大甲區大甲里中山路一段 828 號",
+   "StationClass": "2",
+   "StationID": "2200",
+   "StationName": {
+    "En": "Dajia",
+    "Ja": "大甲",
+    "Kr": "다자",
+    "Zh_tw": "大甲"
+   },
+   "StationPhone": "04-26872022",
+   "StationPosition": {
+    "PositionLat": 24.34448,
+    "PositionLon": 120.62702
+   },
+   "StationUID": "TRA-2200",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2200"
+  },
+  {
+   "StationAddress": "43642臺中市清水區頂湳里甲南路 2 號",
+   "StationClass": "2",
+   "StationID": "2210",
+   "StationName": {
+    "En": "Taichung Port",
+    "Ja": "台中港",
+    "Kr": "타이종강",
+    "Zh_tw": "臺中港"
+   },
+   "StationPhone": "04-26225374",
+   "StationPosition": {
+    "PositionLat": 24.30441,
+    "PositionLon": 120.60231
+   },
+   "StationUID": "TRA-2210",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2210"
+  },
+  {
+   "StationAddress": "436109臺中市清水區南社里中正街 115 號",
+   "StationClass": "3",
+   "StationID": "2220",
+   "StationName": {
+    "En": "Qingshui",
+    "Ja": "清水",
+    "Kr": "칭쉐이",
+    "Zh_tw": "清水"
+   },
+   "StationPhone": "04-26222021",
+   "StationPosition": {
+    "PositionLat": 24.26364,
+    "PositionLon": 120.56918
+   },
+   "StationUID": "TRA-2220",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2220"
+  },
+  {
+   "StationAddress": "43353臺中市沙鹿區沙鹿里中正街 94 號",
+   "StationClass": "2",
+   "StationID": "2230",
+   "StationName": {
+    "En": "Shalu",
+    "Ja": "沙鹿",
+    "Kr": "사루",
+    "Zh_tw": "沙鹿"
+   },
+   "StationPhone": "04-26625057",
+   "StationPosition": {
+    "PositionLat": 24.23702,
+    "PositionLon": 120.55752
+   },
+   "StationUID": "TRA-2230",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2230"
+  },
+  {
+   "StationAddress": "43450臺中市龍井區龍泉里龍新路 1 號",
+   "StationClass": "3",
+   "StationID": "2240",
+   "StationName": {
+    "En": "Longjing",
+    "Ja": "龍井",
+    "Kr": "롱징",
+    "Zh_tw": "龍井"
+   },
+   "StationPhone": "04-26355578",
+   "StationPosition": {
+    "PositionLat": 24.19748,
+    "PositionLon": 120.54335
+   },
+   "StationUID": "TRA-2240",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2240"
+  },
+  {
+   "StationAddress": "43242臺中市大肚區頂街里平和街 121 號",
+   "StationClass": "3",
+   "StationID": "2250",
+   "StationName": {
+    "En": "Dadu",
+    "Ja": "大肚",
+    "Kr": "다두",
+    "Zh_tw": "大肚"
+   },
+   "StationPhone": "04-26992523",
+   "StationPosition": {
+    "PositionLat": 24.15417,
+    "PositionLon": 120.54249
+   },
+   "StationUID": "TRA-2250",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2250"
+  },
+  {
+   "StationAddress": "43245臺中市大肚區王田里追分街 13 號",
+   "StationClass": "3",
+   "StationID": "2260",
+   "StationName": {
+    "En": "Zhuifen",
+    "Ja": "追分",
+    "Kr": "줴이펀",
+    "Zh_tw": "追分"
+   },
+   "StationPhone": "04-26933106",
+   "StationPosition": {
+    "PositionLat": 24.12051,
+    "PositionLon": 120.57018
+   },
+   "StationUID": "TRA-2260",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/2260"
+  },
+  {
+   "StationAddress": "42156臺中市后里區泰安里安眉路 37 之 12 號",
+   "StationClass": "4",
+   "StationID": "3210",
+   "StationName": {
+    "En": "Tai'an",
+    "Ja": "泰安",
+    "Kr": "타이안",
+    "Zh_tw": "泰安"
+   },
+   "StationPhone": "04-25586540",
+   "StationPosition": {
+    "PositionLat": 24.33146,
+    "PositionLon": 120.74181
+   },
+   "StationUID": "TRA-3210",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3210"
+  },
+  {
+   "StationAddress": "42142臺中市后里區義里里甲后路一段 1 號",
+   "StationClass": "3",
+   "StationID": "3220",
+   "StationName": {
+    "En": "Houli",
+    "Ja": "后里",
+    "Kr": "호우리",
+    "Zh_tw": "后里"
+   },
+   "StationPhone": "04-25562038",
+   "StationPosition": {
+    "PositionLat": 24.30933,
+    "PositionLon": 120.73288
+   },
+   "StationUID": "TRA-3220",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3220"
+  },
+  {
+   "StationAddress": "420020臺中市豐原區豐原里中正路 1-1號",
+   "StationClass": "1",
+   "StationID": "3230",
+   "StationName": {
+    "En": "Fengyuan",
+    "Ja": "豊原",
+    "Kr": "펑위엔",
+    "Zh_tw": "豐原"
+   },
+   "StationPhone": "04-25207950#32",
+   "StationPosition": {
+    "PositionLat": 24.25438,
+    "PositionLon": 120.72374
+   },
+   "StationUID": "TRA-3230",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3230"
+  },
+  {
+   "StationAddress": "427001臺中市潭子區潭豐路二段747號",
+   "StationClass": "4",
+   "StationID": "3240",
+   "StationName": {
+    "En": "Lilin",
+    "Ja": "栗林",
+    "Kr": "리린",
+    "Zh_tw": "栗林"
+   },
+   "StationPhone": "04-25391401",
+   "StationPosition": {
+    "PositionLat": 24.23461,
+    "PositionLon": 120.7106
+   },
+   "StationUID": "TRA-3240",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3240"
+  },
+  {
+   "StationAddress": "42751臺中市潭子區中山路二段352-1號",
+   "StationClass": "3",
+   "StationID": "3250",
+   "StationName": {
+    "En": "Tanzi",
+    "Ja": "潭子",
+    "Kr": "탄즈",
+    "Zh_tw": "潭子"
+   },
+   "StationPhone": "04-25363852",
+   "StationPosition": {
+    "PositionLat": 24.21214,
+    "PositionLon": 120.70564
+   },
+   "StationUID": "TRA-3250",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3250"
+  },
+  {
+   "StationAddress": "42745臺中市潭子區頭張東路43巷8號",
+   "StationClass": "4",
+   "StationID": "3260",
+   "StationName": {
+    "En": "Toujiacuo",
+    "Ja": "頭家厝",
+    "Kr": "터우자춰",
+    "Zh_tw": "頭家厝"
+   },
+   "StationPhone": "04-25391426",
+   "StationPosition": {
+    "PositionLat": 24.19572,
+    "PositionLon": 120.70398
+   },
+   "StationUID": "TRA-3260",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3260"
+  },
+  {
+   "StationAddress": "406015臺中市北屯區舊社里松竹路一段1473巷100號",
+   "StationClass": "4",
+   "StationID": "3270",
+   "StationName": {
+    "En": "Songzhu",
+    "Ja": "松竹",
+    "Kr": "쑹주",
+    "Zh_tw": "松竹"
+   },
+   "StationPhone": "04-22473033",
+   "StationPosition": {
+    "PositionLat": 24.18035,
+    "PositionLon": 120.70193
+   },
+   "StationUID": "TRA-3270",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3270"
+  },
+  {
+   "StationAddress": "406008臺中市北屯區北興里東光路 665 號",
+   "StationClass": "4",
+   "StationID": "3280",
+   "StationName": {
+    "En": "Taiyuan",
+    "Ja": "太原",
+    "Kr": "타이위엔",
+    "Zh_tw": "太原"
+   },
+   "StationPhone": "04-22313926",
+   "StationPosition": {
+    "PositionLat": 24.16449,
+    "PositionLon": 120.69988
+   },
+   "StationUID": "TRA-3280",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3280"
+  },
+  {
+   "StationAddress": "401005臺中市東區東南里東光路 161號",
+   "StationClass": "4",
+   "StationID": "3290",
+   "StationName": {
+    "En": "Jingwu",
+    "Ja": "精武",
+    "Kr": "징우",
+    "Zh_tw": "精武"
+   },
+   "StationPhone": "04-23606501",
+   "StationPosition": {
+    "PositionLat": 24.14887,
+    "PositionLon": 120.69784
+   },
+   "StationUID": "TRA-3290",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3290"
+  },
+  {
+   "StationAddress": "400005臺中市中區綠川里臺灣大道一段 1 號",
+   "StationClass": "0",
+   "StationID": "3300",
+   "StationName": {
+    "En": "Taichung",
+    "Ja": "台中",
+    "Kr": "타이종",
+    "Zh_tw": "臺中"
+   },
+   "StationPhone": "04-22227236",
+   "StationPosition": {
+    "PositionLat": 24.13728,
+    "PositionLon": 120.68691
+   },
+   "StationUID": "TRA-3300",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3300"
+  },
+  {
+   "StationAddress": "402019臺中市南區建國南路二段201號",
+   "StationClass": "4",
+   "StationID": "3310",
+   "StationName": {
+    "En": "Wuquan",
+    "Ja": "五権",
+    "Kr": "우취안",
+    "Zh_tw": "五權"
+   },
+   "StationPhone": "04-22601636",
+   "StationPosition": {
+    "PositionLat": 24.12877,
+    "PositionLon": 120.66654
+   },
+   "StationUID": "TRA-3310",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3310"
+  },
+  {
+   "StationAddress": "402026臺中市南區樹德里7鄰大慶街2段130號",
+   "StationClass": "4",
+   "StationID": "3320",
+   "StationName": {
+    "En": "Daqing",
+    "Ja": "大慶",
+    "Kr": "다칭",
+    "Zh_tw": "大慶"
+   },
+   "StationPhone": "04-22637940",
+   "StationPosition": {
+    "PositionLat": 24.11911,
+    "PositionLon": 120.64795
+   },
+   "StationUID": "TRA-3320",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3320"
+  },
+  {
+   "StationAddress": "41442臺中市烏日區烏日里三民街 258 號",
+   "StationClass": "4",
+   "StationID": "3330",
+   "StationName": {
+    "En": "Wuri",
+    "Ja": "烏日",
+    "Kr": "우르",
+    "Zh_tw": "烏日"
+   },
+   "StationPhone": "04-23381071",
+   "StationPosition": {
+    "PositionLat": 24.10867,
+    "PositionLon": 120.62244
+   },
+   "StationUID": "TRA-3330",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3330"
+  },
+  {
+   "StationAddress": "41456臺中市烏日區三和里高鐵東一路 26 號",
+   "StationClass": "2",
+   "StationID": "3340",
+   "StationName": {
+    "En": "Xinwuri",
+    "Ja": "新烏日",
+    "Kr": "신우르",
+    "Zh_tw": "新烏日"
+   },
+   "StationPhone": "04-23376883",
+   "StationPosition": {
+    "PositionLat": 24.10937,
+    "PositionLon": 120.61421
+   },
+   "StationUID": "TRA-3340",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3340"
+  },
+  {
+   "StationAddress": "414012臺中市烏日區榮泉里中山路三段 550 號",
+   "StationClass": "3",
+   "StationID": "3350",
+   "StationName": {
+    "En": "Chenggong",
+    "Ja": "成功",
+    "Kr": "청공",
+    "Zh_tw": "成功"
+   },
+   "StationPhone": "04-23371986",
+   "StationPosition": {
+    "PositionLat": 24.11424,
+    "PositionLon": 120.59021
+   },
+   "StationUID": "TRA-3350",
+   "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/3350"
+  }
+ ],
+ "UpdateInterval": 14400,
+ "UpdateTime": "2026-12-19T07:01:41+08:00"
+}

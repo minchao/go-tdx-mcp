@@ -1,0 +1,54 @@
+[
+ {
+  "RouteUID": "THB9001",
+  "RouteID": "9001",
+  "RouteName": {
+   "Zh_tw": "9001"
+  },
+  "SubRouteUID": "THB90010",
+  "SubRouteID": "THB90010",
+  "SubRouteName": {
+   "Zh_tw": "9001"
+  },
+  "Direction": 0,
+  "Operators": [
+   {
+    "OperatorID": "1",
+    "OperatorNo": "1",
+    "OperatorName": {
+     "Zh_tw": "國光客運"
+    }
+   }
+  ],
+  "Stops": [
+   {
+    "StopUID": "THB1",
+    "StopID": "1",
+    "StopName": {
+     "Zh_tw": "松山車站"
+    },
+    "StopSequence": 1,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.01,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "THB2",
+    "StopID": "2",
+    "StopName": {
+     "Zh_tw": "桃園"
+    },
+    "StopSequence": 2,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.02,
+     "PositionLon": 121.5
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1
+ }
+]

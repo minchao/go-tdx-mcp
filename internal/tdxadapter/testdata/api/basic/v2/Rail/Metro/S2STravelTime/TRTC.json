@@ -1,0 +1,4 @@
+[{"LineNo":"R","LineID":"R","RouteID":"R-X","TrainType":1,"TravelTimes":[
+  {"Sequence":1,"FromStationID":"R10","FromStationName":{"Zh_tw":"台北車站"},"ToStationID":"X01","ToStationName":{"Zh_tw":"虛構站"},"RunTime":120,"StopTime":0},
+  {"Sequence":2,"FromStationID":"X01","FromStationName":{"Zh_tw":"虛構站"},"ToStationID":"G07","ToStationName":{"Zh_tw":"公館"},"RunTime":150,"StopTime":30}],
+  "SrcUpdateTime":"2026-01-01T00:00:00+08:00","UpdateTime":"2026-01-01T00:00:00+08:00","VersionID":1}]

@@ -1,0 +1,21 @@
+{
+ "Alerts": [
+  {
+   "AlertID": "16f72431-7b05-483c-8e35-a9d612fdbec8",
+   "Cause": "0",
+   "Department": "航港局",
+   "Description": "全線營運正常",
+   "Effect": 0,
+   "PublishTime": "2026-12-19T16:48:07+08:00",
+   "Scope": {},
+   "Status": 1,
+   "Title": "全線營運正常",
+   "UpdateTime": "2026-12-19T16:48:07+08:00"
+  }
+ ],
+ "AuthorityCode": "MPB",
+ "SrcUpdateInterval": 60,
+ "SrcUpdateTime": "2026-12-19T16:48:07+08:00",
+ "UpdateInterval": -1,
+ "UpdateTime": "2026-12-19T16:48:08+08:00"
+}

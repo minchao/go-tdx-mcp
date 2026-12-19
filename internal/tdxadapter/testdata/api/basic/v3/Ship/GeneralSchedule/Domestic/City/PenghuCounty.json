@@ -1,0 +1,19 @@
+{"AuthorityCode":"PEN","GeneralSchedules":[
+ {"Direction":0,"EffectiveDate":"2026/12/01","ExpireDate":"2027/11/30","Frequencies":[],"OperatorID":"X","RouteID":"T01","RouteName":{"Zh_tw":"測試港-甲島-乙島"},
+  "TimeTables":[
+   {"TripID":"a","ServiceDay":{"Monday":1,"Tuesday":1,"Wednesday":1,"Thursday":1,"Friday":1,"Saturday":1,"Sunday":1,"NationalHolidays":1},
+    "StopTimes":[{"StopSequence":2,"PortName":{"Zh_tw":"甲島"},"ArrivalTime":"09:50","DepartureTime":"10:00"},{"StopSequence":1,"PortName":{"Zh_tw":"測試港"},"ArrivalTime":"","DepartureTime":"09:00"},{"StopSequence":3,"PortName":{"Zh_tw":"乙島"},"ArrivalTime":"10:40","DepartureTime":""}]},
+   {"TripID":"b","ServiceDay":{"Monday":1,"Tuesday":1,"Wednesday":1,"Thursday":1,"Friday":1,"Saturday":1,"Sunday":1,"NationalHolidays":1},
+    "StopTimes":[{"StopSequence":1,"PortName":{"Zh_tw":"測試港"},"ArrivalTime":"","DepartureTime":"07:00"},{"StopSequence":2,"PortName":{"Zh_tw":"甲島"},"ArrivalTime":"07:50","DepartureTime":""}]},
+   {"TripID":"c","ServiceDay":{"Monday":0,"Tuesday":0,"Wednesday":0,"Thursday":0,"Friday":0,"Saturday":1,"Sunday":1,"NationalHolidays":1},
+    "StopTimes":[{"StopSequence":1,"PortName":{"Zh_tw":"測試港"},"ArrivalTime":"","DepartureTime":"14:00"},{"StopSequence":2,"PortName":{"Zh_tw":"乙島"},"ArrivalTime":"15:30","DepartureTime":""}]}
+  ]},
+ {"Direction":1,"EffectiveDate":"2026/12/01","ExpireDate":"2027/11/30","Frequencies":[],"OperatorID":"X","RouteID":"T01","RouteName":{"Zh_tw":"測試港-甲島-乙島"},
+  "TimeTables":[
+   {"TripID":"d","ServiceDay":{"Monday":1,"Tuesday":1,"Wednesday":1,"Thursday":1,"Friday":1,"Saturday":1,"Sunday":1,"NationalHolidays":1},
+    "StopTimes":[{"StopSequence":1,"PortName":{"Zh_tw":"乙島"},"ArrivalTime":"","DepartureTime":"16:00"},{"StopSequence":2,"PortName":{"Zh_tw":"測試港"},"ArrivalTime":"17:30","DepartureTime":""}]}
+  ]},
+ {"Direction":0,"EffectiveDate":"2026/01/01","ExpireDate":"2026/06/30","Frequencies":[],"OperatorID":"X","RouteID":"OLD","RouteName":{"Zh_tw":"已過期航線"},
+  "TimeTables":[{"TripID":"e","ServiceDay":{"Monday":1,"Tuesday":1,"Wednesday":1,"Thursday":1,"Friday":1,"Saturday":1,"Sunday":1},
+    "StopTimes":[{"StopSequence":1,"PortName":{"Zh_tw":"測試港"},"DepartureTime":"12:00","ArrivalTime":""},{"StopSequence":2,"PortName":{"Zh_tw":"甲島"},"ArrivalTime":"13:00","DepartureTime":""}]}]}
+],"UpdateInterval":86400,"SrcUpdateInterval":86400,"SrcUpdateTime":"2026-12-01T00:00:00+08:00","VersionID":1}

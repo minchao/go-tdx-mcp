@@ -1,0 +1,74 @@
+[
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "高雄市",
+  "LocationCityCode": "KHH",
+  "LocationTown": "新興區",
+  "LocationTownCode": "64000060",
+  "SrcUpdateTime": "2024-09-12T04:40:00+08:00",
+  "StationAddress": "高雄市新興區中山一路115號地下一樓",
+  "StationID": "R10",
+  "StationName": {
+   "En": "Formosa Boulevard",
+   "Ja": null,
+   "Ko": null,
+   "Zh_tw": "美麗島"
+  },
+  "StationPosition": {
+   "GeoHash": "wsj89xcjr",
+   "PositionLat": 22.631393,
+   "PositionLon": 120.301994
+  },
+  "StationUID": "KRTC-R10",
+  "UpdateTime": "2026-12-19T17:21:46+08:00",
+  "VersionID": 1254
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "高雄市",
+  "LocationCityCode": "KHH",
+  "LocationTown": "左營區",
+  "LocationTownCode": "64000030",
+  "SrcUpdateTime": "2024-09-12T04:40:00+08:00",
+  "StationAddress": "高雄市左營區高鐵路107號地下一層",
+  "StationID": "R16",
+  "StationName": {
+   "En": "Zuoying",
+   "Ja": null,
+   "Ko": null,
+   "Zh_tw": "左營"
+  },
+  "StationPosition": {
+   "GeoHash": "wsj91dq32",
+   "PositionLat": 22.688376,
+   "PositionLon": 120.308887
+  },
+  "StationUID": "KRTC-R16",
+  "UpdateTime": "2026-12-19T17:21:46+08:00",
+  "VersionID": 1254
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "高雄市",
+  "LocationCityCode": "KHH",
+  "LocationTown": "新興區",
+  "LocationTownCode": "64000060",
+  "SrcUpdateTime": "2024-09-12T04:40:00+08:00",
+  "StationAddress": "高雄市新興區中山一路115號地下一樓",
+  "StationID": "O5",
+  "StationName": {
+   "En": "Formosa Boulevard",
+   "Ja": null,
+   "Ko": null,
+   "Zh_tw": "美麗島"
+  },
+  "StationPosition": {
+   "GeoHash": "wsj89xfhs",
+   "PositionLat": 22.631278,
+   "PositionLon": 120.303254
+  },
+  "StationUID": "KRTC-O5",
+  "UpdateTime": "2026-12-19T17:21:46+08:00",
+  "VersionID": 1254
+ }
+]

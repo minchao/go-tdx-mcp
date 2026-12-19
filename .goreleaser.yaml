@@ -1,0 +1,57 @@
+version: 2
+
+project_name: go-tdx-mcp
+
+before:
+  hooks:
+    - go mod tidy
+    - go test -race ./...
+
+builds:
+  - id: tdx-mcp
+    main: ./cmd/tdx-mcp
+    binary: tdx-mcp
+    env:
+      - CGO_ENABLED=0
+    flags:
+      - -trimpath
+    goos:
+      - darwin
+      - linux
+      - windows
+    goarch:
+      - amd64
+      - arm64
+    ldflags:
+      - -s -w -X main.version={{.Version}}
+
+archives:
+  - formats: [tar.gz]
+    format_overrides:
+      - goos: windows
+        formats: [zip]
+
+checksum:
+  name_template: "checksums.txt"
+
+changelog:
+  sort: asc
+  filters:
+    exclude:
+      - "^docs:"
+      - "^test:"
+      - "^chore:"
+
+release:
+  github:
+    owner: minchao
+    name: go-tdx-mcp
+  # v1.0.0-rc.1 and the like are marked as pre-releases.
+  prerelease: auto
+  name_template: "v{{ .Version }}"
+  footer: |
+    ## Docker
+
+    ```bash
+    docker pull ghcr.io/minchao/go-tdx-mcp:{{ .Version }}
+    ```

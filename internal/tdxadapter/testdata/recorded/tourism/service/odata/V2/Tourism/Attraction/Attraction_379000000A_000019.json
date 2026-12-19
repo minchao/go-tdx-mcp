@@ -1,0 +1,54 @@
+{
+ "AlternateNames": [],
+ "AssetsClass": null,
+ "AttractionClasses": [
+  1,
+  3,
+  12,
+  25
+ ],
+ "AttractionID": "Attraction_379000000A_000019",
+ "AttractionName": "國立故宮博物院",
+ "Description": "國立故宮博物院於1965年在外雙溪落成，中國宮殿式的建築，一至三樓為展覽陳列空間，四樓為休憩茶座「三希堂」。藏有全世界最多的中華藝術寶藏，收藏品主要承襲自宋、元、明、清四朝，幾乎涵蓋了整部五千年的中國歷史，數量近70萬件，使國立故宮博物院擁有「中華文化寶庫」的美名。故宮博物院內有兩種故宮三寶，一為藝術學界內的故宮三寶，三幅北宋巨碑式水墨畫，但因許多年才展出一次，鮮少人能親眼見到，便又分支出民間版的故宮三寶，也就是翠玉白菜、肉形石、毛公鼎。此三寶因像華人民間小吃「酸菜白肉鍋」，故被封為此稱號。國立故宮博物院院區左右側各有一座園林，左側為至善園，右側為至德園。至善園為仿宋代建築而建的庭園，除每周一休園，其餘時間皆可入園參觀，園內有兩座池、三處涼亭，還有許多魚及小動物，非常適合一家大小前來賞園。至德園位於至善路與故宮路交叉口，目前為免費參觀。園區面積不大，入口處是一個別緻的古典圓拱門，園內有一座蓮荷池，夏日來此可以看到大量的蓮花盛開。不想假日人擠人參觀故宮的話，故宮還提供了線上故宮的部分，可以透過展覽搶先看觀賞各展覽介紹；利用典藏賞析欣賞各個藏品的美麗樣貌；奇幻互動還能讓你有如進入書畫中，一起感受古人的作品；如果還不夠，可以一同走進故宮，利用720° VR讓你彷彿置身於故宮裡，在虛擬實境空間探索各區域，並能隨時隨地觀看或聆聽展覽及藏品介紹，讓你在家猶如身在故宮。國立故宮博物院除了展覽品豐富以外，提供專業導覽，並定期舉辦各類文物研習課程、專題演講及巡迴展出活動，出版百種以上的刊物及專輯，實為世界的文化寶地，國立故宮博物院是來臺灣旅遊的必訪之地。(部分資料來源：國立故宮博物院)",
+ "Facilities": [],
+ "FeeInfo": "",
+ "Geometry": null,
+ "Images": [
+  {
+   "Description": null,
+   "Height": null,
+   "Keywords": [],
+   "Name": "故宮博物院正館是棟很有氣勢的建築",
+   "URL": "https://www.travel.taipei/content/images/attractions/221739/640x480_attractions-image-hrvtkvaowueb7-w8--qy9g.jpg",
+   "Width": null
+  }
+ ],
+ "IsAccessibleForFree": null,
+ "IsPublicAccess": 1,
+ "LocatedCities": [],
+ "MapURLs": [],
+ "Organizations": [],
+ "ParkingInfo": "",
+ "PaymentMethods": [],
+ "PositionLat": 25.10236,
+ "PositionLon": 121.54849,
+ "PostalAddress": {
+  "City": "臺北市",
+  "CityCode": "63000",
+  "StreetAddress": null,
+  "Town": "士林區",
+  "TownCode": "63000110",
+  "ZipCode": "111"
+ },
+ "Remarks": "",
+ "ReservationURLs": [],
+ "SameAsURLs": [],
+ "ServiceStatus": 1,
+ "ServiceTimeInfo": "",
+ "SocialMediaURLs": [],
+ "Tags": [],
+ "TrafficInfo": "",
+ "UpdateTime": "2026-05-20T11:55:06+08:00",
+ "VisitDuration": null,
+ "WebsiteUrl": ""
+}

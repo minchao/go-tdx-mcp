@@ -1,0 +1,1060 @@
+[
+ {
+  "Direction": 1,
+  "Frequencys": [
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 7,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 1,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 15,
+    "MinHeadwayMins": 10,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 1,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 7,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 1,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 15,
+    "MinHeadwayMins": 10,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 1,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   }
+  ],
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SubRouteID": "157462",
+  "SubRouteName": {
+   "En": "307",
+   "Zh_tw": "307莒光往板橋前站"
+  },
+  "SubRouteUID": "TPE157462",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "Direction": 0,
+  "Frequencys": [
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 7,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 1,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 15,
+    "MinHeadwayMins": 10,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 1,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 1,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 1
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "06:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "07:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "15:30",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "07:30"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "15:30"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "17:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 5,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 0,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   },
+   {
+    "EndTime": "21:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 7,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 1,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "05:00"
+   },
+   {
+    "EndTime": "22:10",
+    "MaxHeadwayMins": 15,
+    "MinHeadwayMins": 10,
+    "ServiceDay": {
+     "Friday": 0,
+     "Monday": 0,
+     "Saturday": 1,
+     "Sunday": 0,
+     "Thursday": 0,
+     "Tuesday": 0,
+     "Wednesday": 0
+    },
+    "StartTime": "21:00"
+   }
+  ],
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SubRouteID": "157463",
+  "SubRouteName": {
+   "En": "307",
+   "Zh_tw": "307莒光往撫遠街"
+  },
+  "SubRouteUID": "TPE157463",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ }
+]

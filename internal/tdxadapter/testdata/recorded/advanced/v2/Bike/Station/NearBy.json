@@ -1,0 +1,398 @@
+[
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 7,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 21, Sec. 4, Roosevelt Rd.",
+   "Zh_tw": "羅斯福路四段21號旁天橋下"
+  },
+  "StationID": "500101021",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Municipal MingChuan Elementary School(Side Gate)",
+   "Zh_tw": "YouBike2.0_銘傳國小側門"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9ekn",
+   "PositionLat": 25.01385,
+   "PositionLon": 121.53549
+  },
+  "StationUID": "TPE500101021",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 99,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "MRT Gongguan Sta. (Exit 2)",
+   "Zh_tw": "捷運公館站(2號出口)外側"
+  },
+  "StationID": "500101022",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta. (Exit 2)",
+   "Zh_tw": "YouBike2.0_捷運公館站(2號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9fdk",
+   "PositionLat": 25.01491,
+   "PositionLon": 121.53438
+  },
+  "StationUID": "TPE500101022",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 99,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "MRT Gongguan Sta.(Exit.3)(West)",
+   "Zh_tw": "捷運公館站(3號出口)西側"
+  },
+  "StationID": "500101181",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta.(Exit.3)",
+   "Zh_tw": "YouBike2.0_捷運公館站(3號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9fjv",
+   "PositionLat": 25.01551,
+   "PositionLon": 121.53374
+  },
+  "StationUID": "TPE500101181",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 32,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Sec. 4, Roosevelt Rd. \u0026 Sec. 3, Xinsheng S. Rd. Intersection (Southeast)",
+   "Zh_tw": "羅斯福路四段/新生南路三段(東北側)"
+  },
+  "StationID": "500101276",
+  "StationName": {
+   "En": "YouBike2.0_Roosevelt Rd. \u0026 Xinsheng S. Rd. Intersection",
+   "Zh_tw": "YouBike2.0_羅斯福新生南路口"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmd18z",
+   "PositionLat": 25.01604,
+   "PositionLon": 121.53316
+  },
+  "StationUID": "TPE500101276",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 34,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Sec. 3, Tingzhou Rd./ Siyuan St. intersection (Southeast)",
+   "Zh_tw": "汀州路三段思源街口東南側"
+  },
+  "StationID": "500106002",
+  "StationName": {
+   "En": "YouBike2.0_Tingzhou Rd. / Siyuan St. intersection (Southeast)",
+   "Zh_tw": "YouBike2.0_汀州思源街口東南側"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9bc4",
+   "PositionLat": 25.014697,
+   "PositionLon": 121.531908
+  },
+  "StationUID": "TPE500106002",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 12,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No.68, Sec. 4, Roosevelt Rd.",
+   "Zh_tw": "羅斯福路四段68號"
+  },
+  "StationID": "500106003",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta. (Exit 1)",
+   "Zh_tw": "YouBike2.0_捷運公館站(1號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9f8h",
+   "PositionLat": 25.014529,
+   "PositionLon": 121.534374
+  },
+  "StationUID": "TPE500106003",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 12,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No.48, Sec. 4, Roosevelt Rd.",
+   "Zh_tw": "羅斯福路四段48號"
+  },
+  "StationID": "500106004",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta. (Exit 4)",
+   "Zh_tw": "YouBike2.0_捷運公館站(4號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9f5r",
+   "PositionLat": 25.015069,
+   "PositionLon": 121.533828
+  },
+  "StationUID": "TPE500106004",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 20,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 112, Sec. 4, Roosevelt Rd.",
+   "Zh_tw": "羅斯福路四段112號前"
+  },
+  "StationID": "500106135",
+  "StationName": {
+   "En": "YouBike2.0_Ln. 108, Sec. 4, Roosevelt Rd.",
+   "Zh_tw": "YouBike2.0_羅斯福路四段108巷口"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9e3y",
+   "PositionLat": 25.01346,
+   "PositionLon": 121.5355
+  },
+  "StationUID": "TPE500106135",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 44,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 12, Ln. 104, Sec. 3, TingZhou Rd.",
+   "Zh_tw": "汀州路三段104巷12號"
+  },
+  "StationID": "500106152",
+  "StationName": {
+   "En": "YouBike2.0_Historical Water Metering Room Plaza",
+   "Zh_tw": "YouBike2.0_量水室古蹟廣場"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm96q5",
+   "PositionLat": 25.01279,
+   "PositionLon": 121.53401
+  },
+  "StationUID": "TPE500106152",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 40,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Building 2, College of Management(North)",
+   "Zh_tw": "管理學院二號館北側"
+  },
+  "StationID": "500119046",
+  "StationName": {
+   "En": "YouBike2.0_NTU Building 2, College of Management(North)",
+   "Zh_tw": "YouBike2.0_臺大管理學院二館北側"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9s67",
+   "PositionLat": 25.01355,
+   "PositionLon": 121.53673
+  },
+  "StationUID": "TPE500119046",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 53,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Freshman Women's Dorm(North)",
+   "Zh_tw": "臺大女一舍北側"
+  },
+  "StationID": "500119048",
+  "StationName": {
+   "En": "YouBike2.0_NTU Freshman Women's Dorm(North)",
+   "Zh_tw": "YouBike2.0_臺大大一女舍北側"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9fte",
+   "PositionLat": 25.01547,
+   "PositionLon": 121.53436
+  },
+  "StationUID": "TPE500119048",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 10,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Department of Biochemical Science and Technology(West)",
+   "Zh_tw": "臺大生化科技學系西側"
+  },
+  "StationID": "500119056",
+  "StationName": {
+   "En": "YouBike2.0_NTU New Agricultural Chemistry Building(West)",
+   "Zh_tw": "YouBike2.0_臺大農化新館西側"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmd566",
+   "PositionLat": 25.01627,
+   "PositionLon": 121.53535
+  },
+  "StationUID": "TPE500119056",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 27,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Administration Building(West)",
+   "Zh_tw": "臺大行政大樓西側"
+  },
+  "StationID": "500119063",
+  "StationName": {
+   "En": "YouBike2.0_NTU 2nd Administration Building(South)",
+   "Zh_tw": "YouBike2.0_臺大第二行政大樓南側"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmdh0f",
+   "PositionLat": 25.01603,
+   "PositionLon": 121.53635
+  },
+  "StationUID": "TPE500119063",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 10,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Heritage Hall of Physics",
+   "Zh_tw": "臺大物理文物廳北側"
+  },
+  "StationID": "500119065",
+  "StationName": {
+   "En": "YouBike2.0_NTU Building No.2",
+   "Zh_tw": "YouBike2.0_臺大二號館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmd5ws",
+   "PositionLat": 25.01699,
+   "PositionLon": 121.53574
+  },
+  "StationUID": "TPE500119065",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 65,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Green Cabin",
+   "Zh_tw": "臺大椰林小舖旁"
+  },
+  "StationID": "500119070",
+  "StationName": {
+   "En": "YouBike2.0_NTU Green Cabin",
+   "Zh_tw": "YouBike2.0_臺大椰林小舖"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9gwq",
+   "PositionLat": 25.01561,
+   "PositionLon": 121.53583
+  },
+  "StationUID": "TPE500119070",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 19,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Building No.1(North)",
+   "Zh_tw": "臺大植物魚類標本館一號館北側"
+  },
+  "StationID": "500119079",
+  "StationName": {
+   "En": "YouBike2.0_NTU Building No.1",
+   "Zh_tw": "YouBike2.0_臺大一號館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmd4y2",
+   "PositionLat": 25.01698,
+   "PositionLon": 121.53455
+  },
+  "StationUID": "TPE500119079",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 10,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Omnium Gatherum Building",
+   "Zh_tw": "臺大進修教育大樓"
+  },
+  "StationID": "500119080",
+  "StationName": {
+   "En": "YouBike2.0_NTU Xiao Xiao Fu Commissary(Southwest)",
+   "Zh_tw": "YouBike2.0_臺大小小福西南側"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9umn",
+   "PositionLat": 25.01539,
+   "PositionLon": 121.53686
+  },
+  "StationUID": "TPE500119080",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 40,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTU Freshman Women's Dorm Restaurant",
+   "Zh_tw": "臺大大一女餐廳廣場後方"
+  },
+  "StationID": "500119094",
+  "StationName": {
+   "En": "YouBike2.0_NTU Freshman Women's Dorm Restaurant",
+   "Zh_tw": "YouBike2.0_臺大大一女餐廳廣場"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9g19",
+   "PositionLat": 25.01479,
+   "PositionLon": 121.53494
+  },
+  "StationUID": "TPE500119094",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ }
+]

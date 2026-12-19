@@ -1,0 +1,2174 @@
+{
+ "SrcUpdateInterval": -1,
+ "SrcUpdateTime": "2026-12-07T17:09:54+08:00",
+ "TrainDate": "2026-12-20",
+ "TrainTimetables": [
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "06:22",
+     "DepartureTime": "06:22",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 1,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "08:33",
+     "DepartureTime": "08:34",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 5,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 0,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "1001",
+    "EndingStationName": {
+     "En": "Taipei Surround Island",
+     "Ja": "台北サラウンドアイランド",
+     "Kr": "타이베이 서라운드 아일랜드",
+     "Zh_tw": "臺北-環島"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "逢週一、五至日行駛。環島之星觀光列車由易遊網公司承包，需搭配套裝行程，不單售車票-聯絡專線：(02)412-8001",
+    "PackageServiceFlag": 0,
+    "ServiceType": 4,
+    "StartingStationID": "1000",
+    "StartingStationName": {
+     "En": "Taipei",
+     "Ja": "台北",
+     "Kr": "타이베이",
+     "Zh_tw": "臺北"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "1",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1106",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(商務專開列車)"
+    },
+    "TripHeadSign": "往臺北-環島",
+    "TripLine": 1,
+    "WheelChairFlag": 0
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "06:57",
+     "DepartureTime": "06:59",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 7,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "09:25",
+     "DepartureTime": "09:27",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 16,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0900",
+    "StartingStationName": {
+     "En": "Keelung",
+     "Ja": "基隆",
+     "Kr": "지롱",
+     "Zh_tw": "基隆"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "105",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1108",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "07:12",
+     "DepartureTime": "07:15",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 3,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "08:54",
+     "DepartureTime": "08:56",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 6,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次不發售無座票，非持本班次車票旅客，請勿搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0980",
+    "StartingStationName": {
+     "En": "Nangang",
+     "Ja": "南港",
+     "Kr": "난강",
+     "Zh_tw": "南港"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "107",
+    "TrainTypeCode": "2",
+    "TrainTypeID": "1107",
+    "TrainTypeName": {
+     "En": "Puyuma Express",
+     "Ja": "普悠瑪",
+     "Kr": "푸여우마",
+     "Zh_tw": "普悠瑪(普悠瑪)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "08:10",
+     "DepartureTime": "08:13",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "10:29",
+     "DepartureTime": "10:31",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 12,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 1,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5000",
+    "EndingStationName": {
+     "En": "Pingtung",
+     "Ja": "屏東",
+     "Kr": "핑동",
+     "Zh_tw": "屏東"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0900",
+    "StartingStationName": {
+     "En": "Keelung",
+     "Ja": "基隆",
+     "Kr": "지롱",
+     "Zh_tw": "基隆"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "109",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "110A",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且有自行車車廂)"
+    },
+    "TripHeadSign": "往屏東",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "07:55",
+     "DepartureTime": "08:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "09:49",
+     "DepartureTime": "09:51",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 7,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 1,
+    "DiningFlagSections": [
+     {
+      "EndSection": {
+       "EndStationID": "5120",
+       "StartStationID": "4400"
+      },
+      "StartSection": {
+       "EndStationID": "4080",
+       "StartStationID": "0930"
+      }
+     }
+    ],
+    "Direction": 1,
+    "EndingStationID": "5120",
+    "EndingStationName": {
+     "En": "Fangliao",
+     "Ja": "枋寮",
+     "Kr": "팡랴오",
+     "Zh_tw": "枋寮"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、第9節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。 第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "111",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往枋寮",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "08:57",
+     "DepartureTime": "09:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 7,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "11:19",
+     "DepartureTime": "11:21",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 16,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 1,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5000",
+    "EndingStationName": {
+     "En": "Pingtung",
+     "Ja": "屏東",
+     "Kr": "핑동",
+     "Zh_tw": "屏東"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0900",
+    "StartingStationName": {
+     "En": "Keelung",
+     "Ja": "基隆",
+     "Kr": "지롱",
+     "Zh_tw": "基隆"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "115",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "110A",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且有自行車車廂)"
+    },
+    "TripHeadSign": "往屏東",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "10:15",
+     "DepartureTime": "10:20",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 7,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "12:23",
+     "DepartureTime": "12:25",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 15,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、9-11節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。  第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0900",
+    "StartingStationName": {
+     "En": "Keelung",
+     "Ja": "基隆",
+     "Kr": "지롱",
+     "Zh_tw": "基隆"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "117",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "10:57",
+     "DepartureTime": "11:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "13:03",
+     "DepartureTime": "13:05",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 12,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、9-11節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。  第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "121",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110H",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "11:55",
+     "DepartureTime": "11:59",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "14:21",
+     "DepartureTime": "14:23",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 12,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5000",
+    "EndingStationName": {
+     "En": "Pingtung",
+     "Ja": "屏東",
+     "Kr": "핑동",
+     "Zh_tw": "屏東"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第12車為親子車廂，不發售無座票，非持親子車廂車票旅客，或不符合親子、孕婦身分旅客請勿進入搭乘。乘車時須配合證件正本(如媽媽手冊、可證明孩童年紀等證件)查驗。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "123",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1109",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往屏東",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "12:52",
+     "DepartureTime": "12:57",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "15:02",
+     "DepartureTime": "15:05",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 13,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 1,
+    "DiningFlagSections": [
+     {
+      "EndSection": {
+       "EndStationID": "5050",
+       "StartStationID": "3230"
+      },
+      "StartSection": {
+       "EndStationID": "1020",
+       "StartStationID": "0930"
+      }
+     }
+    ],
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、第9-11節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。  第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "125",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "11:35",
+     "DepartureTime": "11:38",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 2,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "13:18",
+     "DepartureTime": "13:20",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 5,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 0,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "3360",
+    "EndingStationName": {
+     "En": "Changhua",
+     "Ja": "彰化",
+     "Kr": "짱화",
+     "Zh_tw": "彰化"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "逢週六、日行駛。本班次不發售無座票，非持本班次車票旅客，請勿搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0990",
+    "StartingStationName": {
+     "En": "Songshan",
+     "Ja": "松山",
+     "Kr": "송산",
+     "Zh_tw": "松山"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "127",
+    "TrainTypeCode": "2",
+    "TrainTypeID": "1107",
+    "TrainTypeName": {
+     "En": "Puyuma Express",
+     "Ja": "普悠瑪",
+     "Kr": "푸여우마",
+     "Zh_tw": "普悠瑪(普悠瑪)"
+    },
+    "TripHeadSign": "往彰化",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "13:55",
+     "DepartureTime": "14:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 6,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "16:14",
+     "DepartureTime": "16:16",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 13,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第12車為親子車廂，不發售無座票，非持親子車廂車票旅客，或不符合親子、孕婦身分旅客請勿進入搭乘。乘車時須配合證件正本(如媽媽手冊、可證明孩童年紀等證件)查驗。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0900",
+    "StartingStationName": {
+     "En": "Keelung",
+     "Ja": "基隆",
+     "Kr": "지롱",
+     "Zh_tw": "基隆"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "129",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1109",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "09:56",
+     "DepartureTime": "10:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "11:49",
+     "DepartureTime": "11:51",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 7,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 1,
+    "DiningFlagSections": [
+     {
+      "EndSection": {
+       "EndStationID": "5050",
+       "StartStationID": "4220"
+      },
+      "StartSection": {
+       "EndStationID": "3300",
+       "StartStationID": "1210"
+      }
+     },
+     {
+      "EndSection": {
+       "EndStationID": "5050",
+       "StartStationID": "3300"
+      },
+      "StartSection": {
+       "EndStationID": "1020",
+       "StartStationID": "0930"
+      }
+     }
+    ],
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、第9節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。  第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "131",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "14:57",
+     "DepartureTime": "15:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "17:18",
+     "DepartureTime": "17:20",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 12,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5000",
+    "EndingStationName": {
+     "En": "Pingtung",
+     "Ja": "屏東",
+     "Kr": "핑동",
+     "Zh_tw": "屏東"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "135",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1108",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往屏東",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "12:11",
+     "DepartureTime": "12:15",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "14:08",
+     "DepartureTime": "14:10",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 8,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 1,
+    "DiningFlagSections": [
+     {
+      "EndSection": {
+       "EndStationID": "5050",
+       "StartStationID": "3230"
+      },
+      "StartSection": {
+       "EndStationID": "1020",
+       "StartStationID": "0930"
+      }
+     }
+    ],
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、第9節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。 第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "137",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "16:56",
+     "DepartureTime": "16:59",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "19:04",
+     "DepartureTime": "19:06",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 12,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 1,
+    "DiningFlagSections": [
+     {
+      "EndSection": {
+       "EndStationID": "5050",
+       "StartStationID": "3230"
+      },
+      "StartSection": {
+       "EndStationID": "1020",
+       "StartStationID": "0930"
+      }
+     }
+    ],
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、第9-11節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。  第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "139",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "17:25",
+     "DepartureTime": "17:28",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 3,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "19:45",
+     "DepartureTime": "19:47",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 11,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "141",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1108",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "17:57",
+     "DepartureTime": "18:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 5,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "19:52",
+     "DepartureTime": "19:54",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 9,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 1,
+    "DiningFlagSections": [
+     {
+      "EndSection": {
+       "EndStationID": "5050",
+       "StartStationID": "3230"
+      },
+      "StartSection": {
+       "EndStationID": "1020",
+       "StartStationID": "0930"
+      }
+     }
+    ],
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、第9節車廂為自由座車廂，非持本班次車票旅客，請勿搭乘。 第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "143",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110H",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "18:57",
+     "DepartureTime": "18:59",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 6,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "21:16",
+     "DepartureTime": "21:18",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 14,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。在鳳山跨日。",
+    "OverNightStationID": "4440",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0900",
+    "StartingStationName": {
+     "En": "Keelung",
+     "Ja": "基隆",
+     "Kr": "지롱",
+     "Zh_tw": "基隆"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "149",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1108",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "21:29",
+     "DepartureTime": "21:32",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "23:51",
+     "DepartureTime": "23:51",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 13,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "3300",
+    "EndingStationName": {
+     "En": "Taichung",
+     "Ja": "台中",
+     "Kr": "타이종",
+     "Zh_tw": "臺中"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "155",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1108",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往臺中",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "05:57",
+     "DepartureTime": "05:59",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 3,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "08:00",
+     "DepartureTime": "08:02",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 10,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "6000",
+    "EndingStationName": {
+     "En": "Taitung",
+     "Ja": "台東",
+     "Kr": "타이동",
+     "Zh_tw": "臺東"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本列次不發售無座票，非持本班次車票旅客，請勿搭乘。 第6節為騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0980",
+    "StartingStationName": {
+     "En": "Nangang",
+     "Ja": "南港",
+     "Kr": "난강",
+     "Zh_tw": "南港"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "161",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往臺東",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "13:48",
+     "DepartureTime": "13:51",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "15:41",
+     "DepartureTime": "15:43",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 7,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "6000",
+    "EndingStationName": {
+     "En": "Taitung",
+     "Ja": "台東",
+     "Kr": "타이동",
+     "Zh_tw": "臺東"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本列次不發售無座票，非持本班次車票旅客，請勿搭乘。 第6節為騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "165",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往臺東",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "15:51",
+     "DepartureTime": "15:54",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "17:43",
+     "DepartureTime": "17:45",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 7,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 1,
+    "DiningFlagSections": [
+     {
+      "EndSection": {
+       "EndStationID": "6000",
+       "StartStationID": "3300"
+      },
+      "StartSection": {
+       "EndStationID": "1020",
+       "StartStationID": "0930"
+      }
+     }
+    ],
+    "Direction": 1,
+    "EndingStationID": "6000",
+    "EndingStationName": {
+     "En": "Taitung",
+     "Ja": "台東",
+     "Kr": "타이동",
+     "Zh_tw": "臺東"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本列次不發售無座票，非持本班次車票旅客，請勿搭乘。 第6節為騰雲座艙，為本局公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "167",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往臺東",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "11:12",
+     "DepartureTime": "11:15",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "13:40",
+     "DepartureTime": "13:42",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 13,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 0,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "3480",
+    "EndingStationName": {
+     "En": "Dounan",
+     "Ja": "斗南",
+     "Kr": "도우난",
+     "Zh_tw": "斗南"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "逢週日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "173",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1108",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往斗南",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "15:55",
+     "DepartureTime": "16:00",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 3,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "18:18",
+     "DepartureTime": "18:20",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 11,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "5050",
+    "EndingStationName": {
+     "En": "Chaozhou",
+     "Ja": "潮州",
+     "Kr": "차오조우",
+     "Zh_tw": "潮州"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "175",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1108",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(推拉式自強號且無自行車車廂)"
+    },
+    "TripHeadSign": "往潮州",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "09:35",
+     "DepartureTime": "09:39",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 4,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "11:33",
+     "DepartureTime": "11:38",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 9,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "3360",
+    "EndingStationName": {
+     "En": "Changhua",
+     "Ja": "彰化",
+     "Kr": "짱화",
+     "Zh_tw": "彰化"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。本班次第6節為騰雲座艙、第9節為自由座車廂，非持本班次車票旅客，請勿搭乘。 第6節騰雲座艙，為本公司公告指定不發售無座位車票之車廂，持當日當次騰雲座艙車票旅客始可搭乘。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "193",
+    "TrainTypeCode": "11",
+    "TrainTypeID": "110G",
+    "TrainTypeName": {
+     "En": "Tze-Chiang 3000 Express ",
+     "Ja": "自強(3000)",
+     "Kr": "즈창(3000)",
+     "Zh_tw": "自強(3000)(EMU3000 型電車)"
+    },
+    "TripHeadSign": "往彰化",
+    "TripLine": 1,
+    "WheelChairFlag": 1
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "08:05",
+     "DepartureTime": "08:05",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 1,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "19:15",
+     "DepartureTime": "19:17",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 20,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 1,
+    "CarFlag": 0,
+    "DailyFlag": 0,
+    "DiningFlag": 0,
+    "Direction": 0,
+    "EndingStationID": "1001",
+    "EndingStationName": {
+     "En": "Taipei Surround Island",
+     "Ja": "台北サラウンドアイランド",
+     "Kr": "타이베이 서라운드 아일랜드",
+     "Zh_tw": "臺北-環島"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "逢週一、五至日行駛。環島之星觀光列車由易遊網公司承包，需搭配套裝行程，不單售車票-聯絡專線：(02)412-8001",
+    "PackageServiceFlag": 0,
+    "ServiceType": 4,
+    "StartingStationID": "1000",
+    "StartingStationName": {
+     "En": "Taipei",
+     "Ja": "台北",
+     "Kr": "타이베이",
+     "Zh_tw": "臺北"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "2",
+    "TrainTypeCode": "3",
+    "TrainTypeID": "1106",
+    "TrainTypeName": {
+     "En": "Tze-Chiang Express",
+     "Ja": "自強",
+     "Kr": "즈창",
+     "Zh_tw": "自強(商務專開列車)"
+    },
+    "TripHeadSign": "往臺北-環島",
+    "TripLine": 1,
+    "WheelChairFlag": 0
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "05:22",
+     "DepartureTime": "05:24",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 5,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "07:54",
+     "DepartureTime": "07:56",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 26,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 0,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "3360",
+    "EndingStationName": {
+     "En": "Changhua",
+     "Ja": "彰化",
+     "Kr": "짱화",
+     "Zh_tw": "彰化"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "2005",
+    "TrainTypeCode": "10",
+    "TrainTypeID": "1132",
+    "TrainTypeName": {
+     "En": "Fast Local Train",
+     "Ja": "区間快",
+     "Kr": "구간콰이",
+     "Zh_tw": "區間快"
+    },
+    "TripHeadSign": "往彰化",
+    "TripLine": 1,
+    "WheelChairFlag": 0
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "18:23",
+     "DepartureTime": "18:25",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 6,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "21:25",
+     "DepartureTime": "21:25",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 29,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 0,
+    "BreastFeedFlag": 0,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "3300",
+    "EndingStationName": {
+     "En": "Taichung",
+     "Ja": "台中",
+     "Kr": "타이종",
+     "Zh_tw": "臺中"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0930",
+    "StartingStationName": {
+     "En": "Qidu",
+     "Ja": "七堵",
+     "Kr": "치두",
+     "Zh_tw": "七堵"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "2037",
+    "TrainTypeCode": "10",
+    "TrainTypeID": "1132",
+    "TrainTypeName": {
+     "En": "Fast Local Train",
+     "Ja": "区間快",
+     "Kr": "구간콰이",
+     "Zh_tw": "區間快"
+    },
+    "TripHeadSign": "往臺中",
+    "TripLine": 1,
+    "WheelChairFlag": 0
+   }
+  },
+  {
+   "StopTimes": [
+    {
+     "ArrivalTime": "05:43",
+     "DepartureTime": "05:44",
+     "StationID": "1000",
+     "StationName": {
+      "En": "Taipei",
+      "Ja": "台北",
+      "Kr": "타이베이",
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 11,
+     "SuspendedFlag": 0
+    },
+    {
+     "ArrivalTime": "09:21",
+     "DepartureTime": "09:30",
+     "StationID": "3300",
+     "StationName": {
+      "En": "Taichung",
+      "Ja": "台中",
+      "Kr": "타이종",
+      "Zh_tw": "臺中"
+     },
+     "StopSequence": 53,
+     "SuspendedFlag": 0
+    }
+   ],
+   "TrainInfo": {
+    "BikeFlag": 1,
+    "BreastFeedFlag": 0,
+    "CarFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "Direction": 1,
+    "EndingStationID": "4080",
+    "EndingStationName": {
+     "En": "Chiayi",
+     "Ja": "嘉義",
+     "Kr": "자이",
+     "Zh_tw": "嘉義"
+    },
+    "ExtraTrainFlag": 0,
+    "Note": "每日行駛。",
+    "PackageServiceFlag": 0,
+    "ServiceType": 1,
+    "StartingStationID": "0900",
+    "StartingStationName": {
+     "En": "Keelung",
+     "Ja": "基隆",
+     "Kr": "지롱",
+     "Zh_tw": "基隆"
+    },
+    "SuspendedFlag": 0,
+    "TrainNo": "2133",
+    "TrainTypeCode": "6",
+    "TrainTypeID": "1131",
+    "TrainTypeName": {
+     "En": "Local Train",
+     "Ja": "区間",
+     "Kr": "구간",
+     "Zh_tw": "區間"
+    },
+    "TripHeadSign": "往嘉義",
+    "TripLine": 1,
+    "WheelChairFlag": 0
+   }
+  }
+ ],
+ "UpdateInterval": 14400,
+ "UpdateTime": "2026-12-08T07:39:53+08:00"
+}

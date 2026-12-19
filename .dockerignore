@@ -1,0 +1,22 @@
+.git
+.github
+.idea
+.vscode
+.claude
+bin
+dist
+docs
+skills
+coverage.txt
+*.md
+*.test
+*.out
+
+# Secrets and local environment files must never enter the build context
+# (they would otherwise be copied into the builder stage and its build cache).
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx

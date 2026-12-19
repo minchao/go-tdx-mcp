@@ -1,0 +1,191 @@
+[
+ {
+  "RouteUID": "TPE16111",
+  "RouteID": "16111",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "SubRouteUID": "TPE161110",
+  "SubRouteID": "161110",
+  "SubRouteName": {
+   "Zh_tw": "307"
+  },
+  "Direction": 0,
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1,
+  "Timetables": [
+   {
+    "TripID": "1",
+    "ServiceDay": {
+     "Sunday": 1,
+     "Monday": 1,
+     "Tuesday": 1,
+     "Wednesday": 1,
+     "Thursday": 1,
+     "Friday": 1,
+     "Saturday": 1,
+     "NationalHolidays": 1
+    },
+    "StopTimes": [
+     {
+      "StopUID": "TPE1",
+      "StopID": "1",
+      "StopName": {
+       "Zh_tw": "撫遠街"
+      },
+      "StopSequence": 1,
+      "ArrivalTime": "06:00",
+      "DepartureTime": "06:00"
+     },
+     {
+      "StopUID": "TPE3",
+      "StopID": "3",
+      "StopName": {
+       "Zh_tw": "台北車站"
+      },
+      "StopSequence": 3,
+      "ArrivalTime": "06:20",
+      "DepartureTime": "06:20"
+     }
+    ]
+   },
+   {
+    "TripID": "2",
+    "ServiceDay": {
+     "Sunday": 1,
+     "Monday": 1,
+     "Tuesday": 1,
+     "Wednesday": 1,
+     "Thursday": 1,
+     "Friday": 1,
+     "Saturday": 1,
+     "NationalHolidays": 0
+    },
+    "StopTimes": [
+     {
+      "StopUID": "TPE1",
+      "StopID": "1",
+      "StopName": {
+       "Zh_tw": "撫遠街"
+      },
+      "StopSequence": 1,
+      "ArrivalTime": "07:00",
+      "DepartureTime": "07:00"
+     },
+     {
+      "StopUID": "TPE3",
+      "StopID": "3",
+      "StopName": {
+       "Zh_tw": "台北車站"
+      },
+      "StopSequence": 3,
+      "ArrivalTime": "07:25",
+      "DepartureTime": "07:25"
+     }
+    ]
+   },
+   {
+    "TripID": "3",
+    "ServiceDay": {
+     "Sunday": 1,
+     "Monday": 1,
+     "Tuesday": 1,
+     "Wednesday": 1,
+     "Thursday": 1,
+     "Friday": 1,
+     "Saturday": 1,
+     "NationalHolidays": 1
+    },
+    "StopTimes": [
+     {
+      "StopUID": "TPE1",
+      "StopID": "1",
+      "StopName": {
+       "Zh_tw": "撫遠街"
+      },
+      "StopSequence": 1,
+      "ArrivalTime": "08:00",
+      "DepartureTime": "08:00"
+     },
+     {
+      "StopUID": "TPE3",
+      "StopID": "3",
+      "StopName": {
+       "Zh_tw": "台北車站"
+      },
+      "StopSequence": 3,
+      "ArrivalTime": "08:30",
+      "DepartureTime": "08:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "RouteUID": "TPE16111",
+  "RouteID": "16111",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "SubRouteUID": "TPE161111",
+  "SubRouteID": "161111",
+  "SubRouteName": {
+   "Zh_tw": "307"
+  },
+  "Direction": 1,
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1,
+  "Timetables": [
+   {
+    "TripID": "4",
+    "ServiceDay": {
+     "Sunday": 1,
+     "Monday": 1,
+     "Tuesday": 1,
+     "Wednesday": 1,
+     "Thursday": 1,
+     "Friday": 1,
+     "Saturday": 1,
+     "NationalHolidays": 1
+    },
+    "StopTimes": [
+     {
+      "StopUID": "TPE15",
+      "StopID": "15",
+      "StopName": {
+       "Zh_tw": "板橋前站"
+      },
+      "StopSequence": 1,
+      "ArrivalTime": "06:30",
+      "DepartureTime": "06:30"
+     }
+    ]
+   },
+   {
+    "TripID": "5",
+    "ServiceDay": {
+     "Sunday": 1,
+     "Monday": 1,
+     "Tuesday": 1,
+     "Wednesday": 1,
+     "Thursday": 1,
+     "Friday": 1,
+     "Saturday": 1,
+     "NationalHolidays": 1
+    },
+    "StopTimes": [
+     {
+      "StopUID": "TPE15",
+      "StopID": "15",
+      "StopName": {
+       "Zh_tw": "板橋前站"
+      },
+      "StopSequence": 1,
+      "ArrivalTime": "09:10",
+      "DepartureTime": "09:10"
+     }
+    ]
+   }
+  ]
+ }
+]

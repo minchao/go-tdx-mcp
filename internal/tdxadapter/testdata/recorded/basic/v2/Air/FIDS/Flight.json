@@ -1,0 +1,17 @@
+[
+ {
+  "ActualDepartureTime": "2026-12-19T16:35",
+  "AirRouteType": 1,
+  "AirlineID": "BR",
+  "ArrivalAirportID": "HND",
+  "DepartureAirportID": "TSA",
+  "DepartureGate": "06",
+  "DepartureRemark": "出發",
+  "DepartureTerminal": "1",
+  "FlightDate": "2026-12-19",
+  "FlightNumber": "190",
+  "IsCargo": false,
+  "ScheduleDepartureTime": "2026-12-19T16:30",
+  "UpdateTime": "2026-12-19T17:10:55+08:00"
+ }
+]

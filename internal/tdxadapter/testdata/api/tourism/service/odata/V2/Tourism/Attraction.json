@@ -1,0 +1,5 @@
+{"value":[
+ {"AttractionID":"A_001","AttractionName":"臺北虛構博物館","Description":"這是一間虛構的博物館，  用來測試。","ServiceTimeInfo":"週二至週日 09:30-17:00","PositionLat":25.0428,"PositionLon":121.5150,
+  "PostalAddress":{"City":"臺北市","CityCode":"63000","Town":"中正區","StreetAddress":"測試路1號"},"Telephones":[{"Tel":"02-0000-0000"}],"WebsiteUrl":"https://example.com/museum"},
+ {"AttractionID":"A_002","AttractionName":"臺北虛構科學館","Description":"第二筆","PostalAddress":{"City":"臺北市","Town":"士林區"}}
+]}

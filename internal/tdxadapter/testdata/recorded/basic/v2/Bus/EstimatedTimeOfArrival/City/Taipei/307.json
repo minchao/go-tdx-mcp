@@ -1,0 +1,565 @@
+[
+ {
+  "Direction": 0,
+  "EstimateTime": 499,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "153800",
+  "StopName": {
+   "En": "Shenqiu Village(Banqiao Broadcasting Station)",
+   "Zh_tw": "深丘里(板橋放送所)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE153800",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 1,
+  "EstimateTime": 589,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "153797",
+  "StopName": {
+   "En": "Shenqiu Village(Banqiao Broadcasting Station)",
+   "Zh_tw": "深丘里(板橋放送所)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE153797",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 1,
+  "EstimateTime": 131,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "153798",
+  "StopName": {
+   "En": "New Taipei City Hall(Xinfu Rd.)",
+   "Zh_tw": "新北市政府(新府路)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE153798",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 306,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "153799",
+  "StopName": {
+   "En": "New Taipei City Hall(Xinfu Rd.)",
+   "Zh_tw": "新北市政府(新府路)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE153799",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "221716",
+  "StopName": {
+   "En": "Xinyue 1st St.",
+   "Zh_tw": "新月一街"
+  },
+  "StopStatus": 1,
+  "StopUID": "TPE221716",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 251,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "199119",
+  "StopName": {
+   "En": "Jisui Police Station",
+   "Zh_tw": "積穗派出所"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE199119",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15199",
+  "StopName": {
+   "En": "Gangwei",
+   "Zh_tw": "港尾"
+  },
+  "StopStatus": 1,
+  "StopUID": "TPE15199",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15198",
+  "StopName": {
+   "En": "Banqiao Jr. High School (435 Art Center)",
+   "Zh_tw": "板橋國中(435藝文特區)"
+  },
+  "StopStatus": 1,
+  "StopUID": "TPE15198",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 982,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15284",
+  "StopName": {
+   "En": "Power Sta. (Xisong High School)",
+   "Zh_tw": "發電所(西松高中)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15284",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 944,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15282",
+  "StopName": {
+   "En": "Nansongshan (Tayou)",
+   "Zh_tw": "南松山(塔悠)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15282",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 148,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15288",
+  "StopName": {
+   "En": "Zhuangjing Village",
+   "Zh_tw": "莊敬里"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15288",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 1017,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15286",
+  "StopName": {
+   "En": "Xindong Village",
+   "Zh_tw": "新東里"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15286",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 775,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15280",
+  "StopName": {
+   "En": "Nansongshan (Nanjing)",
+   "Zh_tw": "南松山(南京)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15280",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15296",
+  "StopName": {
+   "En": "Xinyi Village",
+   "Zh_tw": "新益里"
+  },
+  "StopStatus": 1,
+  "StopUID": "TPE15296",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15294",
+  "StopName": {
+   "En": "Zhuangjing Village",
+   "Zh_tw": "莊敬里"
+  },
+  "StopStatus": 1,
+  "StopUID": "TPE15294",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15299",
+  "StopName": {
+   "En": "Xindong Village",
+   "Zh_tw": "新東里"
+  },
+  "StopStatus": 1,
+  "StopUID": "TPE15299",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15298",
+  "StopName": {
+   "En": "Minsheng Junior High School",
+   "Zh_tw": "民生國中"
+  },
+  "StopStatus": 1,
+  "StopUID": "TPE15298",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 0,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15292",
+  "StopName": {
+   "En": "Xinyi Village",
+   "Zh_tw": "新益里"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15292",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 1121,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15290",
+  "StopName": {
+   "En": "Minsheng Junior High School",
+   "Zh_tw": "民生國中"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15290",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 199,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15262",
+  "StopName": {
+   "En": "Nanjing \u0026 Jilin Intersection",
+   "Zh_tw": "南京吉林路口"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15262",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 0,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15260",
+  "StopName": {
+   "En": "LinSen N. Rd. 1",
+   "Zh_tw": "林森北路一"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15260",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 349,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15266",
+  "StopName": {
+   "En": "Nanjing \u0026 Jianguo Intersection",
+   "Zh_tw": "南京建國路口"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15266",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 240,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15264",
+  "StopName": {
+   "En": "MRT Songjiang Nanjing Sta.",
+   "Zh_tw": "捷運松江南京站"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15264",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 93,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15268",
+  "StopName": {
+   "En": "Nanjing \u0026 Longjiang Intersection",
+   "Zh_tw": "南京龍江路口"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15268",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 436,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15274",
+  "StopName": {
+   "En": "Nanjing \u0026 Ningan Intersection",
+   "Zh_tw": "南京寧安街口"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15274",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 290,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15272",
+  "StopName": {
+   "En": "Nanjing \u0026 Dunhua Intersection (Taipei Arena)",
+   "Zh_tw": "南京敦化路口(小巨蛋)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15272",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 743,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15278",
+  "StopName": {
+   "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+   "Zh_tw": "南京公寓(捷運南京三民)"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15278",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 571,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15276",
+  "StopName": {
+   "En": "NanJing-SanMin Intersection",
+   "Zh_tw": "南京三民路口"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15276",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 169,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15270",
+  "StopName": {
+   "En": "MRT Nanjing Fuxing Station",
+   "Zh_tw": "捷運南京復興站"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15270",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ },
+ {
+  "Direction": 0,
+  "EstimateTime": 188,
+  "RouteID": "16111",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SrcUpdateTime": "2026-12-19T16:49:45+08:00",
+  "StopID": "15240",
+  "StopName": {
+   "En": "Juguang Police Substation",
+   "Zh_tw": "莒光派出所"
+  },
+  "StopStatus": 0,
+  "StopUID": "TPE15240",
+  "UpdateTime": "2026-12-19T16:49:51+08:00"
+ }
+]

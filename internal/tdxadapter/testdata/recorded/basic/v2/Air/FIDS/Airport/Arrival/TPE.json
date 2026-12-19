@@ -1,0 +1,51 @@
+[
+ {
+  "AcType": "B737-800",
+  "ActualArrivalTime": "2026-12-18T18:34",
+  "AirlineID": "NU",
+  "ArrivalAirportID": "TPE",
+  "ArrivalRemark": "已到ARRIVED",
+  "BaggageClaim": "02",
+  "DepartureAirportID": "OKA",
+  "EstimatedArrivalTime": "2026-12-18T18:34",
+  "FlightDate": "2026-12-18",
+  "FlightNumber": "307",
+  "Gate": " D3",
+  "IsCargo": false,
+  "ScheduleArrivalTime": "2026-12-18T18:40",
+  "Terminal": "2",
+  "UpdateTime": "2026-12-19T17:10:49+08:00"
+ },
+ {
+  "AcType": "B737-800",
+  "AirlineID": "NU",
+  "ArrivalAirportID": "TPE",
+  "ArrivalRemark": "準時ON TIME",
+  "BaggageClaim": "01",
+  "DepartureAirportID": "OKA",
+  "EstimatedArrivalTime": "2026-12-19T18:40",
+  "FlightDate": "2026-12-19",
+  "FlightNumber": "307",
+  "Gate": "D10",
+  "IsCargo": false,
+  "ScheduleArrivalTime": "2026-12-19T18:40",
+  "Terminal": "2",
+  "UpdateTime": "2026-12-19T17:10:49+08:00"
+ },
+ {
+  "AcType": "-",
+  "AirlineID": "NU",
+  "ArrivalAirportID": "TPE",
+  "ArrivalRemark": "準時ON TIME",
+  "BaggageClaim": "03",
+  "DepartureAirportID": "OKA",
+  "EstimatedArrivalTime": "2026-12-20T18:40",
+  "FlightDate": "2026-12-20",
+  "FlightNumber": "307",
+  "Gate": "   ",
+  "IsCargo": false,
+  "ScheduleArrivalTime": "2026-12-20T18:40",
+  "Terminal": "2",
+  "UpdateTime": "2026-12-19T17:10:49+08:00"
+ }
+]

@@ -1,0 +1,662 @@
+[
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 99,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "MRT Gongguan Sta. (Exit 2)",
+   "Zh_tw": "捷運公館站(2號出口)外側"
+  },
+  "StationID": "500101022",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta. (Exit 2)",
+   "Zh_tw": "YouBike2.0_捷運公館站(2號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9fdk",
+   "PositionLat": 25.01491,
+   "PositionLon": 121.53438
+  },
+  "StationUID": "TPE500101022",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 51,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Ln. 113, Sec. 4, Roosevelt Rd. \u0026 Ln. 41, Sec. 4, Keelung Rd. Intersection",
+   "Zh_tw": "羅斯福路四段113巷基隆路四段41巷口"
+  },
+  "StationID": "500101026",
+  "StationName": {
+   "En": "YouBike2.0_Gongguan Park",
+   "Zh_tw": "YouBike2.0_公館公園"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9pjv",
+   "PositionLat": 25.01137,
+   "PositionLon": 121.54062
+  },
+  "StationUID": "TPE500101026",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 76,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 170, Wolong St.",
+   "Zh_tw": "臥龍街170號(前)"
+  },
+  "StationID": "500101095",
+  "StationName": {
+   "En": "YouBike2.0_Taipei City FangHe Experimental High School",
+   "Zh_tw": "YouBike2.0_臺北市芳和實驗中學"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmfw1e",
+   "PositionLat": 25.0189,
+   "PositionLon": 121.55013
+  },
+  "StationUID": "TPE500101095",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 99,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Sec. 2, Jianguo S. Rd \u0026 Ln. 151, Sec. 2, Jianguo S. Rd (Under Bridge)",
+   "Zh_tw": "建國南路二段/建國南路二段151巷(橋下空間)"
+  },
+  "StationID": "500101113",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Public library",
+   "Zh_tw": "YouBike2.0_臺北市立圖書館(總館)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmsmhn",
+   "PositionLat": 25.02895,
+   "PositionLon": 121.5379
+  },
+  "StationUID": "TPE500101113",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 59,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 81, Sec. 3, Zhongxiao E. Rd.",
+   "Zh_tw": "忠孝東路三段81號"
+  },
+  "StationID": "500101127",
+  "StationName": {
+   "En": "YouBike2.0_National Taipei University of Technology (Everlight Building)",
+   "Zh_tw": "YouBike2.0_台北科技大學億光大樓"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmwtwb",
+   "PositionLat": 25.04177,
+   "PositionLon": 121.53833
+  },
+  "StationUID": "TPE500101127",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 54,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 134, Sec. 2, Heping E. Rd.",
+   "Zh_tw": "和平東路二段134號前"
+  },
+  "StationID": "500101166",
+  "StationName": {
+   "En": "YouBike2.0_MRT Technology Building Station",
+   "Zh_tw": "YouBike2.0_捷運科技大樓站(台北教育大學)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmg9g8",
+   "PositionLat": 25.02472,
+   "PositionLon": 121.54417
+  },
+  "StationUID": "TPE500101166",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 99,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "MRT Gongguan Sta.(Exit.3)(West)",
+   "Zh_tw": "捷運公館站(3號出口)西側"
+  },
+  "StationID": "500101181",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta.(Exit.3)",
+   "Zh_tw": "YouBike2.0_捷運公館站(3號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9fjv",
+   "PositionLat": 25.01551,
+   "PositionLon": 121.53374
+  },
+  "StationUID": "TPE500101181",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 34,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 100, Sec. 3, Zhongxiao E. Rd. (Opposite)",
+   "Zh_tw": "忠孝東路三段100號對側"
+  },
+  "StationID": "500101182",
+  "StationName": {
+   "En": "YouBike2.0_NTUT(EE)",
+   "Zh_tw": "YouBike2.0_臺北科技大學(電機工程系)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmwspy",
+   "PositionLat": 25.04196,
+   "PositionLon": 121.53653
+  },
+  "StationUID": "TPE500101182",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 33,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 201, Sec. 2, Dunhua S. Rd.",
+   "Zh_tw": "敦化南路二段201號前"
+  },
+  "StationID": "500101203",
+  "StationName": {
+   "En": "YouBike2.0_The Mall",
+   "Zh_tw": "YouBike2.0_臺北遠企購物中心"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmuj33",
+   "PositionLat": 25.02709,
+   "PositionLon": 121.54902
+  },
+  "StationUID": "TPE500101203",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 23,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 78, Jinhua St. (Opposite)",
+   "Zh_tw": "金華街78號對側"
+  },
+  "StationID": "500101211",
+  "StationName": {
+   "En": "YouBike2.0_Former Taipei Prison Office",
+   "Zh_tw": "YouBike2.0_原臺北刑務所官舍"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmket3",
+   "PositionLat": 25.03054,
+   "PositionLon": 121.52466
+  },
+  "StationUID": "TPE500101211",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 32,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 14, Aly. 6, Ln. 337, Sec. 2, FuXing S. Rd.",
+   "Zh_tw": "復興南路二段337巷6弄14號對側"
+  },
+  "StationID": "500101250",
+  "StationName": {
+   "En": "YouBike2.0_NTUE Creative Building",
+   "Zh_tw": "YouBike2.0_國立臺北教育大學創意館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmg39g",
+   "PositionLat": 25.02305,
+   "PositionLon": 121.54394
+  },
+  "StationUID": "TPE500101250",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 57,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 318, Sec. 3, Chongqing N Rd.",
+   "Zh_tw": "重慶北路三段318號旁"
+  },
+  "StationID": "500103002",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Public Library DaTong Branch",
+   "Zh_tw": "YouBike2.0_臺北市立圖書館大同分館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqthe7j",
+   "PositionLat": 25.0741,
+   "PositionLon": 121.51349
+  },
+  "StationUID": "TPE500103002",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 37,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 61, Hami St. Intersection (Opposite)",
+   "Zh_tw": "哈密街61號口對側人行道"
+  },
+  "StationID": "500103008",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Confucius Temple",
+   "Zh_tw": "YouBike2.0_臺北孔廟"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqtht1k",
+   "PositionLat": 25.07378,
+   "PositionLon": 121.51583
+  },
+  "StationUID": "TPE500103008",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 24,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 287, Sec. 3, Chengde Rd.",
+   "Zh_tw": "承德路三段287號前方"
+  },
+  "StationID": "500103013",
+  "StationName": {
+   "En": "YouBike2.0_DigiBlock Taipei",
+   "Zh_tw": "YouBike2.0_台北數位產業園區"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqtk8jm",
+   "PositionLat": 25.07447,
+   "PositionLon": 121.52003
+  },
+  "StationUID": "TPE500103013",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 20,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 45, Huayin St. (Opposite)",
+   "Zh_tw": "華陰街45號(對面)"
+  },
+  "StationID": "500103051",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Bus Station (Huayin St.)",
+   "Zh_tw": "YouBike2.0_臺北轉運站(華陰街)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqt0pe1",
+   "PositionLat": 25.04937,
+   "PositionLon": 121.51914
+  },
+  "StationUID": "TPE500103051",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 12,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 39, ChangAn W. Rd.",
+   "Zh_tw": "長安西路39號(前)"
+  },
+  "StationID": "500103090",
+  "StationName": {
+   "En": "YouBike2.0_MoCA Taipei",
+   "Zh_tw": "YouBike2.0_臺北當代藝術館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqt0r49",
+   "PositionLat": 25.05066,
+   "PositionLon": 121.51846
+  },
+  "StationUID": "TPE500103090",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 48,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 276-280, Shidong Rd. (Opposite)",
+   "Zh_tw": "士東路276號至280號對面人行道"
+  },
+  "StationID": "500104009",
+  "StationName": {
+   "En": "YouBike2.0_University of Taipei (Tianmu Campus)",
+   "Zh_tw": "YouBike2.0_臺北市立大學(天母校區)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqveu9j",
+   "PositionLat": 25.11356,
+   "PositionLon": 121.53718
+  },
+  "StationUID": "TPE500104009",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 50,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 363, Jihe Rd.",
+   "Zh_tw": "基河路363號(前)"
+  },
+  "StationID": "500104038",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Astronomical Museum",
+   "Zh_tw": "YouBike2.0_臺北市立天文館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqv0wd9",
+   "PositionLat": 25.09598,
+   "PositionLon": 121.51776
+  },
+  "StationUID": "TPE500104038",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 17,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Ln. 270, Sec. 2, Zhongcheng Rd. \u0026 Ln. 299, Shidong Rd. Intersection",
+   "Zh_tw": "忠誠路二段207巷/士東路299巷口"
+  },
+  "StationID": "500104115",
+  "StationName": {
+   "En": "YouBike2.0_University of Taipei (Ln. 270, Sec. 2, Zhongcheng Rd.)",
+   "Zh_tw": "YouBike2.0_臺北市立大學(忠誠路二段207巷)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqvskcg",
+   "PositionLat": 25.11642,
+   "PositionLon": 121.53743
+  },
+  "StationUID": "TPE500104115",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 40,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Wancheng St. \u0026 Sec. 1, Xinrong Rd. (Northwest)",
+   "Zh_tw": "萬盛街/興隆路一段(西北側)"
+  },
+  "StationID": "500105001",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Pot Plant Market",
+   "Zh_tw": "YouBike2.0_台北花木批發市場"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqjxz6b",
+   "PositionLat": 25.00402,
+   "PositionLon": 121.54074
+  },
+  "StationUID": "TPE500105001",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 14,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 77, Sec. 4, Tingzhou Rd.",
+   "Zh_tw": "汀州路四段77號(旁)"
+  },
+  "StationID": "500105015",
+  "StationName": {
+   "En": "YouBike2.0_National Taiwan Normal University Gongguan Campus",
+   "Zh_tw": "YouBike2.0_師範大學公館校區"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm8sc8",
+   "PositionLat": 25.00792,
+   "PositionLon": 121.53731
+  },
+  "StationUID": "TPE500105015",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 25,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Sec. 3, Muxin Rd./Yishou St. (Northwest)",
+   "Zh_tw": "木新路三段/一壽街(西北側)"
+  },
+  "StationID": "500105030",
+  "StationName": {
+   "En": "YouBike2.0_Jingmei Girls High School",
+   "Zh_tw": "YouBike2.0_臺北市立景美女中"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqn5dd3",
+   "PositionLat": 24.98058,
+   "PositionLon": 121.55624
+  },
+  "StationUID": "TPE500105030",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 34,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "National Taiwan Normal University Gongguan Campus (Tingzhou Rd.)",
+   "Zh_tw": "師大公館校區校門口(汀州路側)"
+  },
+  "StationID": "500105061",
+  "StationName": {
+   "En": "YouBike2.0_National Taiwan Normal University Gongguan Campus_1",
+   "Zh_tw": "YouBike2.0_師範大學公館校區_1"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm8kxm",
+   "PositionLat": 25.00753,
+   "PositionLon": 121.53719
+  },
+  "StationUID": "TPE500105061",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 84,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "NTNU Gongguan Campus (Student Dorm 2)",
+   "Zh_tw": "臺灣師範大學學二舍西側人行道"
+  },
+  "StationID": "500105070",
+  "StationName": {
+   "En": "YouBike2.0_NTNU Gongguan Campus (Student Dorm 2)",
+   "Zh_tw": "YouBike2.0_師大公館校區學二舍"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm8d7x",
+   "PositionLat": 25.00825,
+   "PositionLon": 121.53419
+  },
+  "StationUID": "TPE500105070",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 20,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No.1, Siyuan St. (East)",
+   "Zh_tw": "思源街1號東側"
+  },
+  "StationID": "500106001",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Water Department",
+   "Zh_tw": "YouBike2.0_臺北自來水事業處"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm3xgw",
+   "PositionLat": 25.013741,
+   "PositionLon": 121.53068
+  },
+  "StationUID": "TPE500106001",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 12,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No.68, Sec. 4, Roosevelt Rd.",
+   "Zh_tw": "羅斯福路四段68號"
+  },
+  "StationID": "500106003",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta. (Exit 1)",
+   "Zh_tw": "YouBike2.0_捷運公館站(1號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9f8h",
+   "PositionLat": 25.014529,
+   "PositionLon": 121.534374
+  },
+  "StationUID": "TPE500106003",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 12,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No.48, Sec. 4, Roosevelt Rd.",
+   "Zh_tw": "羅斯福路四段48號"
+  },
+  "StationID": "500106004",
+  "StationName": {
+   "En": "YouBike2.0_MRT Gongguan Sta. (Exit 4)",
+   "Zh_tw": "YouBike2.0_捷運公館站(4號出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9f5r",
+   "PositionLat": 25.015069,
+   "PositionLon": 121.533828
+  },
+  "StationUID": "TPE500106004",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 99,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 1, Aiguo W. Rd.",
+   "Zh_tw": "愛國西路1號(前)"
+  },
+  "StationID": "500106055",
+  "StationName": {
+   "En": "YouBike2.0_University of Taipei Boai Campus",
+   "Zh_tw": "YouBike2.0_臺北市立大學(博愛校區)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmje60",
+   "PositionLat": 25.03545,
+   "PositionLon": 121.51327
+  },
+  "StationUID": "TPE500106055",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 68,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "Sec. 1, Civic Blvd. \u0026 Sec. 1, Jhongshan N. Rd. Intersection (Northwest)",
+   "Zh_tw": "市民大道一段/中山北路一段(西北側)"
+  },
+  "StationID": "500106067",
+  "StationName": {
+   "En": "YouBike2.0_Taipei Bus Station",
+   "Zh_tw": "YouBike2.0_臺北轉運站"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmrbje",
+   "PositionLat": 25.04842,
+   "PositionLon": 121.51994
+  },
+  "StationUID": "TPE500106067",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ },
+ {
+  "AuthorityID": "TPE",
+  "BikesCapacity": 18,
+  "ServiceType": 2,
+  "SrcUpdateTime": "2026-12-19T16:12:02+08:00",
+  "StationAddress": {
+   "En": "No. 168, Sec. 1, Civic Blvd.",
+   "Zh_tw": "市民大道一段168號旁"
+  },
+  "StationID": "500106080",
+  "StationName": {
+   "En": "YouBike2.0_MRT Taipei Main Sta.(Exit M2)",
+   "Zh_tw": "YouBike2.0_捷運臺北車站(M2出口)"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmpzkq",
+   "PositionLat": 25.04821,
+   "PositionLon": 121.51903
+  },
+  "StationUID": "TPE500106080",
+  "UpdateTime": "2026-12-19T16:13:02+08:00"
+ }
+]

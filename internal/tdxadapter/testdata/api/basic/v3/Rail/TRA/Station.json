@@ -1,0 +1,45 @@
+{
+ "UpdateTime": "2026-12-19T00:00:00+08:00",
+ "UpdateInterval": 86400,
+ "SrcUpdateTime": "2026-12-19T00:00:00+08:00",
+ "SrcUpdateInterval": 86400,
+ "AuthorityCode": "TRA",
+ "Stations": [
+  {
+   "StationUID": "TRA-1000",
+   "StationID": "1000",
+   "StationName": {
+    "Zh_tw": "臺北",
+    "En": "Taipei"
+   },
+   "StationPosition": {
+    "PositionLat": 25.047,
+    "PositionLon": 121.517
+   }
+  },
+  {
+   "StationUID": "TRA-1020",
+   "StationID": "1020",
+   "StationName": {
+    "Zh_tw": "板橋",
+    "En": "Banqiao"
+   },
+   "StationPosition": {
+    "PositionLat": 25.01,
+    "PositionLon": 121.46
+   }
+  },
+  {
+   "StationUID": "TRA-3360",
+   "StationID": "3360",
+   "StationName": {
+    "Zh_tw": "彰化",
+    "En": "Changhua"
+   },
+   "StationPosition": {
+    "PositionLat": 24.08,
+    "PositionLon": 120.54
+   }
+  }
+ ]
+}

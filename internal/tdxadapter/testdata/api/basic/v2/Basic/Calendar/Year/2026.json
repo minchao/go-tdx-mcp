@@ -1,0 +1,20 @@
+[
+ {
+  "CalendarDate": "2026-12-19",
+  "DayOfWeek": 6,
+  "IsHoliday": 1,
+  "EventName": ""
+ },
+ {
+  "CalendarDate": "2026-12-25",
+  "DayOfWeek": 5,
+  "IsHoliday": 1,
+  "EventName": "行憲紀念日"
+ },
+ {
+  "CalendarDate": "2026-12-21",
+  "DayOfWeek": 1,
+  "IsHoliday": 0,
+  "EventName": ""
+ }
+]

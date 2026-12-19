@@ -1,0 +1,542 @@
+[
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "202844",
+  "StopName": {
+   "En": "Laomei",
+   "Zh_tw": "老梅"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT202844",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "202843",
+  "StopName": {
+   "En": "Laomei",
+   "Zh_tw": "老梅"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT202843",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "186971",
+  "StopName": {
+   "En": "Fugui Cape Lighthouse (Wind Art Camp)",
+   "Zh_tw": "富貴角燈塔(風藝術營區)"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT186971",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "186982",
+  "StopName": {
+   "En": "Jhongjiao Bay",
+   "Zh_tw": "中角灣"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT186982",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "186980",
+  "StopName": {
+   "En": "Fugui Cape Lighthouse (Wind Art Camp)",
+   "Zh_tw": "富貴角燈塔(風藝術營區)"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT186980",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "186969",
+  "StopName": {
+   "En": "Jhongjiao Bay",
+   "Zh_tw": "中角灣"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT186969",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "216537",
+  "StopName": {
+   "En": "Guoshengpu",
+   "Zh_tw": "國聖埔"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT216537",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "216538",
+  "StopName": {
+   "En": "Guoshengpu",
+   "Zh_tw": "國聖埔"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT216538",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "207796",
+  "StopName": {
+   "En": "Zhongshan \u0026 Binhai Intersection",
+   "Zh_tw": "中山濱海路口"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT207796",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "207797",
+  "StopName": {
+   "En": "Old Jinshan Airfield",
+   "Zh_tw": "金山舊機場遺址(聖德宮/李芑豐古宅)"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT207797",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "207798",
+  "StopName": {
+   "En": "Old Jinshan Airfield",
+   "Zh_tw": "金山舊機場遺址(聖德宮/李芑豐古宅)"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT207798",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "207799",
+  "StopName": {
+   "En": "Zhongshan \u0026 Binhai Intersection",
+   "Zh_tw": "中山濱海路口"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT207799",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "224639",
+  "StopName": {
+   "En": "Tiaoshi",
+   "Zh_tw": "跳石"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT224639",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "224638",
+  "StopName": {
+   "En": "Tiaoshi",
+   "Zh_tw": "跳石"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT224638",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "185077",
+  "StopName": {
+   "En": "MRT Tamsui Sta.",
+   "Zh_tw": "捷運淡水站"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT185077",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179608",
+  "StopName": {
+   "En": "Yehliu Geopark",
+   "Zh_tw": "野柳地質公園"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179608",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179607",
+  "StopName": {
+   "En": "Jiatou Village",
+   "Zh_tw": "加投里"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179607",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179606",
+  "StopName": {
+   "En": "Shitoushan Park(Jinshan Visitor Center)",
+   "Zh_tw": "獅頭山公園(金山遊客中心)"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179606",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179605",
+  "StopName": {
+   "En": "Jinshan District Office",
+   "Zh_tw": "金山區公所"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179605",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179604",
+  "StopName": {
+   "En": "Juming Museum",
+   "Zh_tw": "朱銘美術館"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179604",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179603",
+  "StopName": {
+   "En": "Yun Garden",
+   "Zh_tw": "筠園"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179603",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179602",
+  "StopName": {
+   "En": "Shimen Arch",
+   "Zh_tw": "石門洞"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179602",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179601",
+  "StopName": {
+   "En": "Fuji Fishing Harbor",
+   "Zh_tw": "富基漁港"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179601",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179600",
+  "StopName": {
+   "En": "Baisha Bay Visitor Center",
+   "Zh_tw": "白沙灣遊客中心"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179600",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179599",
+  "StopName": {
+   "En": "Sanzhi Visitor Center",
+   "Zh_tw": "三芝遊客中心(名人文物館)"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179599",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 0,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179598",
+  "StopName": {
+   "En": "Dajue",
+   "Zh_tw": "大崛"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179598",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179597",
+  "StopName": {
+   "En": "MRT Tamsui Sta.",
+   "Zh_tw": "捷運淡水站"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179597",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179596",
+  "StopName": {
+   "En": "Dajue",
+   "Zh_tw": "大崛"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179596",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179595",
+  "StopName": {
+   "En": "Sanzhi Visitor Center",
+   "Zh_tw": "三芝遊客中心(名人文物館)"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179595",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ },
+ {
+  "Direction": 1,
+  "RouteID": "17530",
+  "RouteName": {
+   "En": "716",
+   "Zh_tw": "716(台灣好行-皇冠北海岸線)"
+  },
+  "RouteUID": "NWT17530",
+  "SrcUpdateTime": "2026-12-19T20:13:50+08:00",
+  "StopID": "179594",
+  "StopName": {
+   "En": "Baisha Bay Visitor Center",
+   "Zh_tw": "白沙灣遊客中心"
+  },
+  "StopStatus": 3,
+  "StopUID": "NWT179594",
+  "UpdateTime": "2026-12-19T20:13:56+08:00"
+ }
+]

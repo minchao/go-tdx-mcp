@@ -1,0 +1,872 @@
+[
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "182389",
+  "StopName": {
+   "En": "Hualien Hospital(Jiang Jun Fu)",
+   "Zh_tw": "花蓮醫院(將軍府)"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA182389",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "237527",
+  "StopName": {
+   "En": "Guanglong Museum",
+   "Zh_tw": "光隆博物館"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA237527",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "237569",
+  "StopName": {
+   "En": "Guanglong Museum",
+   "Zh_tw": "光隆博物館"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA237569",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "246303",
+  "StopName": {
+   "En": "Hualien Hospital(Jiang Jun Fu)",
+   "Zh_tw": "花蓮醫院(將軍府)"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA246303",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "303892",
+  "StopName": {
+   "En": "Xincheng Station",
+   "Zh_tw": "新城火車站"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA303892",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "303892",
+  "StopName": {
+   "En": "Xincheng Station",
+   "Zh_tw": "新城火車站"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA303892",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "304768",
+  "StopName": {
+   "En": "Dongdaemun Night Market",
+   "Zh_tw": "東大門夜市"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA304768",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "304768",
+  "StopName": {
+   "En": "Dongdaemun Night Market",
+   "Zh_tw": "東大門夜市"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA304768",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "304791",
+  "StopName": {
+   "En": "Hai\u0026#39;an \u0026amp; Zhongxing Rd. Intersection",
+   "Zh_tw": "海岸中興路口"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA304791",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "304792",
+  "StopName": {
+   "En": "Hai\u0026#39;an \u0026amp; Zhongxing Rd. Intersection",
+   "Zh_tw": "海岸中興路口"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA304792",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305047",
+  "StopName": {
+   "En": "Hualien Bus Station",
+   "Zh_tw": "花蓮轉運站"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305047",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305047",
+  "StopName": {
+   "En": "Hualien Bus Station",
+   "Zh_tw": "花蓮轉運站"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305047",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305048",
+  "StopName": {
+   "En": "Donghua University Meilun Campus",
+   "Zh_tw": "東華大學美崙校區"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305048",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305049",
+  "StopName": {
+   "En": "Hualien Mambo Park (Huaxi Road)",
+   "Zh_tw": "花蓮曼波園區(華西路)"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305049",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305050",
+  "StopName": {
+   "En": "Qixingtan",
+   "Zh_tw": "七星潭"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305050",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305051",
+  "StopName": {
+   "En": "Beipu",
+   "Zh_tw": "北埔"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305051",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305052",
+  "StopName": {
+   "En": "Kangle Village (Tzu Chi Abode)",
+   "Zh_tw": "康樂村(慈濟精舍)"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305052",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305053",
+  "StopName": {
+   "En": "Fun Fan Paradise",
+   "Zh_tw": "玩味蕃樂園"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305053",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305054",
+  "StopName": {
+   "En": "Asia Cement Plant",
+   "Zh_tw": "亞洲水泥廠"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305054",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305055",
+  "StopName": {
+   "En": "Taroko",
+   "Zh_tw": "太魯閣"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305055",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305056",
+  "Direction": 0,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305056",
+  "StopName": {
+   "En": "Taroko Visitor Center",
+   "Zh_tw": "太魯閣遊客中心"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305056",
+  "SubRouteID": "030001",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030001",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305073",
+  "StopName": {
+   "En": "Taroko Visitor Center",
+   "Zh_tw": "太魯閣遊客中心"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305073",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305074",
+  "StopName": {
+   "En": "Taroko",
+   "Zh_tw": "太魯閣"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305074",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305075",
+  "StopName": {
+   "En": "Asia Cement Plant",
+   "Zh_tw": "亞洲水泥廠"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305075",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305076",
+  "StopName": {
+   "En": "Fun Fan Paradise",
+   "Zh_tw": "玩味蕃樂園"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305076",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305077",
+  "StopName": {
+   "En": "Kangle Village (Tzu Chi Abode)",
+   "Zh_tw": "康樂村(慈濟精舍)"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305077",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305078",
+  "StopName": {
+   "En": "Beipu",
+   "Zh_tw": "北埔"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305078",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305079",
+  "StopName": {
+   "En": "Qixingtan",
+   "Zh_tw": "七星潭"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305079",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305080",
+  "StopName": {
+   "En": "Hualien Mambo Park (Huaxi Road)",
+   "Zh_tw": "花蓮曼波園區(華西路)"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305080",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ },
+ {
+  "CurrentStop": "-1",
+  "DestinationStop": "305047",
+  "Direction": 1,
+  "IsLastBus": true,
+  "MessageType": 2,
+  "PlateNumb": "-1",
+  "RouteID": "0300",
+  "RouteUID": "HUA0300",
+  "StopCountDown": 0,
+  "StopID": "305081",
+  "StopName": {
+   "En": "Donghua University Meilun Campus",
+   "Zh_tw": "東華大學美崙校區"
+  },
+  "StopStatus": 3,
+  "StopUID": "HUA305081",
+  "SubRouteID": "030002",
+  "SubRouteName": {
+   "En": "310",
+   "Zh_tw": "310"
+  },
+  "SubRouteUID": "HUA030002",
+  "TaiwanTripName": {
+   "En": "Taroko  Route",
+   "Zh_tw": "太魯閣線"
+  },
+  "UpdateTime": "2026-12-19T20:13:51+08:00"
+ }
+]

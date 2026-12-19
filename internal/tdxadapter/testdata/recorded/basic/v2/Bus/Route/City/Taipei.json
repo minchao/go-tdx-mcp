@@ -1,0 +1,2619 @@
+[
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Banqiao",
+  "DepartureStopNameZh": "板橋",
+  "DestinationStopNameEn": "Fuyuan St.",
+  "DestinationStopNameZh": "撫遠街",
+  "FareBufferZoneDescriptionEn": "WanDa Elementary School-Zhonghe National Tax Administration",
+  "FareBufferZoneDescriptionZh": "萬大國小-中和國稅局",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "TaipeiBus",
+    "OperatorID": "100",
+    "OperatorName": {
+     "En": "Taipei Bus Co., Ltd.",
+     "Zh_tw": "臺北客運"
+    },
+    "OperatorNo": "1407"
+   },
+   {
+    "OperatorCode": "CapitalBus",
+    "OperatorID": "200",
+    "OperatorName": {
+     "En": "Capital Bus Co., Ltd.",
+     "Zh_tw": "首都客運"
+    },
+    "OperatorNo": "0913"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "16111",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100030700",
+  "RouteName": {
+   "En": "307",
+   "Zh_tw": "307"
+  },
+  "RouteUID": "TPE16111",
+  "SubRoutes": [
+   {
+    "Direction": 1,
+    "FirstBusTime": "0500",
+    "HolidayFirstBusTime": "0500",
+    "HolidayLastBusTime": "2210",
+    "LastBusTime": "2210",
+    "OperatorIDs": [
+     "100",
+     "200"
+    ],
+    "SubRouteID": "157462",
+    "SubRouteName": {
+     "En": "307",
+     "Zh_tw": "307莒光往板橋前站"
+    },
+    "SubRouteUID": "TPE157462"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0500",
+    "HolidayFirstBusTime": "0500",
+    "HolidayLastBusTime": "2210",
+    "LastBusTime": "2210",
+    "OperatorIDs": [
+     "100",
+     "200"
+    ],
+    "SubRouteID": "157463",
+    "SubRouteName": {
+     "En": "307",
+     "Zh_tw": "307莒光往撫遠街"
+    },
+    "SubRouteUID": "TPE157463"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Taipei University of Maritime Technology",
+  "DepartureStopNameZh": "台北海大",
+  "DestinationStopNameEn": "MRT Jiantan Sta.",
+  "DestinationStopNameZh": "捷運劍潭站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "KuangHuaBus.",
+    "OperatorID": "5300",
+    "OperatorName": {
+     "En": "Kuang-Hua Bus Co., Ltd.",
+     "Zh_tw": "光華巴士"
+    },
+    "OperatorNo": "0601"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15321",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0111001000",
+  "RouteName": {
+   "En": "R10",
+   "Zh_tw": "紅10"
+  },
+  "RouteUID": "TPE15321",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2340",
+    "LastBusTime": "2340",
+    "OperatorIDs": [
+     "5300"
+    ],
+    "SubRouteID": "15321",
+    "SubRouteName": {
+     "En": "R10",
+     "Zh_tw": "紅10"
+    },
+    "SubRouteUID": "TPE15321"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2340",
+    "LastBusTime": "2340",
+    "OperatorIDs": [
+     "5300"
+    ],
+    "SubRouteID": "15321",
+    "SubRouteName": {
+     "En": "R10",
+     "Zh_tw": "紅10"
+    },
+    "SubRouteUID": "TPE15321"
+   }
+  ],
+  "TicketPriceDescriptionEn": "1 segment",
+  "TicketPriceDescriptionZh": "一段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Jinxiu Moubtaion Villa",
+  "DepartureStopNameZh": "錦繡山莊",
+  "DestinationStopNameEn": "Taipei Main Sta.",
+  "DestinationStopNameZh": "臺北車站",
+  "FareBufferZoneDescriptionEn": "Hujiang High School－MRT Gongguan",
+  "FareBufferZoneDescriptionZh": "滬江中學－捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "SindianBus",
+    "OperatorID": "300",
+    "OperatorName": {
+     "En": "Sindian Bus Co., Ltd.",
+     "Zh_tw": "新店客運"
+    },
+    "OperatorNo": "1304"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10326",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100064800",
+  "RouteName": {
+   "En": "648",
+   "Zh_tw": "648"
+  },
+  "RouteUID": "TPE10326",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2215",
+    "LastBusTime": "2215",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "103260",
+    "SubRouteName": {
+     "En": "648",
+     "Zh_tw": "648"
+    },
+    "SubRouteUID": "TPE103260"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2215",
+    "LastBusTime": "2215",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "103260",
+    "SubRouteName": {
+     "En": "648",
+     "Zh_tw": "648"
+    },
+    "SubRouteUID": "TPE103260"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Jinxiu Moubtaion Villa",
+  "DepartureStopNameZh": "錦繡山莊",
+  "DestinationStopNameEn": "Fuxing Bei Village",
+  "DestinationStopNameZh": "復興北村",
+  "FareBufferZoneDescriptionEn": "HuJiang High School-MRT Kungkuan Station",
+  "FareBufferZoneDescriptionZh": "滬江中學-捷運公館",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "SindianBus",
+    "OperatorID": "300",
+    "OperatorName": {
+     "En": "Sindian Bus Co., Ltd.",
+     "Zh_tw": "新店客運"
+    },
+    "OperatorNo": "1304"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10328",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100064300",
+  "RouteName": {
+   "En": "643",
+   "Zh_tw": "643"
+  },
+  "RouteUID": "TPE10328",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2200",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10328",
+    "SubRouteName": {
+     "En": "643",
+     "Zh_tw": "643"
+    },
+    "SubRouteUID": "TPE10328"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2200",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10328",
+    "SubRouteName": {
+     "En": "643",
+     "Zh_tw": "643"
+    },
+    "SubRouteUID": "TPE10328"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Qingtan",
+  "DepartureStopNameZh": "青潭",
+  "DestinationStopNameEn": "Fuxing Bei Village",
+  "DestinationStopNameZh": "復興北村",
+  "FareBufferZoneDescriptionEn": "HuJiang High School-MRT Kungkuan Station",
+  "FareBufferZoneDescriptionZh": "滬江中學-捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "SindianBus",
+    "OperatorID": "300",
+    "OperatorName": {
+     "En": "Sindian Bus Co., Ltd.",
+     "Zh_tw": "新店客運"
+    },
+    "OperatorNo": "1304"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10332",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0161000400",
+  "RouteName": {
+   "En": "Songjiang Xinsheng Metro Bus",
+   "Zh_tw": "松江新生幹線"
+  },
+  "RouteUID": "TPE10332",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10332",
+    "SubRouteName": {
+     "En": "Songjiang Xinsheng Metro Bus",
+     "Zh_tw": "松江新生幹線"
+    },
+    "SubRouteUID": "TPE10332"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10332",
+    "SubRouteName": {
+     "En": "Songjiang Xinsheng Metro Bus",
+     "Zh_tw": "松江新生幹線"
+    },
+    "SubRouteUID": "TPE10332"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Qingtan",
+  "DepartureStopNameZh": "青潭",
+  "DestinationStopNameEn": "Boai Rd.",
+  "DestinationStopNameZh": "博愛路",
+  "FareBufferZoneDescriptionEn": "HuJiang High School-MRT Kungkuan Station",
+  "FareBufferZoneDescriptionZh": "滬江中學-捷運公館",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "SindianBus",
+    "OperatorID": "300",
+    "OperatorName": {
+     "En": "Sindian Bus Co., Ltd.",
+     "Zh_tw": "新店客運"
+    },
+    "OperatorNo": "1304"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10333",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100064400",
+  "RouteName": {
+   "En": "644",
+   "Zh_tw": "644"
+  },
+  "RouteUID": "TPE10333",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10333",
+    "SubRouteName": {
+     "En": "644",
+     "Zh_tw": "644"
+    },
+    "SubRouteUID": "TPE10333"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10333",
+    "SubRouteName": {
+     "En": "644",
+     "Zh_tw": "644"
+    },
+    "SubRouteUID": "TPE10333"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Daqijiao",
+  "DepartureStopNameZh": "大崎腳",
+  "DestinationStopNameEn": "MRT Taipei City Hall Sta.",
+  "DestinationStopNameZh": "捷運市政府站",
+  "FareBufferZoneDescriptionEn": "HuJiang High School-Gongguan",
+  "FareBufferZoneDescriptionZh": "滬江中學-公館",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "SindianBus",
+    "OperatorID": "300",
+    "OperatorName": {
+     "En": "Sindian Bus Co., Ltd.",
+     "Zh_tw": "新店客運"
+    },
+    "OperatorNo": "1304"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10334",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0161001500",
+  "RouteName": {
+   "En": "Keelung Rd. Metro Bus",
+   "Zh_tw": "基隆路幹線"
+  },
+  "RouteUID": "TPE10334",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10334",
+    "SubRouteName": {
+     "En": "Keelung Rd. Metro Bus",
+     "Zh_tw": "基隆路幹線"
+    },
+    "SubRouteUID": "TPE10334"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "300"
+    ],
+    "SubRouteID": "10334",
+    "SubRouteName": {
+     "En": "Keelung Rd. Metro Bus",
+     "Zh_tw": "基隆路幹線"
+    },
+    "SubRouteUID": "TPE10334"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Shenkeng",
+  "DepartureStopNameZh": "深坑",
+  "DestinationStopNameEn": "Taipei Main Sta.",
+  "DestinationStopNameZh": "臺北車站",
+  "FareBufferZoneDescriptionEn": "(Go)WenShan Police Precinct II-MRT Gongguan(Back)MRT Gongguan-Jingmei Junior High School",
+  "FareBufferZoneDescriptionZh": "(往)文山二分局-捷運公館站(返)捷運公館站-景美國中",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10712",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100025100",
+  "RouteName": {
+   "En": "251",
+   "Zh_tw": "251"
+  },
+  "RouteUID": "TPE10712",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0520",
+    "HolidayFirstBusTime": "0520",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10712",
+    "SubRouteName": {
+     "En": "251",
+     "Zh_tw": "251"
+    },
+    "SubRouteUID": "TPE10712"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0520",
+    "HolidayFirstBusTime": "0520",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10712",
+    "SubRouteName": {
+     "En": "251",
+     "Zh_tw": "251"
+    },
+    "SubRouteUID": "TPE10712"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Jingmei Girls High School",
+  "DepartureStopNameZh": "景美女中",
+  "DestinationStopNameEn": "Veterans General Hospital",
+  "DestinationStopNameZh": "榮總",
+  "FareBufferZoneDescriptionEn": "MRT Gongguan Sta.",
+  "FareBufferZoneDescriptionZh": "捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10734",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0162000400",
+  "RouteName": {
+   "En": "Jingmei-T.V.G.H Express",
+   "Zh_tw": "景美-榮總(快)"
+  },
+  "RouteUID": "TPE10734",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0520",
+    "LastBusTime": "1130",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "107340",
+    "SubRouteName": {
+     "En": "Jingmei-V.G.H. Shuttle",
+     "Zh_tw": "景美-榮總(快)"
+    },
+    "SubRouteUID": "TPE107340"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0520",
+    "LastBusTime": "1130",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "107340",
+    "SubRouteName": {
+     "En": "Jingmei-V.G.H. Shuttle",
+     "Zh_tw": "景美-榮總(快)"
+    },
+    "SubRouteUID": "TPE107340"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segment",
+  "TicketPriceDescriptionZh": "二段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Jingmei Girls High School",
+  "DepartureStopNameZh": "景美女中",
+  "DestinationStopNameEn": "Taipei Main Sta.",
+  "DestinationStopNameZh": "臺北車站",
+  "FareBufferZoneDescriptionEn": "(TO)Xianguang Apartment-MRT Gongguan(BACK)MRT Gongguan-Jingmei Junior High School",
+  "FareBufferZoneDescriptionZh": "(往)憲光公寓-捷運公館站(返)捷運公館站-景美國中",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10735",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100025300",
+  "RouteName": {
+   "En": "253",
+   "Zh_tw": "253"
+  },
+  "RouteUID": "TPE10735",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10735",
+    "SubRouteName": {
+     "En": "253",
+     "Zh_tw": "253路"
+    },
+    "SubRouteUID": "TPE10735"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10735",
+    "SubRouteName": {
+     "En": "253",
+     "Zh_tw": "253路"
+    },
+    "SubRouteUID": "TPE10735"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "160377",
+    "SubRouteName": {
+     "En": "253",
+     "Zh_tw": "253(景美女中發車)"
+    },
+    "SubRouteUID": "TPE160377"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "160377",
+    "SubRouteName": {
+     "En": "253",
+     "Zh_tw": "253(景美女中發車)"
+    },
+    "SubRouteUID": "TPE160377"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Jingmei Girls High School",
+  "DepartureStopNameZh": "景美女中",
+  "DestinationStopNameEn": "Taipei Main Sta.",
+  "DestinationStopNameZh": "臺北車站",
+  "FareBufferZoneDescriptionEn": "(Go)Jingmei Elementary School-MRT Gongguan,(Back)MRT Gongguan-Xianguang Apartment",
+  "FareBufferZoneDescriptionZh": "(往程)景美國小(景文)-捷運公館站  (返程)捷運公館站-憲光公寓",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10736",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100067100",
+  "RouteName": {
+   "En": "671",
+   "Zh_tw": "671"
+  },
+  "RouteUID": "TPE10736",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10736",
+    "SubRouteName": {
+     "En": "671",
+     "Zh_tw": "671"
+    },
+    "SubRouteUID": "TPE10736"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10736",
+    "SubRouteName": {
+     "En": "671",
+     "Zh_tw": "671"
+    },
+    "SubRouteUID": "TPE10736"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Fude",
+  "DepartureStopNameZh": "富德",
+  "DestinationStopNameEn": "MRT Gongguan Sta.",
+  "DestinationStopNameZh": "捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10743",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0114001100",
+  "RouteName": {
+   "En": "BR11",
+   "Zh_tw": "棕11"
+  },
+  "RouteUID": "TPE10743",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0630",
+    "HolidayLastBusTime": "1340",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10743",
+    "SubRouteName": {
+     "En": "BR11",
+     "Zh_tw": "棕11"
+    },
+    "SubRouteUID": "TPE10743"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0630",
+    "HolidayLastBusTime": "1340",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10743",
+    "SubRouteName": {
+     "En": "BR11",
+     "Zh_tw": "棕11"
+    },
+    "SubRouteUID": "TPE10743"
+   }
+  ],
+  "TicketPriceDescriptionEn": "1 segment",
+  "TicketPriceDescriptionZh": "一段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Fude",
+  "DepartureStopNameZh": "富德",
+  "DestinationStopNameEn": "Taipei Main Sta.",
+  "DestinationStopNameZh": "臺北車站",
+  "FareBufferZoneDescriptionEn": "Hujiang High School－MRT Gongguan",
+  "FareBufferZoneDescriptionZh": "滬江中學－捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10746",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100025200",
+  "RouteName": {
+   "En": "252",
+   "Zh_tw": "252"
+  },
+  "RouteUID": "TPE10746",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10746",
+    "SubRouteName": {
+     "En": "252",
+     "Zh_tw": "252"
+    },
+    "SubRouteUID": "TPE10746"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10746",
+    "SubRouteName": {
+     "En": "252",
+     "Zh_tw": "252"
+    },
+    "SubRouteUID": "TPE10746"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Dapeng New Village",
+  "DepartureStopNameZh": "大鵬新城",
+  "DestinationStopNameEn": "Dongyuan",
+  "DestinationStopNameZh": "東園",
+  "FareBufferZoneDescriptionEn": "MRT Gongguan－JingMei Elementary School",
+  "FareBufferZoneDescriptionZh": "捷運公館站－景美國小",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10782",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100067300",
+  "RouteName": {
+   "En": "673",
+   "Zh_tw": "673"
+  },
+  "RouteUID": "TPE10782",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0450",
+    "HolidayFirstBusTime": "0520",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2310",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "107820",
+    "SubRouteName": {
+     "En": "673",
+     "Zh_tw": "673"
+    },
+    "SubRouteUID": "TPE107820"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0450",
+    "HolidayFirstBusTime": "0520",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2310",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "107820",
+    "SubRouteName": {
+     "En": "673",
+     "Zh_tw": "673"
+    },
+    "SubRouteUID": "TPE107820"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Dapeng New Village",
+  "DepartureStopNameZh": "大鵬新城",
+  "DestinationStopNameEn": "Mingsheng Community",
+  "DestinationStopNameZh": "民生社區",
+  "FareBufferZoneDescriptionEn": "(Depart)Gongguan-SanXing Elementary School(Linjiang St. Night Market),(Back)MRT Guting Sta.(Heping)-MRT Gongguan",
+  "FareBufferZoneDescriptionZh": "(往)公館-三興國小(臨江街觀光夜市)、(返)捷運古亭站(和平)-捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10783",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100025400",
+  "RouteName": {
+   "En": "254",
+   "Zh_tw": "254"
+  },
+  "RouteUID": "TPE10783",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0510",
+    "HolidayFirstBusTime": "0510",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10783",
+    "SubRouteName": {
+     "En": "254",
+     "Zh_tw": "254"
+    },
+    "SubRouteUID": "TPE10783"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0510",
+    "HolidayFirstBusTime": "0510",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "10783",
+    "SubRouteName": {
+     "En": "254",
+     "Zh_tw": "254"
+    },
+    "SubRouteUID": "TPE10783"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Dapeng New Village",
+  "DepartureStopNameZh": "大鵬新城",
+  "DestinationStopNameEn": "Mingsheng Community",
+  "DestinationStopNameZh": "民生社區",
+  "FareBufferZoneDescriptionEn": "(Go)MRT Gongguan －MRT Guting(Heping)、(Back)Sanxing Elementary School－Gongguan",
+  "FareBufferZoneDescriptionZh": "(往)捷運公館站－捷運古亭站(和平)、(返)三興國小(臨江街觀光夜市)－公館",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "10785",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100067200",
+  "RouteName": {
+   "En": "672",
+   "Zh_tw": "672"
+  },
+  "RouteUID": "TPE10785",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0520",
+    "HolidayFirstBusTime": "0520",
+    "HolidayLastBusTime": "2310",
+    "LastBusTime": "2310",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "107850",
+    "SubRouteName": {
+     "En": "672",
+     "Zh_tw": "672"
+    },
+    "SubRouteUID": "TPE107850"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0520",
+    "HolidayFirstBusTime": "0520",
+    "HolidayLastBusTime": "2310",
+    "LastBusTime": "2310",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "107850",
+    "SubRouteName": {
+     "En": "672",
+     "Zh_tw": "672"
+    },
+    "SubRouteUID": "TPE107850"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "MRT Jiantan Sta.",
+  "DepartureStopNameZh": "捷運劍潭站",
+  "DestinationStopNameEn": "Gongguan",
+  "DestinationStopNameZh": "公館里",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "CapitalBus",
+    "OperatorID": "200",
+    "OperatorName": {
+     "En": "Capital Bus Co., Ltd.",
+     "Zh_tw": "首都客運"
+    },
+    "OperatorNo": "0913"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "11208",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0151001600",
+  "RouteName": {
+   "En": "S16",
+   "Zh_tw": "小16"
+  },
+  "RouteUID": "TPE11208",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "112080",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平0550 假0600無繞駛"
+    },
+    "SubRouteUID": "TPE112080"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "112080",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平0550 假0600無繞駛"
+    },
+    "SubRouteUID": "TPE112080"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158476",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 0730、0950經永公路296、350、500巷"
+    },
+    "SubRouteUID": "TPE158476"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158476",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 0730、0950經永公路296、350、500巷"
+    },
+    "SubRouteUID": "TPE158476"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158478",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平0610經陽明山國小"
+    },
+    "SubRouteUID": "TPE158478"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158478",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平0610經陽明山國小"
+    },
+    "SubRouteUID": "TPE158478"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158479",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平0820經永公路245巷34弄"
+    },
+    "SubRouteUID": "TPE158479"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158479",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平0820經永公路245巷34弄"
+    },
+    "SubRouteUID": "TPE158479"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158794",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 假1050經永公路350巷"
+    },
+    "SubRouteUID": "TPE158794"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "158794",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 假1050經永公路350巷"
+    },
+    "SubRouteUID": "TPE158794"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160667",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平1150、1525經陽明山國小"
+    },
+    "SubRouteUID": "TPE160667"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160667",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平1150、1525經陽明山國小"
+    },
+    "SubRouteUID": "TPE160667"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160668",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平1030、1740 假1740經永公路245巷34弄"
+    },
+    "SubRouteUID": "TPE160668"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160668",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 平1030、1740 假1740經永公路245巷34弄"
+    },
+    "SubRouteUID": "TPE160668"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160669",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 假0810經永公路245巷34弄、296、350巷"
+    },
+    "SubRouteUID": "TPE160669"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160669",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 假0810經永公路245巷34弄、296、350巷"
+    },
+    "SubRouteUID": "TPE160669"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160670",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 假0950經永公路245巷34弄、296、350、500巷"
+    },
+    "SubRouteUID": "TPE160670"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "160670",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 假0950經永公路245巷34弄、296、350、500巷"
+    },
+    "SubRouteUID": "TPE160670"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "162470",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 2300經永公路296、350巷"
+    },
+    "SubRouteUID": "TPE162470"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0550",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2300",
+    "LastBusTime": "2300",
+    "OperatorIDs": [
+     "200"
+    ],
+    "SubRouteID": "162470",
+    "SubRouteName": {
+     "En": "S16",
+     "Zh_tw": "小16 2300經永公路296、350巷"
+    },
+    "SubRouteUID": "TPE162470"
+   }
+  ],
+  "TicketPriceDescriptionEn": "1 segment",
+  "TicketPriceDescriptionZh": "一段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Shenkeng",
+  "DepartureStopNameZh": "深坑",
+  "DestinationStopNameEn": "MRT Gongguan Sta.",
+  "DestinationStopNameZh": "捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "11763",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100023620",
+  "RouteName": {
+   "En": "236Shuttle",
+   "Zh_tw": "236區"
+  },
+  "RouteUID": "TPE11763",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2315",
+    "LastBusTime": "2315",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "11763",
+    "SubRouteName": {
+     "En": "236Shuttle",
+     "Zh_tw": "236區"
+    },
+    "SubRouteUID": "TPE11763"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0830",
+    "HolidayLastBusTime": "2315",
+    "LastBusTime": "2315",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "11763",
+    "SubRouteName": {
+     "En": "236Shuttle",
+     "Zh_tw": "236區"
+    },
+    "SubRouteUID": "TPE11763"
+   }
+  ],
+  "TicketPriceDescriptionEn": "1 segment",
+  "TicketPriceDescriptionZh": "一段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Shenkeng",
+  "DepartureStopNameZh": "深坑",
+  "DestinationStopNameEn": "Gongguan",
+  "DestinationStopNameZh": "公館",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ShinshinBus",
+    "OperatorID": "700",
+    "OperatorName": {
+     "En": "Shin-Shin Bus Co., Ltd.",
+     "Zh_tw": "欣欣客運"
+    },
+    "OperatorNo": "0813"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "11764",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100025120",
+  "RouteName": {
+   "En": "251Shuttle",
+   "Zh_tw": "251區"
+  },
+  "RouteUID": "TPE11764",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0600",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "11764",
+    "SubRouteName": {
+     "En": "251Shuttle",
+     "Zh_tw": "251區"
+    },
+    "SubRouteUID": "TPE11764"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0600",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "700"
+    ],
+    "SubRouteID": "11764",
+    "SubRouteName": {
+     "En": "251Shuttle",
+     "Zh_tw": "251區"
+    },
+    "SubRouteUID": "TPE11764"
+   }
+  ],
+  "TicketPriceDescriptionEn": "1 segment",
+  "TicketPriceDescriptionZh": "一段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Jianguo N. Rd.",
+  "DepartureStopNameZh": "建國北路",
+  "DestinationStopNameEn": "Zhonghe Chenggong Rd.",
+  "DestinationStopNameZh": "中和成功路",
+  "FareBufferZoneDescriptionEn": "Chenggong Public Housing-Gongguan , MRT Gongguan-Chenggong Public Housing",
+  "FareBufferZoneDescriptionZh": "(去)成功國宅-公館 (返)捷運公館站-成功國宅",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "MetropolitanBus",
+    "OperatorID": "800",
+    "OperatorName": {
+     "En": "Metropolitan Bus Co., Ltd.",
+     "Zh_tw": "大都會客運"
+    },
+    "OperatorNo": "0303"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "11834",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100068800",
+  "RouteName": {
+   "En": "688",
+   "Zh_tw": "688"
+  },
+  "RouteUID": "TPE11834",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "800"
+    ],
+    "SubRouteID": "11834",
+    "SubRouteName": {
+     "En": "688",
+     "Zh_tw": "688"
+    },
+    "SubRouteUID": "TPE11834"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "800"
+    ],
+    "SubRouteID": "11834",
+    "SubRouteName": {
+     "En": "688",
+     "Zh_tw": "688"
+    },
+    "SubRouteUID": "TPE11834"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "800"
+    ],
+    "SubRouteID": "162545",
+    "SubRouteName": {
+     "En": "688",
+     "Zh_tw": "688去程半"
+    },
+    "SubRouteUID": "TPE162545"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "800"
+    ],
+    "SubRouteID": "162546",
+    "SubRouteName": {
+     "En": "688",
+     "Zh_tw": "688返程半"
+    },
+    "SubRouteUID": "TPE162546"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Xindian",
+  "DepartureStopNameZh": "新店",
+  "DestinationStopNameEn": "Dazhi",
+  "DestinationStopNameZh": "大直",
+  "FareBufferZoneDescriptionEn": "MRT Kungkuan Station-MRT Guting Sta.(Roosevelt)",
+  "FareBufferZoneDescriptionZh": "捷運公館站-捷運古亭站(羅斯福)",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhinanBus",
+    "OperatorID": "5100",
+    "OperatorName": {
+     "En": "Zhinan Bus Co., Ltd.",
+     "Zh_tw": "指南客運"
+    },
+    "OperatorNo": "0907"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15112",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100020800",
+  "RouteName": {
+   "En": "208",
+   "Zh_tw": "208"
+  },
+  "RouteUID": "TPE15112",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0500",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15112",
+    "SubRouteName": {
+     "En": "208",
+     "Zh_tw": "208"
+    },
+    "SubRouteUID": "TPE15112"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0500",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15112",
+    "SubRouteName": {
+     "En": "208",
+     "Zh_tw": "208"
+    },
+    "SubRouteUID": "TPE15112"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0500",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "162474",
+    "SubRouteName": {
+     "En": "208",
+     "Zh_tw": "208去程半"
+    },
+    "SubRouteUID": "TPE162474"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0500",
+    "HolidayFirstBusTime": "0600",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "162655",
+    "SubRouteName": {
+     "En": "208",
+     "Zh_tw": "208返程半"
+    },
+    "SubRouteUID": "TPE162655"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Xindian",
+  "DepartureStopNameZh": "新店",
+  "DestinationStopNameEn": "MRT Gongguan Sta.",
+  "DestinationStopNameZh": "捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhinanBus",
+    "OperatorID": "5100",
+    "OperatorName": {
+     "En": "Zhinan Bus Co., Ltd.",
+     "Zh_tw": "指南客運"
+    },
+    "OperatorNo": "0907"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15113",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100020820",
+  "RouteName": {
+   "En": "208Shuttle",
+   "Zh_tw": "208區"
+  },
+  "RouteUID": "TPE15113",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0610",
+    "LastBusTime": "1710",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15113",
+    "SubRouteName": {
+     "En": "208(Shuttle)",
+     "Zh_tw": "208區"
+    },
+    "SubRouteUID": "TPE15113"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0610",
+    "LastBusTime": "1710",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15113",
+    "SubRouteName": {
+     "En": "208(Shuttle)",
+     "Zh_tw": "208區"
+    },
+    "SubRouteUID": "TPE15113"
+   }
+  ],
+  "TicketPriceDescriptionEn": "1 segment",
+  "TicketPriceDescriptionZh": "一段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Taipei Zoo",
+  "DepartureStopNameZh": "動物園",
+  "DestinationStopNameEn": "Xingtiangong",
+  "DestinationStopNameZh": "行天宮",
+  "FareBufferZoneDescriptionEn": "Wugong Elementary school (Xinglong)－MRT Gongguan",
+  "FareBufferZoneDescriptionZh": "武功國小(興隆)－捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhinanBus",
+    "OperatorID": "5100",
+    "OperatorName": {
+     "En": "Zhinan Bus Co., Ltd.",
+     "Zh_tw": "指南客運"
+    },
+    "OperatorNo": "0907"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15161",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100067600",
+  "RouteName": {
+   "En": "676",
+   "Zh_tw": "676"
+  },
+  "RouteUID": "TPE15161",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0520",
+    "LastBusTime": "1620",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "151610",
+    "SubRouteName": {
+     "En": "676",
+     "Zh_tw": "676"
+    },
+    "SubRouteUID": "TPE151610"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0520",
+    "LastBusTime": "1620",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "151610",
+    "SubRouteName": {
+     "En": "676",
+     "Zh_tw": "676"
+    },
+    "SubRouteUID": "TPE151610"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Zhinangong",
+  "DepartureStopNameZh": "指南宮",
+  "DestinationStopNameEn": "MRT Gongguan Sta.",
+  "DestinationStopNameZh": "捷運公館站",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhinanBus",
+    "OperatorID": "5100",
+    "OperatorName": {
+     "En": "Zhinan Bus Co., Ltd.",
+     "Zh_tw": "指南客運"
+    },
+    "OperatorNo": "0907"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15164",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100053000",
+  "RouteName": {
+   "En": "530",
+   "Zh_tw": "530"
+  },
+  "RouteUID": "TPE15164",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2215",
+    "LastBusTime": "2215",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15164",
+    "SubRouteName": {
+     "En": "530",
+     "Zh_tw": "530"
+    },
+    "SubRouteUID": "TPE15164"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2215",
+    "LastBusTime": "2215",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15164",
+    "SubRouteName": {
+     "En": "530",
+     "Zh_tw": "530"
+    },
+    "SubRouteUID": "TPE15164"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2215",
+    "LastBusTime": "2215",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "162540",
+    "SubRouteName": {
+     "En": "530",
+     "Zh_tw": "530返程半"
+    },
+    "SubRouteUID": "TPE162540"
+   }
+  ],
+  "TicketPriceDescriptionEn": "1 segment",
+  "TicketPriceDescriptionZh": "一段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Shenkeng",
+  "DepartureStopNameZh": "深坑",
+  "DestinationStopNameEn": "Taipei Circle",
+  "DestinationStopNameZh": "圓環",
+  "FareBufferZoneDescriptionEn": "(Go)Wenshan Police Sta. 2－MRT Gongguan 、(Back)MRT Gongguan －Jingmei Junior High School",
+  "FareBufferZoneDescriptionZh": "(往程)文山二分局-捷運公館站、(返程)捷運公館站-景美國中",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhinanBus",
+    "OperatorID": "5100",
+    "OperatorName": {
+     "En": "Zhinan Bus Co., Ltd.",
+     "Zh_tw": "指南客運"
+    },
+    "OperatorNo": "0907"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15191",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100066000",
+  "RouteName": {
+   "En": "660",
+   "Zh_tw": "660"
+  },
+  "RouteUID": "TPE15191",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0510",
+    "LastBusTime": "2030",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15191",
+    "SubRouteName": {
+     "En": "660",
+     "Zh_tw": "660"
+    },
+    "SubRouteUID": "TPE15191"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0510",
+    "LastBusTime": "2030",
+    "OperatorIDs": [
+     "5100"
+    ],
+    "SubRouteID": "15191",
+    "SubRouteName": {
+     "En": "660",
+     "Zh_tw": "660"
+    },
+    "SubRouteUID": "TPE15191"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Xizhi",
+  "DepartureStopNameZh": "汐止",
+  "DestinationStopNameEn": "MRT Gongguan Sta.",
+  "DestinationStopNameZh": "捷運公館站",
+  "FareBufferZoneDescriptionEn": "Hengke－Nanjing Apartment(MRT Nanjing Sanmin)",
+  "FareBufferZoneDescriptionZh": "橫科－南京公寓(捷運南京三民)",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhongxingBus",
+    "OperatorID": "5500",
+    "OperatorName": {
+     "En": "Zhongxing Bus",
+     "Zh_tw": "中興巴士"
+    },
+    "OperatorNo": "0410"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15512",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100067500",
+  "RouteName": {
+   "En": "675",
+   "Zh_tw": "675"
+  },
+  "RouteUID": "TPE15512",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0600",
+    "LastBusTime": "1750",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "155120",
+    "SubRouteName": {
+     "En": "675",
+     "Zh_tw": "675"
+    },
+    "SubRouteUID": "TPE155120"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0600",
+    "LastBusTime": "1750",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "155120",
+    "SubRouteName": {
+     "En": "675",
+     "Zh_tw": "675"
+    },
+    "SubRouteUID": "TPE155120"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Xizhi",
+  "DepartureStopNameZh": "汐止",
+  "DestinationStopNameEn": "Gongguan",
+  "DestinationStopNameZh": "公館",
+  "FareBufferZoneDescriptionEn": "Nangang－Raohe St. Tourist Market",
+  "FareBufferZoneDescriptionZh": "南港－饒河街觀光夜市(塔悠)",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhongxingBus",
+    "OperatorID": "5500",
+    "OperatorName": {
+     "En": "Zhongxing Bus",
+     "Zh_tw": "中興巴士"
+    },
+    "OperatorNo": "0410"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15515",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100066800",
+  "RouteName": {
+   "En": "668",
+   "Zh_tw": "668"
+  },
+  "RouteUID": "TPE15515",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2200",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "155150",
+    "SubRouteName": {
+     "En": "668",
+     "Zh_tw": "668"
+    },
+    "SubRouteUID": "TPE155150"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2200",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "155150",
+    "SubRouteName": {
+     "En": "668",
+     "Zh_tw": "668"
+    },
+    "SubRouteUID": "TPE155150"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2200",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "162523",
+    "SubRouteName": {
+     "En": "668",
+     "Zh_tw": "668去程半"
+    },
+    "SubRouteUID": "TPE162523"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2200",
+    "LastBusTime": "2200",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "162524",
+    "SubRouteName": {
+     "En": "668",
+     "Zh_tw": "668返程半"
+    },
+    "SubRouteUID": "TPE162524"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Tianmu",
+  "DepartureStopNameZh": "天母",
+  "DestinationStopNameEn": "Gongguan",
+  "DestinationStopNameZh": "公館",
+  "FareBufferZoneDescriptionEn": "Datong Elementary School-MRT Xingtian Temple Sta. (Songjiang Rd.)",
+  "FareBufferZoneDescriptionZh": "大同國小-捷運行天宮站(松江路)",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhongxingBus",
+    "OperatorID": "5500",
+    "OperatorName": {
+     "En": "Zhongxing Bus",
+     "Zh_tw": "中興巴士"
+    },
+    "OperatorNo": "0410"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15546",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100028000",
+  "RouteName": {
+   "En": "280",
+   "Zh_tw": "280"
+  },
+  "RouteUID": "TPE15546",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0630",
+    "HolidayLastBusTime": "2100",
+    "LastBusTime": "2100",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "15546",
+    "SubRouteName": {
+     "En": "280",
+     "Zh_tw": "280"
+    },
+    "SubRouteUID": "TPE15546"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0630",
+    "HolidayLastBusTime": "2100",
+    "LastBusTime": "2100",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "15546",
+    "SubRouteName": {
+     "En": "280",
+     "Zh_tw": "280"
+    },
+    "SubRouteUID": "TPE15546"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0630",
+    "HolidayLastBusTime": "2100",
+    "LastBusTime": "2100",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "162521",
+    "SubRouteName": {
+     "En": "280",
+     "Zh_tw": "280去程半"
+    },
+    "SubRouteUID": "TPE162521"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0630",
+    "HolidayLastBusTime": "2100",
+    "LastBusTime": "2100",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "162522",
+    "SubRouteName": {
+     "En": "280",
+     "Zh_tw": "280返程半"
+    },
+    "SubRouteUID": "TPE162522"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Neihu(Xinhu 2nd.Rd)",
+  "DepartureStopNameZh": "內湖(新湖二路)",
+  "DestinationStopNameEn": "MRT Nanxijiao Sta.",
+  "DestinationStopNameZh": "捷運南勢角站",
+  "FareBufferZoneDescriptionEn": "(To)Sanxing Elementary School(Linjiang Sta.Night Market)-Gongguan(Back)MRT Gongguan-Sanxing Elementary School(Linjiang Sta.Night Market)",
+  "FareBufferZoneDescriptionZh": "(往)三興國小(臨江街觀光夜市)－公館(返)捷運公館站-三興國小(臨江街觀光夜市)",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "SoutheastBus",
+    "OperatorID": "1000",
+    "OperatorName": {
+     "En": "Southeast Bus Co., Ltd.",
+     "Zh_tw": "東南客運"
+    },
+    "OperatorNo": "0804"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15572",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100020700",
+  "RouteName": {
+   "En": "207",
+   "Zh_tw": "207"
+  },
+  "RouteUID": "TPE15572",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "1000"
+    ],
+    "SubRouteID": "155854",
+    "SubRouteName": {
+     "En": "207",
+     "Zh_tw": "207"
+    },
+    "SubRouteUID": "TPE155854"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "1000"
+    ],
+    "SubRouteID": "155854",
+    "SubRouteName": {
+     "En": "207",
+     "Zh_tw": "207"
+    },
+    "SubRouteUID": "TPE155854"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "1000"
+    ],
+    "SubRouteID": "157760",
+    "SubRouteName": {
+     "En": "207(Nanxijiao)",
+     "Zh_tw": "207往南勢角"
+    },
+    "SubRouteUID": "TPE157760"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "1000"
+    ],
+    "SubRouteID": "157760",
+    "SubRouteName": {
+     "En": "207(Nanxijiao)",
+     "Zh_tw": "207往南勢角"
+    },
+    "SubRouteUID": "TPE157760"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "1000"
+    ],
+    "SubRouteID": "157761",
+    "SubRouteName": {
+     "En": "207(Neihu)",
+     "Zh_tw": "207往內湖"
+    },
+    "SubRouteUID": "TPE157761"
+   },
+   {
+    "Direction": 0,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "1000"
+    ],
+    "SubRouteID": "159706",
+    "SubRouteName": {
+     "En": "207",
+     "Zh_tw": "207狗狗公車"
+    },
+    "SubRouteUID": "TPE159706"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0530",
+    "HolidayFirstBusTime": "0530",
+    "HolidayLastBusTime": "2230",
+    "LastBusTime": "2230",
+    "OperatorIDs": [
+     "1000"
+    ],
+    "SubRouteID": "159706",
+    "SubRouteName": {
+     "En": "207",
+     "Zh_tw": "207狗狗公車"
+    },
+    "SubRouteUID": "TPE159706"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ },
+ {
+  "AuthorityID": "004",
+  "BusRouteType": 11,
+  "City": "Taipei",
+  "CityCode": "TPE",
+  "DepartureStopNameEn": "Tianmu",
+  "DepartureStopNameZh": "天母",
+  "DestinationStopNameEn": "Gongguan",
+  "DestinationStopNameZh": "公館",
+  "FareBufferZoneDescriptionEn": "Minquan\u0026Jilin Intersection-MRT Xingtian Temple Sta. (Songjiang Rd.)",
+  "FareBufferZoneDescriptionZh": "民權吉林路口-捷運行天宮站(松江路)",
+  "HasSubRoutes": true,
+  "Operators": [
+   {
+    "OperatorCode": "ZhongxingBus",
+    "OperatorID": "5500",
+    "OperatorName": {
+     "En": "Zhongxing Bus",
+     "Zh_tw": "中興巴士"
+    },
+    "OperatorNo": "0410"
+   }
+  ],
+  "ProviderID": "045",
+  "RouteID": "15657",
+  "RouteMapImageUrl": "https://ebus.gov.taipei/MapOverview?nid=0100028030",
+  "RouteName": {
+   "En": "280Express",
+   "Zh_tw": "280直"
+  },
+  "RouteUID": "TPE15657",
+  "SubRoutes": [
+   {
+    "Direction": 0,
+    "FirstBusTime": "0700",
+    "LastBusTime": "1730",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "15657",
+    "SubRouteName": {
+     "En": "280Straight",
+     "Zh_tw": "280直"
+    },
+    "SubRouteUID": "TPE15657"
+   },
+   {
+    "Direction": 1,
+    "FirstBusTime": "0700",
+    "LastBusTime": "1730",
+    "OperatorIDs": [
+     "5500"
+    ],
+    "SubRouteID": "15657",
+    "SubRouteName": {
+     "En": "280Straight",
+     "Zh_tw": "280直"
+    },
+    "SubRouteUID": "TPE15657"
+   }
+  ],
+  "TicketPriceDescriptionEn": "2 segments",
+  "TicketPriceDescriptionZh": "兩段票",
+  "UpdateTime": "2026-12-19T15:12:31+08:00",
+  "VersionID": 8586
+ }
+]

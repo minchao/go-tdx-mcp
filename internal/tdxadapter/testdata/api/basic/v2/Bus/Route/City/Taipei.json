@@ -1,0 +1,77 @@
+[
+ {
+  "RouteUID": "TPE16111",
+  "RouteID": "16111",
+  "RouteName": {
+   "Zh_tw": "307",
+   "En": "307"
+  },
+  "DepartureStopNameZh": "撫遠街",
+  "DestinationStopNameZh": "板橋前站",
+  "Operators": [
+   {
+    "OperatorID": "1",
+    "OperatorNo": "1",
+    "OperatorName": {
+     "Zh_tw": "首都客運"
+    }
+   }
+  ],
+  "AuthorityID": "004",
+  "ProviderID": "x",
+  "BusRouteType": 11,
+  "HasSubRoutes": true,
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1
+ },
+ {
+  "RouteUID": "TPE16112",
+  "RouteID": "16112",
+  "RouteName": {
+   "Zh_tw": "307區",
+   "En": "307 Shuttle"
+  },
+  "DepartureStopNameZh": "撫遠街",
+  "DestinationStopNameZh": "西門",
+  "Operators": [
+   {
+    "OperatorID": "1",
+    "OperatorNo": "1",
+    "OperatorName": {
+     "Zh_tw": "首都客運"
+    }
+   }
+  ],
+  "AuthorityID": "004",
+  "ProviderID": "x",
+  "BusRouteType": 11,
+  "HasSubRoutes": false,
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1
+ },
+ {
+  "RouteUID": "TPE10001",
+  "RouteID": "10001",
+  "RouteName": {
+   "Zh_tw": "紅30",
+   "En": "R30"
+  },
+  "DepartureStopNameZh": "捷運公館站",
+  "DestinationStopNameZh": "臺大",
+  "Operators": [
+   {
+    "OperatorID": "1",
+    "OperatorNo": "1",
+    "OperatorName": {
+     "Zh_tw": "欣欣客運"
+    }
+   }
+  ],
+  "AuthorityID": "004",
+  "ProviderID": "x",
+  "BusRouteType": 11,
+  "HasSubRoutes": false,
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1
+ }
+]

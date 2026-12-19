@@ -1,0 +1,7619 @@
+[
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AAN",
+  "AirportICAO": "OMAL",
+  "AirportID": "AAN",
+  "AirportName": {
+   "En": "AL AIN",
+   "Zh_tw": "艾因國際機場"
+  },
+  "AirportNationality": "AE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ADJ",
+  "AirportICAO": "OJAM",
+  "AirportID": "ADJ",
+  "AirportName": {
+   "En": "Amman",
+   "Zh_tw": "安曼"
+  },
+  "AirportNationality": "JO",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AKJ",
+  "AirportICAO": "RJEC",
+  "AirportID": "AKJ",
+  "AirportName": {
+   "En": "Asahikawa",
+   "Zh_tw": "旭川機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Auckland",
+   "Zh_tw": "奧克蘭"
+  },
+  "AirportIATA": "AKL",
+  "AirportICAO": "NZAA",
+  "AirportID": "AKL",
+  "AirportName": {
+   "En": "Auckland Airport",
+   "Zh_tw": "奧克蘭國際機場"
+  },
+  "AirportNationality": "NZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AKN",
+  "AirportICAO": "PAKN",
+  "AirportID": "AKN",
+  "AirportName": {
+   "En": "KING SALMON",
+   "Zh_tw": "金賽蒙"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ALA",
+  "AirportICAO": "UAAA",
+  "AirportID": "ALA",
+  "AirportName": {
+   "En": "Almaty",
+   "Zh_tw": "阿拉木圖國際機場"
+  },
+  "AirportNationality": "KZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AMD",
+  "AirportICAO": "VAAH",
+  "AirportID": "AMD",
+  "AirportName": {
+   "En": "AHMEDABAD",
+   "Zh_tw": "薩達爾瓦拉巴伊帕特爾國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AMM",
+  "AirportICAO": "OJAI",
+  "AirportID": "AMM",
+  "AirportName": {
+   "En": "Queen Alia International Airport",
+   "Zh_tw": "阿麗亞王后國際機場"
+  },
+  "AirportNationality": "JO",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AMS",
+  "AirportICAO": "EHAM",
+  "AirportID": "AMS",
+  "AirportName": {
+   "En": "Amsterdam",
+   "Zh_tw": "阿姆斯特丹史基浦機場"
+  },
+  "AirportNationality": "NL",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Anchorage",
+   "Zh_tw": "安克拉治"
+  },
+  "AirportIATA": "ANC",
+  "AirportICAO": "PANC",
+  "AirportID": "ANC",
+  "AirportName": {
+   "En": "Ted Stevens Airport",
+   "Zh_tw": "安克拉治國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AOJ",
+  "AirportICAO": "RJSA",
+  "AirportID": "AOJ",
+  "AirportName": {
+   "En": "Aomori /",
+   "Zh_tw": "青森機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Stockholm",
+   "Zh_tw": "斯德哥爾摩"
+  },
+  "AirportIATA": "ARN",
+  "AirportICAO": "ESSA",
+  "AirportID": "ARN",
+  "AirportName": {
+   "En": "Arlanda Intl Airport",
+   "Zh_tw": "斯德哥爾摩阿蘭達機場"
+  },
+  "AirportNationality": "SE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Ashgabat",
+   "Zh_tw": "阿什哈巴德"
+  },
+  "AirportIATA": "ASB",
+  "AirportICAO": "UTAA",
+  "AirportID": "ASB",
+  "AirportName": {
+   "En": "Ashgabat Airport",
+   "Zh_tw": "阿什哈巴德"
+  },
+  "AirportNationality": "TM",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Ashley",
+   "Zh_tw": "阿什利市"
+  },
+  "AirportIATA": "ASY",
+  "AirportICAO": "KASY",
+  "AirportID": "ASY",
+  "AirportName": {
+   "En": "Ashley Municipal Airport",
+   "Zh_tw": "阿什利市"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ATH",
+  "AirportICAO": "LGAV",
+  "AirportID": "ATH",
+  "AirportName": {
+   "En": "Athens International Airport",
+   "Zh_tw": "雅典國際機場"
+  },
+  "AirportNationality": "GR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Atlanta",
+   "Zh_tw": "亞特蘭大"
+  },
+  "AirportIATA": "ATL",
+  "AirportICAO": "KATL",
+  "AirportID": "ATL",
+  "AirportName": {
+   "En": "Atlanta Intl Airport",
+   "Zh_tw": "亞特蘭大國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AUH",
+  "AirportICAO": "OMAA",
+  "AirportID": "AUH",
+  "AirportName": {
+   "En": "ABU DHABI",
+   "Zh_tw": "阿布達比國際機場"
+  },
+  "AirportNationality": "AE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AXT",
+  "AirportICAO": "RJSK",
+  "AirportID": "AXT",
+  "AirportName": {
+   "En": "Akita",
+   "Zh_tw": "秋田機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AZA",
+  "AirportICAO": "KIWA",
+  "AirportID": "AZA",
+  "AirportName": {
+   "En": "Phoenix-Mesa Gateway Airport",
+   "Zh_tw": "PHOENIX"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "AZI",
+  "AirportICAO": "OMAD",
+  "AirportID": "AZI",
+  "AirportName": {
+   "En": "Abu Dhabi",
+   "Zh_tw": "阿不達比"
+  },
+  "AirportNationality": "AE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BAH",
+  "AirportICAO": "OBBI",
+  "AirportID": "BAH",
+  "AirportName": {
+   "En": "Bahrain",
+   "Zh_tw": "巴林國際機場"
+  },
+  "AirportNationality": "BH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BDL",
+  "AirportICAO": "KBDL",
+  "AirportID": "BDL",
+  "AirportName": {
+   "En": "Bradley",
+   "Zh_tw": "布拉德利"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BEY",
+  "AirportICAO": "OLBA",
+  "AirportID": "BEY",
+  "AirportName": {
+   "En": "Beirut",
+   "Zh_tw": "貝魯特國際機場"
+  },
+  "AirportNationality": "LB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BFI",
+  "AirportICAO": "KBFI",
+  "AirportID": "BFI",
+  "AirportName": {
+   "En": "SEATTLE BOEING",
+   "Zh_tw": "西雅圖波音"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Birmingham",
+   "Zh_tw": "伯明罕"
+  },
+  "AirportIATA": "BHX",
+  "AirportICAO": "EGBB",
+  "AirportID": "BHX",
+  "AirportName": {
+   "En": "Birmingham Intl Airport",
+   "Zh_tw": "伯明罕國際機場"
+  },
+  "AirportNationality": "GB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BIK",
+  "AirportICAO": "WABB",
+  "AirportID": "BIK",
+  "AirportName": {
+   "En": "Frans Kaisiepo Airport",
+   "Zh_tw": "WABB"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BJL",
+  "AirportICAO": "GBYD",
+  "AirportID": "BJL",
+  "AirportName": {
+   "En": "Banjul International Airport",
+   "Zh_tw": "班珠爾國際機場"
+  },
+  "AirportNationality": "GM",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BKI",
+  "AirportICAO": "WBKK",
+  "AirportID": "BKI",
+  "AirportName": {
+   "En": "Kota",
+   "Zh_tw": "亞庇國際機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Bangkok",
+   "Zh_tw": "曼谷"
+  },
+  "AirportIATA": "BKK",
+  "AirportICAO": "VTBS",
+  "AirportID": "BKK",
+  "AirportName": {
+   "En": "Bangkok Intl Airport",
+   "Zh_tw": "蘇萬那普國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BLI",
+  "AirportICAO": "KBLI",
+  "AirportID": "BLI",
+  "AirportName": {
+   "En": "Bellingham",
+   "Zh_tw": "貝林漢"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BLR",
+  "AirportICAO": "VOBL",
+  "AirportID": "BLR",
+  "AirportName": {
+   "En": "Bangalore",
+   "Zh_tw": "邦加羅爾國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Brisbane",
+   "Zh_tw": "布里斯本"
+  },
+  "AirportIATA": "BNE",
+  "AirportICAO": "YBBN",
+  "AirportID": "BNE",
+  "AirportName": {
+   "En": "Brisbane Airport",
+   "Zh_tw": "布里斯本國際機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BOB",
+  "AirportICAO": "NTTB",
+  "AirportID": "BOB",
+  "AirportName": {
+   "En": "Motu Mute"
+  },
+  "AirportNationality": "PF",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Mumbai",
+   "Zh_tw": "孟買"
+  },
+  "AirportIATA": "BOM",
+  "AirportICAO": "VABB",
+  "AirportID": "BOM",
+  "AirportName": {
+   "En": "Mumbai Intl Airport",
+   "Zh_tw": "孟買國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Boston",
+   "Zh_tw": "波士頓"
+  },
+  "AirportIATA": "BOS",
+  "AirportICAO": "KBOS",
+  "AirportID": "BOS",
+  "AirportName": {
+   "En": "Boston Logan Intl Airport",
+   "Zh_tw": "波士頓洛根國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BPM",
+  "AirportICAO": "VOHY",
+  "AirportID": "BPM",
+  "AirportName": {
+   "En": "Hyderabad",
+   "Zh_tw": "海德拉巴"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BRQ",
+  "AirportICAO": "LKTB",
+  "AirportID": "BRQ",
+  "AirportName": {
+   "En": "Brno-Tu?any Airport",
+   "Zh_tw": "布林諾Tu?any機場"
+  },
+  "AirportNationality": "CZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Brussels",
+   "Zh_tw": "布魯塞爾"
+  },
+  "AirportIATA": "BRU",
+  "AirportICAO": "EBBR",
+  "AirportID": "BRU",
+  "AirportName": {
+   "En": "Brussels Airport",
+   "Zh_tw": "布魯塞爾機場"
+  },
+  "AirportNationality": "BE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BTH",
+  "AirportICAO": "WIDD",
+  "AirportID": "BTH",
+  "AirportName": {
+   "En": "Hang Nadim Airport",
+   "Zh_tw": "Batam"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Budapest",
+   "Zh_tw": "布達佩斯"
+  },
+  "AirportIATA": "BUD",
+  "AirportICAO": "LHBP",
+  "AirportID": "BUD",
+  "AirportName": {
+   "En": "Budapest Airport",
+   "Zh_tw": "布達佩斯國際機場"
+  },
+  "AirportNationality": "HU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Baltimore",
+   "Zh_tw": "巴爾的摩"
+  },
+  "AirportIATA": "BWI",
+  "AirportICAO": "KBWI",
+  "AirportID": "BWI",
+  "AirportName": {
+   "En": "Thurgood Marshall Airport",
+   "Zh_tw": "巴爾的摩馬歇爾國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "BWN",
+  "AirportICAO": "WBSB",
+  "AirportID": "BWN",
+  "AirportName": {
+   "En": "Brunei",
+   "Zh_tw": "汶萊國際機場"
+  },
+  "AirportNationality": "BN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CAH",
+  "AirportICAO": "VVCM",
+  "AirportID": "CAH",
+  "AirportName": {
+   "En": "Dalat",
+   "Zh_tw": "大叻市"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Cairo",
+   "Zh_tw": "開羅"
+  },
+  "AirportIATA": "CAI",
+  "AirportICAO": "HECA",
+  "AirportID": "CAI",
+  "AirportName": {
+   "En": "Cairo Intl Airport",
+   "Zh_tw": "開羅國際機場"
+  },
+  "AirportNationality": "EG",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Guangzhou",
+   "Zh_tw": "廣州"
+  },
+  "AirportIATA": "CAN",
+  "AirportICAO": "ZGGG",
+  "AirportID": "CAN",
+  "AirportName": {
+   "En": "Guangzhou Baiyun Airport",
+   "Zh_tw": "廣州白雲國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CBO",
+  "AirportICAO": "RPMC",
+  "AirportID": "CBO",
+  "AirportName": {
+   "En": "Awang",
+   "Zh_tw": "宿霧"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Canberra",
+   "Zh_tw": "坎培拉"
+  },
+  "AirportIATA": "CBR",
+  "AirportICAO": "YSCB",
+  "AirportID": "CBR",
+  "AirportName": {
+   "En": "Canberra Intl Airport",
+   "Zh_tw": "坎培拉國際機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Caracas",
+   "Zh_tw": "加拉加斯"
+  },
+  "AirportIATA": "CCS",
+  "AirportICAO": "SVMI",
+  "AirportID": "CCS",
+  "AirportName": {
+   "En": "Simon Bolivar Intl Airport",
+   "Zh_tw": "加拉加斯國際機場"
+  },
+  "AirportNationality": "VE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CCU",
+  "AirportICAO": "VECC",
+  "AirportID": "CCU",
+  "AirportName": {
+   "En": "KOLKATA",
+   "Zh_tw": "加爾各答國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CDB",
+  "AirportICAO": "PACD",
+  "AirportID": "CDB",
+  "AirportName": {
+   "En": "COLD BAY",
+   "Zh_tw": "冷灣"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Paris",
+   "Zh_tw": "巴黎"
+  },
+  "AirportIATA": "CDG",
+  "AirportICAO": "LFPG",
+  "AirportID": "CDG",
+  "AirportName": {
+   "En": "Paris-Charles Airport",
+   "Zh_tw": "巴黎戴高樂機場"
+  },
+  "AirportNationality": "FR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CEB",
+  "AirportICAO": "RPVM",
+  "AirportID": "CEB",
+  "AirportName": {
+   "En": "Cebu",
+   "Zh_tw": "宿霧國際機場"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CEI",
+  "AirportICAO": "VTCT",
+  "AirportID": "CEI",
+  "AirportName": {
+   "En": "Chiang Rai",
+   "Zh_tw": "清萊國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Jakarta",
+   "Zh_tw": "雅加達"
+  },
+  "AirportIATA": "CGK",
+  "AirportICAO": "WIII",
+  "AirportID": "CGK",
+  "AirportName": {
+   "En": "Soekarno-Hatta Airport",
+   "Zh_tw": "雅加達國際機場"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CGN",
+  "AirportICAO": "EDDK",
+  "AirportID": "CGN",
+  "AirportName": {
+   "En": "KOLN/BONN",
+   "Zh_tw": "科隆機場"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Zhengzhou",
+   "Zh_tw": "鄭州"
+  },
+  "AirportIATA": "CGO",
+  "AirportICAO": "ZHCC",
+  "AirportID": "CGO",
+  "AirportName": {
+   "En": "Xinzheng Airport",
+   "Zh_tw": "鄭州新鄭國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Changchun",
+   "Zh_tw": "長春"
+  },
+  "AirportIATA": "CGQ",
+  "AirportICAO": "ZYCC",
+  "AirportID": "CGQ",
+  "AirportName": {
+   "En": "Changchun Longjia Airport",
+   "Zh_tw": "長春龍嘉國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CHC",
+  "AirportICAO": "NZCH",
+  "AirportID": "CHC",
+  "AirportName": {
+   "En": "CHRISTCHURCH",
+   "Zh_tw": "基督城國際機場"
+  },
+  "AirportNationality": "NZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CIA",
+  "AirportICAO": "LIRA",
+  "AirportID": "CIA",
+  "AirportName": {
+   "En": "ROMA/CIAMPINO",
+   "Zh_tw": "羅馬錢皮諾機場"
+  },
+  "AirportNationality": "IT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CJJ",
+  "AirportICAO": "RKTU",
+  "AirportID": "CJJ",
+  "AirportName": {},
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CJU",
+  "AirportICAO": "RKPC",
+  "AirportID": "CJU",
+  "AirportName": {
+   "En": "JEJU",
+   "Zh_tw": "濟州國際機場"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Chongqing",
+   "Zh_tw": "重慶"
+  },
+  "AirportIATA": "CKG",
+  "AirportICAO": "ZUCK",
+  "AirportID": "CKG",
+  "AirportName": {
+   "En": "Chongqing Jiangbei Airport",
+   "Zh_tw": "重慶江北國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CLD",
+  "AirportICAO": "KCRQ",
+  "AirportID": "CLD",
+  "AirportName": {
+   "En": "Carlsbad",
+   "Zh_tw": "卡爾斯巴德"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Cleveland",
+   "Zh_tw": "克里夫蘭"
+  },
+  "AirportIATA": "CLE",
+  "AirportICAO": "KCLE",
+  "AirportID": "CLE",
+  "AirportName": {
+   "En": "Cleveland Hopkins Airport",
+   "Zh_tw": "克里夫蘭霍普金斯國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CMB",
+  "AirportICAO": "VCBI",
+  "AirportID": "CMB",
+  "AirportName": {
+   "En": "Colombo",
+   "Zh_tw": "可倫坡班達拉奈克國際機場"
+  },
+  "AirportNationality": "LK",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "澎湖縣七美鄉平和村55號",
+  "AirportCityName": {
+   "En": "Qimei",
+   "Zh_tw": "七美"
+  },
+  "AirportIATA": "CMJ",
+  "AirportICAO": "RCCM",
+  "AirportID": "CMJ",
+  "AirportName": {
+   "En": "Qimei Airport",
+   "Zh_tw": "七美機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(06)9971256",
+  "AirportPosition": {
+   "GeoHash": "wshuj3v1v",
+   "PositionLat": 23.213056,
+   "PositionLon": 119.4175
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CNS",
+  "AirportICAO": "YBCS",
+  "AirportID": "CNS",
+  "AirportName": {
+   "En": "Cairns",
+   "Zh_tw": "凱恩斯機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CNX",
+  "AirportICAO": "VTCC",
+  "AirportID": "CNX",
+  "AirportName": {
+   "En": "Chiang Mai",
+   "Zh_tw": "清邁國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "COK",
+  "AirportICAO": "VOCI",
+  "AirportID": "COK",
+  "AirportName": {
+   "En": "Cochin",
+   "Zh_tw": "科欽國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Copenhagen",
+   "Zh_tw": "哥本哈根"
+  },
+  "AirportIATA": "CPH",
+  "AirportICAO": "EKCH",
+  "AirportID": "CPH",
+  "AirportName": {
+   "En": "Copenhagen Airport",
+   "Zh_tw": "哥本哈根機場"
+  },
+  "AirportNationality": "DK",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Cape Town",
+   "Zh_tw": "開普敦"
+  },
+  "AirportIATA": "CPT",
+  "AirportICAO": "FACT",
+  "AirportID": "CPT",
+  "AirportName": {
+   "En": "Cape Town Intl Airport",
+   "Zh_tw": "開普敦國際機場"
+  },
+  "AirportNationality": "ZA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CRK",
+  "AirportICAO": "RPLC",
+  "AirportID": "CRK",
+  "AirportName": {
+   "En": "CLARK",
+   "Zh_tw": "克拉克"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Changsha",
+   "Zh_tw": "長沙"
+  },
+  "AirportIATA": "CSX",
+  "AirportICAO": "ZGHA",
+  "AirportID": "CSX",
+  "AirportName": {
+   "En": "Huanghua Airport",
+   "Zh_tw": "長沙黃花國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Sapporo",
+   "Zh_tw": "札幌"
+  },
+  "AirportIATA": "CTS",
+  "AirportICAO": "RJCC",
+  "AirportID": "CTS",
+  "AirportName": {
+   "En": "Shin-Chitose Airport",
+   "Zh_tw": "新千歲機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Chengdu",
+   "Zh_tw": "成都"
+  },
+  "AirportIATA": "CTU",
+  "AirportICAO": "ZUUU",
+  "AirportID": "CTU",
+  "AirportName": {
+   "En": "Chengdu Shuangliu Airport",
+   "Zh_tw": "成都雙流國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Cam Ranh",
+   "Zh_tw": "金蘭"
+  },
+  "AirportIATA": "CXR",
+  "AirportICAO": "VVCR",
+  "AirportID": "CXR",
+  "AirportName": {
+   "En": "Cam Ranh International Airport",
+   "Zh_tw": "芽莊金蘭機場"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "嘉義縣水上鄉榮典路1號",
+  "AirportCityName": {
+   "En": "Chaiyi",
+   "Zh_tw": "嘉義"
+  },
+  "AirportIATA": "CYI",
+  "AirportICAO": "RCKU",
+  "AirportID": "CYI",
+  "AirportName": {
+   "En": "Chaiyi Airport",
+   "Zh_tw": "嘉義機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(05)286-7886#0或311",
+  "AirportPosition": {
+   "GeoHash": "wsjt7vg3s",
+   "PositionLat": 23.4547039995,
+   "PositionLon": 120.403835
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "CZX",
+  "AirportICAO": "ZSCG",
+  "AirportID": "CZX",
+  "AirportName": {
+   "En": "Changzhou",
+   "Zh_tw": "常州奔牛國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DAC",
+  "AirportICAO": "VGZR",
+  "AirportID": "DAC",
+  "AirportName": {
+   "En": "Dhaka",
+   "Zh_tw": "達卡國際機場"
+  },
+  "AirportNationality": "BD",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DAD",
+  "AirportICAO": "VVDN",
+  "AirportID": "DAD",
+  "AirportName": {
+   "En": "Da Nang",
+   "Zh_tw": "峴港國際機場"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DAY",
+  "AirportICAO": "KDAY",
+  "AirportID": "DAY",
+  "AirportName": {
+   "En": "Dayton",
+   "Zh_tw": "代頓國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Washington",
+   "Zh_tw": "華盛頓"
+  },
+  "AirportIATA": "DCA",
+  "AirportICAO": "KDCA",
+  "AirportID": "DCA",
+  "AirportName": {
+   "En": "Ronald Reagan Airport",
+   "Zh_tw": "雷根華盛頓國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "New Delhi",
+   "Zh_tw": "新德里"
+  },
+  "AirportIATA": "DEL",
+  "AirportICAO": "VIDP",
+  "AirportID": "DEL",
+  "AirportName": {
+   "En": "Indira Grandhi Intl Airport",
+   "Zh_tw": "新德里英迪拉甘地國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Denver",
+   "Zh_tw": "丹佛"
+  },
+  "AirportIATA": "DEN",
+  "AirportICAO": "KDEN",
+  "AirportID": "DEN",
+  "AirportName": {
+   "En": "Denver Intl Airport",
+   "Zh_tw": "丹佛國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Dallas",
+   "Zh_tw": "達拉斯"
+  },
+  "AirportIATA": "DFW",
+  "AirportICAO": "KDFW",
+  "AirportID": "DFW",
+  "AirportName": {
+   "En": "Fort Worth Intl Airport",
+   "Zh_tw": "達拉斯沃斯堡國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DHA",
+  "AirportICAO": "OEDR",
+  "AirportID": "DHA",
+  "AirportName": {
+   "En": "Dhahran",
+   "Zh_tw": "達蘭"
+  },
+  "AirportNationality": "SA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Dalian",
+   "Zh_tw": "大連"
+  },
+  "AirportIATA": "DLC",
+  "AirportICAO": "ZYTL",
+  "AirportID": "DLC",
+  "AirportName": {
+   "En": "Dalian Zhoushuizi Airport",
+   "Zh_tw": "大連周水子國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "Zh_tw": "大叻"
+  },
+  "AirportIATA": "DLI",
+  "AirportICAO": "VVDL",
+  "AirportID": "DLI",
+  "AirportName": {
+   "En": "Lien Khuong Airport",
+   "Zh_tw": "蓮姜機場"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DME",
+  "AirportICAO": "UUDD",
+  "AirportID": "DME",
+  "AirportName": {
+   "En": "Moscow Dme",
+   "Zh_tw": "莫斯科多莫傑多沃國際機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Bangkok",
+   "Zh_tw": "曼谷"
+  },
+  "AirportIATA": "DMK",
+  "AirportICAO": "VTBD",
+  "AirportID": "DMK",
+  "AirportName": {
+   "En": "Don Mueang Intl Airport",
+   "Zh_tw": "廊曼國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DMM",
+  "AirportICAO": "OEDF",
+  "AirportID": "DMM",
+  "AirportName": {
+   "En": "Dammam",
+   "Zh_tw": "法赫德國王國際機場"
+  },
+  "AirportNationality": "SA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DNA",
+  "AirportICAO": "RODN",
+  "AirportID": "DNA",
+  "AirportName": {
+   "En": "KADENA",
+   "Zh_tw": "嘉手納"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DOV",
+  "AirportICAO": "KDOV",
+  "AirportID": "DOV",
+  "AirportName": {
+   "En": "Dover Air Force Base",
+   "Zh_tw": "DOVER"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DPS",
+  "AirportICAO": "WADD",
+  "AirportID": "DPS",
+  "AirportName": {
+   "En": "Ngurah Rai",
+   "Zh_tw": "峇里島國際機場"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DRS",
+  "AirportICAO": "EDDC",
+  "AirportID": "DRS",
+  "AirportName": {
+   "En": "Dresden",
+   "Zh_tw": "德勒斯登機場"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DRW",
+  "AirportICAO": "YPDN",
+  "AirportID": "DRW",
+  "AirportName": {
+   "En": "DARWIN",
+   "Zh_tw": "達爾文國際機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "Zh_tw": "東沙"
+  },
+  "AirportIATA": "DSX",
+  "AirportICAO": "RCLM",
+  "AirportID": "DSX",
+  "AirportName": {
+   "En": "Pratas Islands",
+   "Zh_tw": "東沙"
+  },
+  "AirportNationality": "TW",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Detroit",
+   "Zh_tw": "底特律"
+  },
+  "AirportIATA": "DTW",
+  "AirportICAO": "KDTW",
+  "AirportID": "DTW",
+  "AirportName": {
+   "En": "Metropolitan County Airport",
+   "Zh_tw": "底特律都會韋恩縣機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Dublin",
+   "Zh_tw": "都柏林"
+  },
+  "AirportIATA": "DUB",
+  "AirportICAO": "EIDW",
+  "AirportID": "DUB",
+  "AirportName": {
+   "En": "Dublin Airport",
+   "Zh_tw": "都柏林機場"
+  },
+  "AirportNationality": "IE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Dusseldorf",
+   "Zh_tw": "杜塞道夫"
+  },
+  "AirportIATA": "DUS",
+  "AirportICAO": "EDDL",
+  "AirportID": "DUS",
+  "AirportName": {
+   "En": "Dusseldorf Intl Airport",
+   "Zh_tw": "杜塞道夫國際機場"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DVO",
+  "AirportICAO": "RPMD",
+  "AirportID": "DVO",
+  "AirportName": {
+   "En": "OSA",
+   "Zh_tw": "達沃機場"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Dubai",
+   "Zh_tw": "杜拜"
+  },
+  "AirportIATA": "DWC",
+  "AirportICAO": "OMDW",
+  "AirportID": "DWC",
+  "AirportName": {
+   "En": "Al Maktoum International Airport",
+   "Zh_tw": "杜拜DWC"
+  },
+  "AirportNationality": "AE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "DXB",
+  "AirportICAO": "OMDB",
+  "AirportID": "DXB",
+  "AirportName": {
+   "En": "DUBAI",
+   "Zh_tw": "杜拜國際機場"
+  },
+  "AirportNationality": "AE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Zhangjiajie",
+   "Zh_tw": "張家界"
+  },
+  "AirportIATA": "DYG",
+  "AirportICAO": "ZGDY",
+  "AirportID": "DYG",
+  "AirportName": {
+   "En": "Zhangjiajie Hehua Airport",
+   "Zh_tw": "張家界荷花國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "EDF",
+  "AirportICAO": "PAED",
+  "AirportID": "EDF",
+  "AirportName": {
+   "En": "ELMENDORF AFB.",
+   "Zh_tw": "安克拉治空軍基地"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "EIL",
+  "AirportICAO": "PAEI",
+  "AirportID": "EIL",
+  "AirportName": {
+   "En": "EIELSON AFB.",
+   "Zh_tw": "愛爾森空軍基地 費爾班克斯"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ENA",
+  "AirportICAO": "PAEN",
+  "AirportID": "ENA",
+  "AirportName": {
+   "En": "KENAI/MUNI",
+   "Zh_tw": "科內"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "EWR",
+  "AirportICAO": "KEWR",
+  "AirportID": "EWR",
+  "AirportName": {
+   "En": "New Jersey",
+   "Zh_tw": "紐約紐華克機"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Buenos Aires",
+   "Zh_tw": "布宜諾斯艾利斯"
+  },
+  "AirportIATA": "EZE",
+  "AirportICAO": "SAEZ",
+  "AirportID": "EZE",
+  "AirportName": {
+   "En": "Buenos Aires Airport",
+   "Zh_tw": "布宜諾斯艾利斯機場"
+  },
+  "AirportNationality": "AR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Faroe Islands",
+   "Zh_tw": "法羅群島"
+  },
+  "AirportIATA": "FAE",
+  "AirportICAO": "EKVG",
+  "AirportID": "FAE",
+  "AirportName": {
+   "En": "Faroe Islands Airport",
+   "Zh_tw": "法羅群島機場"
+  },
+  "AirportNationality": "DK",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FAI",
+  "AirportICAO": "PAFA",
+  "AirportID": "FAI",
+  "AirportName": {
+   "En": "FAIRBANKS",
+   "Zh_tw": "費爾班克斯"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FCO",
+  "AirportICAO": "LIRF",
+  "AirportID": "FCO",
+  "AirportName": {
+   "En": "Rome / Fiumicino",
+   "Zh_tw": "羅馬法林明高機場"
+  },
+  "AirportNationality": "IT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FJR",
+  "AirportICAO": "OMFJ",
+  "AirportID": "FJR",
+  "AirportName": {
+   "En": "United Arab Emirates",
+   "Zh_tw": "富查伊拉國際機場"
+  },
+  "AirportNationality": "AE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FKS",
+  "AirportICAO": "RJSF",
+  "AirportID": "FKS",
+  "AirportName": {
+   "En": "Fukushima / Fukushima Airport"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Florence",
+   "Zh_tw": "佛羅倫斯"
+  },
+  "AirportIATA": "FLR",
+  "AirportICAO": "LIRQ",
+  "AirportID": "FLR",
+  "AirportName": {
+   "En": "Florence Intl Airport",
+   "Zh_tw": "佛羅倫斯機場"
+  },
+  "AirportNationality": "IT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FNJ",
+  "AirportICAO": "ZKPY",
+  "AirportID": "FNJ",
+  "AirportName": {
+   "En": "PYONGYANG",
+   "Zh_tw": "平壤順安國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Fuzhou",
+   "Zh_tw": "福州"
+  },
+  "AirportIATA": "FOC",
+  "AirportICAO": "ZSFZ",
+  "AirportID": "FOC",
+  "AirportName": {
+   "En": "Fuzhou Changle Airport",
+   "Zh_tw": "福州長樂機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Frankfurt",
+   "Zh_tw": "法蘭克福"
+  },
+  "AirportIATA": "FRA",
+  "AirportICAO": "EDDF",
+  "AirportID": "FRA",
+  "AirportName": {
+   "En": "Frankfurt-Main Airport",
+   "Zh_tw": "法蘭克福國際機場"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FRU",
+  "AirportICAO": "UAFM",
+  "AirportID": "FRU",
+  "AirportName": {
+   "En": "Manas Airport",
+   "Zh_tw": "MANAS AIRPORT"
+  },
+  "AirportNationality": "KZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FSZ",
+  "AirportICAO": "RJNS",
+  "AirportID": "FSZ",
+  "AirportName": {
+   "En": "Shizuoka",
+   "Zh_tw": "靜岡"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FUK",
+  "AirportICAO": "RJFF",
+  "AirportID": "FUK",
+  "AirportName": {
+   "En": "Fukuoka",
+   "Zh_tw": "福岡機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "FZO",
+  "AirportICAO": "EGTG",
+  "AirportID": "FZO",
+  "AirportName": {
+   "En": "Bristol Filton Airport"
+  },
+  "AirportNationality": "GB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "GAJ",
+  "AirportICAO": "RJSC",
+  "AirportID": "GAJ",
+  "AirportName": {
+   "En": "Yamagata",
+   "Zh_tw": "山形"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "GDX",
+  "AirportICAO": "UHMM",
+  "AirportID": "GDX",
+  "AirportName": {
+   "En": "Sokol Airport",
+   "Zh_tw": "索科爾機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "GES",
+  "AirportICAO": "RPMR",
+  "AirportID": "GES",
+  "AirportName": {
+   "En": "Tanbler",
+   "Zh_tw": "TANBLER"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "GGE",
+  "AirportICAO": "KGGE",
+  "AirportID": "GGE",
+  "AirportName": {
+   "En": "Georgetown",
+   "Zh_tw": "喬治城"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Seoul",
+   "Zh_tw": "首爾"
+  },
+  "AirportIATA": "GMP",
+  "AirportICAO": "RKSS",
+  "AirportID": "GMP",
+  "AirportName": {
+   "En": "Seoul-Gimpo Intl Airport",
+   "Zh_tw": "首爾金浦國際機場"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "臺東縣綠島鄉南寮村231號",
+  "AirportCityName": {
+   "En": "Lyudao",
+   "Zh_tw": "綠島"
+  },
+  "AirportIATA": "GNI",
+  "AirportICAO": "RCGI",
+  "AirportID": "GNI",
+  "AirportName": {
+   "En": "Lyudao Airport",
+   "Zh_tw": "綠島機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(089)671194",
+  "AirportPosition": {
+   "GeoHash": "wsn2up3kp",
+   "PositionLat": 22.672361,
+   "PositionLon": 121.466862
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Nuuk",
+   "Zh_tw": "努克"
+  },
+  "AirportIATA": "GOH",
+  "AirportICAO": "BGGH",
+  "AirportID": "GOH",
+  "AirportName": {
+   "En": "Nuuk Airport",
+   "Zh_tw": "努克機場"
+  },
+  "AirportNationality": "GL",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Sao Paulo",
+   "Zh_tw": "聖保羅"
+  },
+  "AirportIATA": "GRU",
+  "AirportICAO": "SBGR",
+  "AirportID": "GRU",
+  "AirportName": {
+   "En": "Guarulhos Airport",
+   "Zh_tw": "聖保羅瓜魯柳斯國際機場"
+  },
+  "AirportNationality": "BR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Graz",
+   "Zh_tw": "格拉茨"
+  },
+  "AirportIATA": "GRZ",
+  "AirportICAO": "LOWG",
+  "AirportID": "GRZ",
+  "AirportName": {
+   "En": "Graz Airport",
+   "Zh_tw": "格拉茲機場"
+  },
+  "AirportNationality": "AT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "GUM",
+  "AirportICAO": "PGUM",
+  "AirportID": "GUM",
+  "AirportName": {
+   "En": "GUAM INTL",
+   "Zh_tw": "關島國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Geneva",
+   "Zh_tw": "日內瓦"
+  },
+  "AirportIATA": "GVA",
+  "AirportICAO": "LSGG",
+  "AirportID": "GVA",
+  "AirportName": {
+   "En": "Geneva Intl Airport",
+   "Zh_tw": "日內瓦機場"
+  },
+  "AirportNationality": "CH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "GYD",
+  "AirportICAO": "UBBB",
+  "AirportID": "GYD",
+  "AirportName": {
+   "En": "Baku",
+   "Zh_tw": "蓋達爾阿利耶夫國際機場"
+  },
+  "AirportNationality": "AZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HAK",
+  "AirportICAO": "ZJHK",
+  "AirportID": "HAK",
+  "AirportName": {
+   "En": "Meilan",
+   "Zh_tw": "海口美蘭國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Hamburg",
+   "Zh_tw": "漢堡"
+  },
+  "AirportIATA": "HAM",
+  "AirportICAO": "EDDH",
+  "AirportID": "HAM",
+  "AirportName": {
+   "En": "Hamburg Airport",
+   "Zh_tw": "漢堡機場"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Hanoi",
+   "Zh_tw": "河內"
+  },
+  "AirportIATA": "HAN",
+  "AirportICAO": "VVNB",
+  "AirportID": "HAN",
+  "AirportName": {
+   "En": "Noi Bai Intl Airport",
+   "Zh_tw": "河內內排國際機場"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "屏東縣恆春鎮仁壽里十鄰省北路二段393號",
+  "AirportCityName": {
+   "En": "Hengchun",
+   "Zh_tw": "恆春"
+  },
+  "AirportIATA": "HCN",
+  "AirportICAO": "RCKW",
+  "AirportID": "HCN",
+  "AirportName": {
+   "En": "Hengchun Airport",
+   "Zh_tw": "恆春機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(08)8897120#1127",
+  "AirportPosition": {
+   "GeoHash": "wevv7k5nq",
+   "PositionLat": 22.0396827961,
+   "PositionLon": 120.733174723
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HDY",
+  "AirportICAO": "VTSS",
+  "AirportID": "HDY",
+  "AirportName": {
+   "En": "Hat Yai",
+   "Zh_tw": "合艾國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Helsinki",
+   "Zh_tw": "赫爾辛基"
+  },
+  "AirportIATA": "HEL",
+  "AirportICAO": "EFHK",
+  "AirportID": "HEL",
+  "AirportName": {
+   "En": "Helsinki Airport",
+   "Zh_tw": "赫爾辛基萬塔國際機場"
+  },
+  "AirportNationality": "FI",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Huhehaote",
+   "Zh_tw": "呼和浩特"
+  },
+  "AirportIATA": "HET",
+  "AirportICAO": "ZBHH",
+  "AirportID": "HET",
+  "AirportName": {
+   "En": "Huhehaote Baita Airport",
+   "Zh_tw": "呼和浩特白塔國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HFE",
+  "AirportICAO": "ZSOF",
+  "AirportID": "HFE",
+  "AirportName": {
+   "En": "Hefei",
+   "Zh_tw": "合肥駱崗國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Hangzhou",
+   "Zh_tw": "杭州"
+  },
+  "AirportIATA": "HGH",
+  "AirportICAO": "ZSHC",
+  "AirportID": "HGH",
+  "AirportName": {
+   "En": "Hangzhou Xiaoshan Airport",
+   "Zh_tw": "杭州蕭山國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HHN",
+  "AirportICAO": "EDFH",
+  "AirportID": "HHN",
+  "AirportName": {
+   "En": "Frankfurt hahn Airport",
+   "Zh_tw": "Hahn Germany"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HHQ",
+  "AirportICAO": "VTPH",
+  "AirportID": "HHQ",
+  "AirportName": {
+   "En": "Hua Hin",
+   "Zh_tw": "華欣"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Huaian",
+   "Zh_tw": "淮安"
+  },
+  "AirportIATA": "HIA",
+  "AirportICAO": "ZSSH",
+  "AirportID": "HIA",
+  "AirportName": {
+   "En": "Huaian",
+   "Zh_tw": "淮安漣水機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HIJ",
+  "AirportICAO": "RJOA",
+  "AirportID": "HIJ",
+  "AirportName": {
+   "En": "Hiroshima",
+   "Zh_tw": "廣島機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HIO",
+  "AirportICAO": "KHIO",
+  "AirportID": "HIO",
+  "AirportName": {
+   "En": "Portland",
+   "Zh_tw": "波特蘭(1)"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HIR",
+  "AirportICAO": "AGGH",
+  "AirportID": "HIR",
+  "AirportName": {
+   "En": "Honiara Solomon I.",
+   "Zh_tw": "霍尼亞拉國際機場"
+  },
+  "AirportNationality": "SB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HIW",
+  "AirportICAO": "RJBH",
+  "AirportID": "HIW",
+  "AirportName": {
+   "En": "Hiroshima-Nishi",
+   "Zh_tw": "廣島西"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HKD",
+  "AirportICAO": "RJCH",
+  "AirportID": "HKD",
+  "AirportName": {
+   "En": "HAKODATE",
+   "Zh_tw": "函館機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Hong Kong",
+   "Zh_tw": "香港"
+  },
+  "AirportIATA": "HKG",
+  "AirportICAO": "VHHH",
+  "AirportID": "HKG",
+  "AirportName": {
+   "En": "Hong Kong Intl Airport",
+   "Zh_tw": "香港國際機場"
+  },
+  "AirportNationality": "HK",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Phuket",
+   "Zh_tw": "普吉"
+  },
+  "AirportIATA": "HKT",
+  "AirportICAO": "VTSP",
+  "AirportID": "HKT",
+  "AirportName": {
+   "En": "Phuket intl Airport",
+   "Zh_tw": "普吉國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Hulunbuir",
+   "Zh_tw": "呼倫貝爾"
+  },
+  "AirportIATA": "HLD",
+  "AirportICAO": "ZBLA",
+  "AirportID": "HLD",
+  "AirportName": {
+   "En": "Hulunbuir Hailar Airport",
+   "Zh_tw": "呼倫貝爾海拉爾機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HLP",
+  "AirportICAO": "WIHH",
+  "AirportID": "HLP",
+  "AirportName": {
+   "En": "JAKARTA HALIM",
+   "Zh_tw": "雅加達 哈姆"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HNA",
+  "AirportICAO": "RJSI",
+  "AirportID": "HNA",
+  "AirportName": {
+   "En": "Hanamaki",
+   "Zh_tw": "花卷機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Tokyo",
+   "Zh_tw": "東京"
+  },
+  "AirportIATA": "HND",
+  "AirportICAO": "RJTT",
+  "AirportID": "HND",
+  "AirportName": {
+   "En": "Tokyo-Haneda Airport",
+   "Zh_tw": "東京羽田機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HNL",
+  "AirportICAO": "PHNL",
+  "AirportID": "HNL",
+  "AirportName": {
+   "En": "Honolulu",
+   "Zh_tw": "檀香山國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HRB",
+  "AirportICAO": "ZYHB",
+  "AirportID": "HRB",
+  "AirportName": {
+   "En": "Harbin",
+   "Zh_tw": "哈爾濱太平國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HSG",
+  "AirportICAO": "RJFS",
+  "AirportID": "HSG",
+  "AirportName": {
+   "En": "SAGA",
+   "Zh_tw": "佐賀"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HTA",
+  "AirportICAO": "UIAA",
+  "AirportID": "HTA",
+  "AirportName": {
+   "En": "Chita",
+   "Zh_tw": "赤塔"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "HUH",
+  "AirportICAO": "NTTH",
+  "AirportID": "HUH",
+  "AirportName": {
+   "En": "Huahine",
+   "Zh_tw": "胡阿希內島"
+  },
+  "AirportNationality": "PF",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "花蓮縣新城鄉嘉里村機場1號",
+  "AirportCityName": {
+   "En": "Hualien",
+   "Zh_tw": "花蓮"
+  },
+  "AirportIATA": "HUN",
+  "AirportICAO": "RCYU",
+  "AirportID": "HUN",
+  "AirportName": {
+   "En": "Hualien",
+   "Zh_tw": "花蓮機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(03)8210768",
+  "AirportPosition": {
+   "GeoHash": "wsq2xmsrs",
+   "PositionLat": 24.0256445094,
+   "PositionLon": 121.613703583
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "IAB",
+  "AirportICAO": "KIAB",
+  "AirportID": "IAB",
+  "AirportName": {
+   "En": "Kansas City",
+   "Zh_tw": "堪薩斯"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Washington",
+   "Zh_tw": "華盛頓"
+  },
+  "AirportIATA": "IAD",
+  "AirportICAO": "KIAD",
+  "AirportID": "IAD",
+  "AirportName": {
+   "En": "Washington Dulles Airport",
+   "Zh_tw": "華盛頓杜勒斯機國際場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "IAH",
+  "AirportICAO": "KIAH",
+  "AirportID": "IAH",
+  "AirportName": {
+   "En": "Houston",
+   "Zh_tw": "休斯頓喬治布希洲際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "IBR",
+  "AirportICAO": "RJAH",
+  "AirportID": "IBR",
+  "AirportName": {
+   "En": "Ibaraki / Ibaraki Airport"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ICN",
+  "AirportICAO": "RKSI",
+  "AirportID": "ICN",
+  "AirportName": {
+   "En": "Seoul",
+   "Zh_tw": "仁川國際機場"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Yinchuan",
+   "Zh_tw": "銀川"
+  },
+  "AirportIATA": "INC",
+  "AirportICAO": "ZLIC",
+  "AirportID": "INC",
+  "AirportName": {
+   "En": "Yinchuan Hedong Airport",
+   "Zh_tw": "銀川河東國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ISB",
+  "AirportICAO": "OPRN",
+  "AirportID": "ISB",
+  "AirportName": {
+   "En": "Islamabad",
+   "Zh_tw": "貝娜齊爾布托國際機場"
+  },
+  "AirportNationality": "PK",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ISG",
+  "AirportICAO": "ROIG",
+  "AirportID": "ISG",
+  "AirportName": {
+   "En": "Ishigaki",
+   "Zh_tw": "新石垣機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Istanbul",
+   "Zh_tw": "伊斯坦堡"
+  },
+  "AirportIATA": "ISL",
+  "AirportICAO": "LTBA",
+  "AirportID": "ISL",
+  "AirportName": {
+   "En": "Istanbul",
+   "Zh_tw": "阿塔蒂爾克國際機場"
+  },
+  "AirportNationality": "TR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "İstanbul",
+   "Zh_tw": "伊斯坦堡"
+  },
+  "AirportIATA": "IST",
+  "AirportICAO": "LTFM",
+  "AirportID": "IST",
+  "AirportName": {
+   "En": "?stanbul Havaliman?",
+   "Zh_tw": "伊斯坦堡新機場"
+  },
+  "AirportNationality": "TR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Osaka",
+   "Zh_tw": "大阪"
+  },
+  "AirportIATA": "ITM",
+  "AirportICAO": "RJOO",
+  "AirportID": "ITM",
+  "AirportName": {
+   "En": "Itami Intl Airport",
+   "Zh_tw": "大阪伊丹機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ITO",
+  "AirportICAO": "PHTO",
+  "AirportID": "ITO",
+  "AirportName": {
+   "En": "HILO INTL",
+   "Zh_tw": "希羅 夏威夷"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "IUD",
+  "AirportICAO": "OTBH",
+  "AirportID": "IUD",
+  "AirportName": {
+   "En": "Al Udeid AB",
+   "Zh_tw": "OTBH"
+  },
+  "AirportNationality": "QA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "IWJ",
+  "AirportICAO": "RJOW",
+  "AirportID": "IWJ",
+  "AirportName": {
+   "En": "Iwami",
+   "Zh_tw": "石見"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "IZO",
+  "AirportICAO": "RJOC",
+  "AirportID": "IZO",
+  "AirportName": {
+   "En": "Izumo",
+   "Zh_tw": "出雲"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "JED",
+  "AirportICAO": "OEJN",
+  "AirportID": "JED",
+  "AirportName": {
+   "En": "Jeddah",
+   "Zh_tw": "吉達機場"
+  },
+  "AirportNationality": "SA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "New York",
+   "Zh_tw": "紐約"
+  },
+  "AirportIATA": "JFK",
+  "AirportICAO": "KJFK",
+  "AirportID": "JFK",
+  "AirportName": {
+   "En": "John F.Kennedy Airport",
+   "Zh_tw": "約翰甘迺迪國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "JHB",
+  "AirportICAO": "WMKJ",
+  "AirportID": "JHB",
+  "AirportName": {
+   "En": "Senai",
+   "Zh_tw": "士乃"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "JIL",
+  "AirportICAO": "ZYJL",
+  "AirportID": "JIL",
+  "AirportName": {
+   "En": "Jilin",
+   "Zh_tw": "吉林"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Quanzhou",
+   "Zh_tw": "泉州"
+  },
+  "AirportIATA": "JJN",
+  "AirportICAO": "ZSQZ",
+  "AirportID": "JJN",
+  "AirportName": {
+   "En": "Quanzhou Jinjiang Airport",
+   "Zh_tw": "泉州晉江機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "JMU",
+  "AirportICAO": "ZYJM",
+  "AirportID": "JMU",
+  "AirportName": {
+   "En": "JIAMUSI",
+   "Zh_tw": "佳木斯"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "JNB",
+  "AirportICAO": "FAJS",
+  "AirportID": "JNB",
+  "AirportName": {
+   "Zh_tw": "約翰尼斯堡奧利弗坦博國際機場"
+  },
+  "AirportNationality": "ZA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "JOG",
+  "AirportICAO": "WARJ",
+  "AirportID": "JOG",
+  "AirportName": {
+   "En": "Adisucipto International Airport",
+   "Zh_tw": "日惹國際機場"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KBV",
+  "AirportICAO": "VTSG",
+  "AirportID": "KBV",
+  "AirportName": {
+   "En": "Krabi",
+   "Zh_tw": "喀比"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KCH",
+  "AirportICAO": "WBGG",
+  "AirportID": "KCH",
+  "AirportName": {
+   "En": "Kuching",
+   "Zh_tw": "古晉國際機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KCZ",
+  "AirportICAO": "RJOK",
+  "AirportID": "KCZ",
+  "AirportName": {
+   "En": "KOCHI",
+   "Zh_tw": "高知機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KDH",
+  "AirportICAO": "OAKN",
+  "AirportID": "KDH",
+  "AirportName": {
+   "En": "Kandahar International Airport",
+   "Zh_tw": "阿富汗坎達哈"
+  },
+  "AirportNationality": "AF",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Reykjavik",
+   "Zh_tw": "雷克雅未克"
+  },
+  "AirportIATA": "KEF",
+  "AirportICAO": "BIKF",
+  "AirportID": "KEF",
+  "AirportName": {
+   "En": "Reykjavik-Keflavik Airport",
+   "Zh_tw": "雷克雅未克機場"
+  },
+  "AirportNationality": "IS",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Kashgar",
+   "Zh_tw": "喀什"
+  },
+  "AirportIATA": "KHG",
+  "AirportICAO": "ZWSH",
+  "AirportID": "KHG",
+  "AirportName": {
+   "En": "Kashgar Airport",
+   "Zh_tw": "喀什機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "高雄市小港區中山四路2號",
+  "AirportCityName": {},
+  "AirportIATA": "KHH",
+  "AirportICAO": "RCKH",
+  "AirportID": "KHH",
+  "AirportName": {
+   "En": "Kaohsiung",
+   "Zh_tw": "高雄小港國際機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "國內線:(07)8057630國際線:(07)8057",
+  "AirportPosition": {
+   "GeoHash": "wsj86kvny",
+   "PositionLat": 22.5712348666,
+   "PositionLon": 120.340417727
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KHI",
+  "AirportICAO": "OPKC",
+  "AirportID": "KHI",
+  "AirportName": {
+   "En": "KARACHI",
+   "Zh_tw": "真納國際機場"
+  },
+  "AirportNationality": "PK",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KHN",
+  "AirportICAO": "ZSCN",
+  "AirportID": "KHN",
+  "AirportName": {
+   "En": "Nanchang",
+   "Zh_tw": "南昌昌北國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KHV",
+  "AirportICAO": "UHHH",
+  "AirportID": "KHV",
+  "AirportName": {
+   "En": "KHABAROVSK",
+   "Zh_tw": "哈巴羅夫斯克機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KIJ",
+  "AirportICAO": "RJSN",
+  "AirportID": "KIJ",
+  "AirportName": {
+   "En": "Niigata",
+   "Zh_tw": "新潟機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Kansai",
+   "Zh_tw": "關西"
+  },
+  "AirportIATA": "KIX",
+  "AirportICAO": "RJBB",
+  "AirportID": "KIX",
+  "AirportName": {
+   "En": "Osaka-Kansai Intl Airport",
+   "Zh_tw": "關西"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "Zh_tw": "克拉斯諾亞爾斯克"
+  },
+  "AirportIATA": "KJA",
+  "AirportICAO": "UNKL",
+  "AirportID": "KJA",
+  "AirportName": {
+   "En": "Yemelyanovo",
+   "Zh_tw": "葉梅利亞諾夫"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KKJ",
+  "AirportICAO": "RJFR",
+  "AirportID": "KKJ",
+  "AirportName": {
+   "En": "Fukuoka / Kita Kyushu / Kokura",
+   "Zh_tw": "北九州機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KLO",
+  "AirportICAO": "RPVK",
+  "AirportID": "KLO",
+  "AirportName": {
+   "Zh_tw": "長灘島卡利博國際機場"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Kunming",
+   "Zh_tw": "昆明"
+  },
+  "AirportIATA": "KMG",
+  "AirportICAO": "ZPPP",
+  "AirportID": "KMG",
+  "AirportName": {
+   "En": "Kunming Wujiaba Airport",
+   "Zh_tw": "昆明巫家壩國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KMI",
+  "AirportICAO": "RJFM",
+  "AirportID": "KMI",
+  "AirportName": {
+   "En": "MIYAZAKI",
+   "Zh_tw": "宮崎機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KMJ",
+  "AirportICAO": "RJFT",
+  "AirportID": "KMJ",
+  "AirportName": {
+   "En": "KUMAMOTO",
+   "Zh_tw": "熊本機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KMQ",
+  "AirportICAO": "RJNK",
+  "AirportID": "KMQ",
+  "AirportName": {
+   "En": "KOMATSU",
+   "Zh_tw": "小松機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "金門縣金湖鎮尚義機場2號",
+  "AirportCityName": {
+   "En": "Kinmen",
+   "Zh_tw": "金門"
+  },
+  "AirportIATA": "KNH",
+  "AirportICAO": "RCBS",
+  "AirportID": "KNH",
+  "AirportName": {
+   "En": "Kinmen Airport",
+   "Zh_tw": "金門機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "082-322381或082-313694",
+  "AirportPosition": {
+   "GeoHash": "wsk4vr5ut",
+   "PositionLat": 24.428889,
+   "PositionLon": 118.361111
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KNO",
+  "AirportICAO": "WIMM",
+  "AirportID": "KNO",
+  "AirportName": {
+   "En": "MEDAN",
+   "Zh_tw": "棉蘭波羅尼亞 印尼"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KOA",
+  "AirportICAO": "PHKO",
+  "AirportID": "KOA",
+  "AirportName": {
+   "En": "KONA/KEALOHE",
+   "Zh_tw": "科納國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KOJ",
+  "AirportICAO": "RJFK",
+  "AirportID": "KOJ",
+  "AirportName": {
+   "En": "Kagoshima",
+   "Zh_tw": "鹿兒島機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "NULLSihanouk",
+   "Zh_tw": "西哈努克"
+  },
+  "AirportIATA": "KOS",
+  "AirportICAO": "VDSV",
+  "AirportID": "KOS",
+  "AirportName": {
+   "En": "Sihanouk",
+   "Zh_tw": "西哈努克國際機場"
+  },
+  "AirportNationality": "KH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KOW",
+  "AirportICAO": "ZSGZ",
+  "AirportID": "KOW",
+  "AirportName": {
+   "En": "Ganzhou",
+   "Zh_tw": "贛州"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KPO",
+  "AirportICAO": "RKTH",
+  "AirportID": "KPO",
+  "AirportName": {
+   "En": "Pohang",
+   "Zh_tw": "RKTH"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Turkmenbashi",
+   "Zh_tw": "土庫曼"
+  },
+  "AirportIATA": "KRW",
+  "AirportICAO": "UTAK",
+  "AirportID": "KRW",
+  "AirportName": {
+   "En": "Turkmenbashi",
+   "Zh_tw": "土庫曼"
+  },
+  "AirportNationality": "TM",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KSA",
+  "AirportICAO": "PTSA",
+  "AirportID": "KSA",
+  "AirportName": {
+   "En": "Kosrae International Airport",
+   "Zh_tw": "PTSA"
+  },
+  "AirportNationality": "PW",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "Zh_tw": "金邊"
+  },
+  "AirportIATA": "KTI",
+  "AirportICAO": "VDTI",
+  "AirportID": "KTI",
+  "AirportName": {
+   "En": "Techo International Airport",
+   "Zh_tw": "德崇國際機場"
+  },
+  "AirportNationality": "KH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KTM",
+  "AirportICAO": "VNKT",
+  "AirportID": "KTM",
+  "AirportName": {
+   "En": "Tribhuvan International Airport",
+   "Zh_tw": "加德滿都國際機場"
+  },
+  "AirportNationality": "NP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KUA",
+  "AirportICAO": "WMKD",
+  "AirportID": "KUA",
+  "AirportName": {
+   "En": "KUANTAN",
+   "Zh_tw": "關丹機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KUH",
+  "AirportICAO": "RJCK",
+  "AirportID": "KUH",
+  "AirportName": {
+   "En": "Kushiro",
+   "Zh_tw": "釧路機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Kuala Lumpur",
+   "Zh_tw": "吉隆坡"
+  },
+  "AirportIATA": "KUL",
+  "AirportICAO": "WMKK",
+  "AirportID": "KUL",
+  "AirportName": {
+   "En": "Kuala Lumpur Intl Airport",
+   "Zh_tw": "吉隆坡國際機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KUM",
+  "AirportICAO": "RJFC",
+  "AirportID": "KUM",
+  "AirportName": {
+   "En": "Yakushima Airport",
+   "Zh_tw": "屋久島"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KWA",
+  "AirportICAO": "PKWA",
+  "AirportID": "KWA",
+  "AirportName": {
+   "En": "KWAJALEIN/BUCHOLZ",
+   "Zh_tw": "布丘"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KWE",
+  "AirportICAO": "ZUGY",
+  "AirportID": "KWE",
+  "AirportName": {
+   "En": "Guiyang",
+   "Zh_tw": "貴陽龍洞堡國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Kuwait",
+   "Zh_tw": "科威特"
+  },
+  "AirportIATA": "KWI",
+  "AirportICAO": "OKBK",
+  "AirportID": "KWI",
+  "AirportName": {
+   "En": "Kuwait Intl Airport",
+   "Zh_tw": "科威特國際機場"
+  },
+  "AirportNationality": "KW",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KWJ",
+  "AirportICAO": "RKJJ",
+  "AirportID": "KWJ",
+  "AirportName": {
+   "En": "Gwangju",
+   "Zh_tw": "光州機場"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Guilin",
+   "Zh_tw": "桂林"
+  },
+  "AirportIATA": "KWL",
+  "AirportICAO": "ZGKL",
+  "AirportID": "KWL",
+  "AirportName": {
+   "En": "Guilin Liangjiang Airport",
+   "Zh_tw": "桂林兩江國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "臺東縣蘭嶼鄉紅頭村漁人151號",
+  "AirportCityName": {
+   "En": "Lanyu",
+   "Zh_tw": "蘭嶼"
+  },
+  "AirportIATA": "KYD",
+  "AirportICAO": "RCLY",
+  "AirportID": "KYD",
+  "AirportName": {
+   "En": "Lanyu Airport",
+   "Zh_tw": "蘭嶼機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(089)732220",
+  "AirportPosition": {
+   "GeoHash": "weymmd59m",
+   "PositionLat": 22.0278123735,
+   "PositionLon": 121.535818739
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "KZN",
+  "AirportICAO": "UWKD",
+  "AirportID": "KZN",
+  "AirportName": {
+   "En": "Kazan",
+   "Zh_tw": "喀山機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LAO",
+  "AirportICAO": "RPLI",
+  "AirportID": "LAO",
+  "AirportName": {
+   "En": "Laoag",
+   "Zh_tw": "佬沃機場"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LAS",
+  "AirportICAO": "KLAS",
+  "AirportID": "LAS",
+  "AirportName": {
+   "En": "McCarran",
+   "Zh_tw": "拉斯維加斯麥卡倫國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LAX",
+  "AirportICAO": "KLAX",
+  "AirportID": "LAX",
+  "AirportName": {
+   "En": "Los Angeles",
+   "Zh_tw": "洛杉磯國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LBU",
+  "AirportICAO": "WBKL",
+  "AirportID": "LBU",
+  "AirportName": {
+   "En": "Labuan",
+   "Zh_tw": "納閩機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LED",
+  "AirportICAO": "ULLI",
+  "AirportID": "LED",
+  "AirportName": {
+   "En": "Saint Petersburg",
+   "Zh_tw": "聖彼得堡普爾科沃機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LGA",
+  "AirportICAO": "KLGA",
+  "AirportID": "LGA",
+  "AirportName": {
+   "En": "La Guardia Airport",
+   "Zh_tw": "拉瓜地亞機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LGB",
+  "AirportICAO": "KLGB",
+  "AirportID": "LGB",
+  "AirportName": {
+   "En": "Long Beach",
+   "Zh_tw": "長堤"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LGG",
+  "AirportICAO": "EBLG",
+  "AirportID": "LGG",
+  "AirportName": {
+   "En": "Liege",
+   "Zh_tw": "列日機場"
+  },
+  "AirportNationality": "BE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LGK",
+  "AirportICAO": "WMKL",
+  "AirportID": "LGK",
+  "AirportName": {
+   "En": "Langkawi",
+   "Zh_tw": "蘭卡威國際機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LGW",
+  "AirportICAO": "EGKK",
+  "AirportID": "LGW",
+  "AirportName": {
+   "En": "LONDON GATWICK",
+   "Zh_tw": "倫敦蓋威克國際機場"
+  },
+  "AirportNationality": "GB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LHE",
+  "AirportICAO": "OPLA",
+  "AirportID": "LHE",
+  "AirportName": {
+   "En": "Lahore",
+   "Zh_tw": "阿拉馬伊克巴勒國際機場"
+  },
+  "AirportNationality": "PK",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LHR",
+  "AirportICAO": "EGLL",
+  "AirportID": "LHR",
+  "AirportName": {
+   "En": "London",
+   "Zh_tw": "倫敦希斯洛國際機場"
+  },
+  "AirportNationality": "GB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Lanzhou",
+   "Zh_tw": "蘭州"
+  },
+  "AirportIATA": "LHW",
+  "AirportICAO": "ZLLL",
+  "AirportID": "LHW",
+  "AirportName": {
+   "En": "Zhongchuan Airport",
+   "Zh_tw": "蘭州中川國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LIL",
+  "AirportICAO": "LFQQ",
+  "AirportID": "LIL",
+  "AirportName": {
+   "En": "LILLE",
+   "Zh_tw": "里爾機場"
+  },
+  "AirportNationality": "FR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Lima",
+   "Zh_tw": "利馬"
+  },
+  "AirportIATA": "LIM",
+  "AirportICAO": "SPIM",
+  "AirportID": "LIM",
+  "AirportName": {
+   "En": "Jorge Chavez Intl Airport",
+   "Zh_tw": "利馬查維茲國際機場"
+  },
+  "AirportNationality": "PE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Lisbon",
+   "Zh_tw": "里斯本"
+  },
+  "AirportIATA": "LIS",
+  "AirportICAO": "LPPT",
+  "AirportID": "LIS",
+  "AirportName": {
+   "En": "Lisbon Intl Airport",
+   "Zh_tw": "里斯本機場"
+  },
+  "AirportNationality": "PT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Lijiang",
+   "Zh_tw": "麗江"
+  },
+  "AirportIATA": "LJG",
+  "AirportICAO": "ZPLJ",
+  "AirportID": "LJG",
+  "AirportName": {
+   "En": "Lijiang Sanyi Airport",
+   "Zh_tw": "麗江三義國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LNZ",
+  "AirportICAO": "LOWL",
+  "AirportID": "LNZ",
+  "AirportName": {
+   "En": "LINZ AUSTRIA",
+   "Zh_tw": "林茲機場"
+  },
+  "AirportNationality": "AT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LSV",
+  "AirportICAO": "KLSV",
+  "AirportID": "LSV",
+  "AirportName": {
+   "En": "Nells Airforce Base",
+   "Zh_tw": "Nells Airforce Base"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "LUX",
+  "AirportICAO": "ELLX",
+  "AirportID": "LUX",
+  "AirportName": {
+   "En": "Luxembourg / Luxembourg",
+   "Zh_tw": "盧森堡芬德爾國際機場"
+  },
+  "AirportNationality": "LU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Luoyang",
+   "Zh_tw": "洛陽"
+  },
+  "AirportIATA": "LYA",
+  "AirportICAO": "ZHLY",
+  "AirportID": "LYA",
+  "AirportName": {
+   "En": "Luoyang Beijiao Airport",
+   "Zh_tw": "洛陽北郊機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "連江縣南竿鄉20941復興村 220 號",
+  "AirportCityName": {
+   "En": "Nangan",
+   "Zh_tw": "南竿"
+  },
+  "AirportIATA": "LZN",
+  "AirportICAO": "RCFG",
+  "AirportID": "LZN",
+  "AirportName": {
+   "En": "Nangan Airport",
+   "Zh_tw": "馬祖南竿機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "0836-26505",
+  "AirportPosition": {
+   "GeoHash": "wstkcdnzr",
+   "PositionLat": 26.159722,
+   "PositionLon": 119.958333
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MAA",
+  "AirportICAO": "VOMM",
+  "AirportID": "MAA",
+  "AirportName": {
+   "En": "MADRAS",
+   "Zh_tw": "清奈國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Madrid",
+   "Zh_tw": "馬德里"
+  },
+  "AirportIATA": "MAD",
+  "AirportICAO": "LEMD",
+  "AirportID": "MAD",
+  "AirportName": {
+   "En": "Barajas Intl Airport",
+   "Zh_tw": "馬德里巴拉哈斯國際機場"
+  },
+  "AirportNationality": "ES",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MAJ",
+  "AirportICAO": "PKMJ",
+  "AirportID": "MAJ",
+  "AirportName": {
+   "En": "MARSHELL I.",
+   "Zh_tw": "馬紹爾"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Manchester",
+   "Zh_tw": "曼徹斯特"
+  },
+  "AirportIATA": "MAN",
+  "AirportICAO": "EGCC",
+  "AirportID": "MAN",
+  "AirportName": {
+   "En": "Manchester Intl Airport",
+   "Zh_tw": "曼徹斯特國際機場"
+  },
+  "AirportNationality": "GB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MCT",
+  "AirportICAO": "OOMS",
+  "AirportID": "MCT",
+  "AirportName": {
+   "En": "MUSCAT",
+   "Zh_tw": "馬斯喀特國際機場"
+  },
+  "AirportNationality": "OM",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MDC",
+  "AirportICAO": "WAMM",
+  "AirportID": "MDC",
+  "AirportName": {
+   "En": "MANADO",
+   "Zh_tw": "薩姆拉圖蘭吉國際機場"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Mandalay",
+   "Zh_tw": "曼德勒"
+  },
+  "AirportIATA": "MDL",
+  "AirportICAO": "VYMD",
+  "AirportID": "MDL",
+  "AirportName": {
+   "En": "Mandalay",
+   "Zh_tw": "曼德勒"
+  },
+  "AirportNationality": "MM",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MDW",
+  "AirportICAO": "KMDW",
+  "AirportID": "MDW",
+  "AirportName": {
+   "En": "Chicago",
+   "Zh_tw": "芝加哥中途國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MDY",
+  "AirportICAO": "PMDY",
+  "AirportID": "MDY",
+  "AirportName": {
+   "En": "MIDWAY",
+   "Zh_tw": "中途島"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MEB",
+  "AirportICAO": "YMEN",
+  "AirportID": "MEB",
+  "AirportName": {
+   "En": "Essendon Airport",
+   "Zh_tw": "YMEN"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MEL",
+  "AirportICAO": "YMML",
+  "AirportID": "MEL",
+  "AirportName": {
+   "En": "Melbourne",
+   "Zh_tw": "墨爾本國際機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MEM",
+  "AirportICAO": "KMEM",
+  "AirportID": "MEM",
+  "AirportName": {
+   "En": "Memphis",
+   "Zh_tw": "孟菲斯國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Mexico",
+   "Zh_tw": "墨西哥城"
+  },
+  "AirportIATA": "MEX",
+  "AirportICAO": "MMMX",
+  "AirportID": "MEX",
+  "AirportName": {
+   "En": "Juarez Intl Airport",
+   "Zh_tw": "墨西哥城國際機場"
+  },
+  "AirportNationality": "MX",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "連江縣北竿鄉21041塘岐村 261-2 號",
+  "AirportCityName": {
+   "En": "Beigan",
+   "Zh_tw": "北竿"
+  },
+  "AirportIATA": "MFK",
+  "AirportICAO": "RCMT",
+  "AirportID": "MFK",
+  "AirportName": {
+   "En": "Beigan Airport",
+   "Zh_tw": "馬祖北竿機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "0836-56606#105",
+  "AirportPosition": {
+   "GeoHash": "wstm4tzqg",
+   "PositionLat": 26.224167,
+   "PositionLon": 120.002778
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Macau",
+   "Zh_tw": "澳門"
+  },
+  "AirportIATA": "MFM",
+  "AirportICAO": "VMMC",
+  "AirportID": "MFM",
+  "AirportName": {
+   "En": "Macau Intl Airport",
+   "Zh_tw": "澳門國際機場"
+  },
+  "AirportNationality": "MO",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MHV",
+  "AirportICAO": "KMHV",
+  "AirportID": "MHV",
+  "AirportName": {
+   "En": "California",
+   "Zh_tw": "加州"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Miami",
+   "Zh_tw": "邁阿密"
+  },
+  "AirportIATA": "MIA",
+  "AirportICAO": "KMIA",
+  "AirportID": "MIA",
+  "AirportName": {
+   "En": "Miami International Airport",
+   "Zh_tw": "邁阿密國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MLE",
+  "AirportICAO": "VRMM",
+  "AirportID": "MLE",
+  "AirportName": {
+   "En": "Maldives"
+  },
+  "AirportNationality": "MV",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MMB",
+  "AirportICAO": "RJCM",
+  "AirportID": "MMB",
+  "AirportName": {
+   "En": "MEMANBETSU",
+   "Zh_tw": "女滿別"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MMJ",
+  "AirportICAO": "RJAF",
+  "AirportID": "MMJ",
+  "AirportName": {
+   "En": "Kiyosu",
+   "Zh_tw": "清洲"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MMY",
+  "AirportICAO": "ROMY",
+  "AirportID": "MMY",
+  "AirportName": {
+   "En": "Miyako Jima",
+   "Zh_tw": "宮古機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Manila",
+   "Zh_tw": "馬尼拉"
+  },
+  "AirportIATA": "MNL",
+  "AirportICAO": "RPLL",
+  "AirportID": "MNL",
+  "AirportName": {
+   "En": "Ninoy Aquino Airport",
+   "Zh_tw": "馬尼拉機場"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "Zh_tw": "長灘島"
+  },
+  "AirportIATA": "MPH",
+  "AirportICAO": "RPVE",
+  "AirportID": "MPH",
+  "AirportName": {
+   "En": "Caticlan",
+   "Zh_tw": "卡提克蘭"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MRU",
+  "AirportICAO": "FIMP",
+  "AirportID": "MRU",
+  "AirportName": {
+   "En": "Mauritius",
+   "Zh_tw": "模里西斯國際機場"
+  },
+  "AirportNationality": "MU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MSP",
+  "AirportICAO": "KMSP",
+  "AirportID": "MSP",
+  "AirportName": {
+   "En": "MINNEAPOLIS",
+   "Zh_tw": "明尼亞波利斯聖保羅國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "New Orleans",
+   "Zh_tw": "紐奧良"
+  },
+  "AirportIATA": "MSY",
+  "AirportICAO": "KMSY",
+  "AirportID": "MSY",
+  "AirportName": {
+   "En": "New Orleans Intl Airport",
+   "Zh_tw": "紐奧良國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Munich",
+   "Zh_tw": "慕尼黑"
+  },
+  "AirportIATA": "MUC",
+  "AirportICAO": "EDDM",
+  "AirportID": "MUC",
+  "AirportName": {
+   "En": "Munich Intl Airport",
+   "Zh_tw": "慕尼黑國際機場"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MWX",
+  "AirportICAO": "RKJB",
+  "AirportID": "MWX",
+  "AirportName": {
+   "En": "MUAN",
+   "Zh_tw": "務安"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Milan",
+   "Zh_tw": "米蘭"
+  },
+  "AirportIATA": "MXP",
+  "AirportICAO": "LIMC",
+  "AirportID": "MXP",
+  "AirportName": {
+   "En": "Malpensa Intl Airport",
+   "Zh_tw": "米蘭馬爾彭薩機場"
+  },
+  "AirportNationality": "IT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Meixian",
+   "Zh_tw": "梅縣"
+  },
+  "AirportIATA": "MXZ",
+  "AirportICAO": "ZGMX",
+  "AirportID": "MXZ",
+  "AirportName": {
+   "En": "Meixian Airport",
+   "Zh_tw": "梅縣長崗岌機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MYJ",
+  "AirportICAO": "RJOM",
+  "AirportID": "MYJ",
+  "AirportName": {
+   "En": "MATSUYAMA",
+   "Zh_tw": "日本松山機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MYY",
+  "AirportICAO": "WBGR",
+  "AirportID": "MYY",
+  "AirportName": {
+   "En": "Miri",
+   "Zh_tw": "米里機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "澎湖縣湖西鄉隘門村126-5號",
+  "AirportCityName": {
+   "En": "Penghu",
+   "Zh_tw": "澎湖"
+  },
+  "AirportIATA": "MZG",
+  "AirportICAO": "RCQC",
+  "AirportID": "MZG",
+  "AirportName": {
+   "En": "Penghu Airport",
+   "Zh_tw": "澎湖機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(06)922-8188",
+  "AirportPosition": {
+   "GeoHash": "wsjn44w9n",
+   "PositionLat": 23.568611,
+   "PositionLon": 119.628333
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "MZR",
+  "AirportICAO": "OAMS",
+  "AirportID": "MZR",
+  "AirportName": {
+   "En": "Mazari Sharif",
+   "Zh_tw": "Mazari Sharif"
+  },
+  "AirportNationality": "AF",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NAP",
+  "AirportICAO": "LIRN",
+  "AirportID": "NAP",
+  "AirportName": {
+   "En": "Naples Airport",
+   "Zh_tw": "拿坡里國際機場"
+  },
+  "AirportNationality": "IT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NGB",
+  "AirportICAO": "ZSNB",
+  "AirportID": "NGB",
+  "AirportName": {
+   "En": "Ningbo",
+   "Zh_tw": "寧波櫟社國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NGO",
+  "AirportICAO": "RJGG",
+  "AirportID": "NGO",
+  "AirportName": {
+   "En": "CHUBU CENTRAIR INTL",
+   "Zh_tw": "中部國際機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NGS",
+  "AirportICAO": "RJFU",
+  "AirportID": "NGS",
+  "AirportName": {
+   "En": "Nagasaki",
+   "Zh_tw": "長崎機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NKG",
+  "AirportICAO": "ZSNJ",
+  "AirportID": "NKG",
+  "AirportName": {
+   "En": "Nanjing",
+   "Zh_tw": "南京祿口國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NKM",
+  "AirportICAO": "RJNA",
+  "AirportID": "NKM",
+  "AirportName": {
+   "En": "Nagoya",
+   "Zh_tw": "名古屋"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NNG",
+  "AirportICAO": "ZGNN",
+  "AirportID": "NNG",
+  "AirportName": {
+   "En": "Nanning",
+   "Zh_tw": "南寧吳圩國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NOU",
+  "AirportICAO": "NWWW",
+  "AirportID": "NOU",
+  "AirportName": {
+   "En": "NOUMEA NEW CALEDONIA",
+   "Zh_tw": "努美阿國際機場"
+  },
+  "AirportNationality": "NC",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Narita",
+   "Zh_tw": "東京"
+  },
+  "AirportIATA": "NRT",
+  "AirportICAO": "RJAA",
+  "AirportID": "NRT",
+  "AirportName": {
+   "En": "Tokyo-Narita Intl Airport",
+   "Zh_tw": "東京成田機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Nantong",
+   "Zh_tw": "南通"
+  },
+  "AirportIATA": "NTG",
+  "AirportICAO": "ZSNT",
+  "AirportID": "NTG",
+  "AirportName": {
+   "En": "Nantong",
+   "Zh_tw": "南通"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "NTQ",
+  "AirportICAO": "RJNW",
+  "AirportID": "NTQ",
+  "AirportName": {
+   "En": "NOTO",
+   "Zh_tw": "能登"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OAK",
+  "AirportICAO": "KOAK",
+  "AirportID": "OAK",
+  "AirportName": {
+   "En": "Oakland",
+   "Zh_tw": "奧克蘭"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OBO",
+  "AirportICAO": "RJCB",
+  "AirportID": "OBO",
+  "AirportName": {
+   "En": "OBIHIRO",
+   "Zh_tw": "帶廣機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OGG",
+  "AirportICAO": "PHOG",
+  "AirportID": "OGG",
+  "AirportName": {
+   "En": "Dillingham Airfield",
+   "Zh_tw": "卡胡魯伊機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OGN",
+  "AirportICAO": "ROYN",
+  "AirportID": "OGN",
+  "AirportName": {
+   "En": "Yonaguni",
+   "Zh_tw": "與那國島"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OIT",
+  "AirportICAO": "RJFO",
+  "AirportID": "OIT",
+  "AirportName": {
+   "En": "OITA",
+   "Zh_tw": "大分機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Okinawa",
+   "Zh_tw": "沖繩"
+  },
+  "AirportIATA": "OKA",
+  "AirportICAO": "ROAH",
+  "AirportID": "OKA",
+  "AirportName": {
+   "En": "Okinawa-Naha Airport",
+   "Zh_tw": "沖縄"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OKD",
+  "AirportICAO": "RJCO",
+  "AirportID": "OKD",
+  "AirportName": {
+   "En": "Sapporo",
+   "Zh_tw": "札幌"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OKJ",
+  "AirportICAO": "RJOB",
+  "AirportID": "OKJ",
+  "AirportName": {
+   "En": "OKAYAMA",
+   "Zh_tw": "日本岡山機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OKO",
+  "AirportICAO": "RJTY",
+  "AirportID": "OKO",
+  "AirportName": {
+   "En": "Yokota",
+   "Zh_tw": "橫田"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OME",
+  "AirportICAO": "PAOM",
+  "AirportID": "OME",
+  "AirportName": {
+   "En": "Nome Airport",
+   "Zh_tw": "nome"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ONJ",
+  "AirportICAO": "RJSR",
+  "AirportID": "ONJ",
+  "AirportName": {
+   "En": "Noshiro",
+   "Zh_tw": "能代"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ONT",
+  "AirportICAO": "KONT",
+  "AirportID": "ONT",
+  "AirportName": {
+   "En": "ONTARIO",
+   "Zh_tw": "安大略"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OOL",
+  "AirportICAO": "YBCG",
+  "AirportID": "OOL",
+  "AirportName": {
+   "En": "GOLD COAST",
+   "Zh_tw": "黃金海岸機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ORD",
+  "AirportICAO": "KORD",
+  "AirportID": "ORD",
+  "AirportName": {
+   "En": "CHIGAGO",
+   "Zh_tw": "芝加哥歐海爾國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ORY",
+  "AirportICAO": "LFPO",
+  "AirportID": "ORY",
+  "AirportName": {
+   "En": "Paris Orly Airport",
+   "Zh_tw": "巴黎奧利機場"
+  },
+  "AirportNationality": "FR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Oslo",
+   "Zh_tw": "奧斯陸"
+  },
+  "AirportIATA": "OSL",
+  "AirportICAO": "ENGM",
+  "AirportID": "OSL",
+  "AirportName": {
+   "En": "Gardermoen Intl Airport",
+   "Zh_tw": "奧斯陸加勒穆恩國際機場"
+  },
+  "AirportNationality": "NO",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OSN",
+  "AirportICAO": "RKSO",
+  "AirportID": "OSN",
+  "AirportName": {
+   "En": "Osan AB",
+   "Zh_tw": "Osan"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OST",
+  "AirportICAO": "EBOS",
+  "AirportID": "OST",
+  "AirportName": {
+   "En": "Ostend",
+   "Zh_tw": "奧斯坦德"
+  },
+  "AirportNationality": "BE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OTP",
+  "AirportICAO": "LROP",
+  "AirportID": "OTP",
+  "AirportName": {
+   "En": "BUCHAREST ROMANIA",
+   "Zh_tw": "布加勒斯特亨利科恩達機場"
+  },
+  "AirportNationality": "RO",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "OVB",
+  "AirportICAO": "UNNT",
+  "AirportID": "OVB",
+  "AirportName": {
+   "En": "Novosibirsk Tolmachevo Airport",
+   "Zh_tw": "俄羅斯"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PAE",
+  "AirportICAO": "KPAE",
+  "AirportID": "PAE",
+  "AirportName": {
+   "En": "Washington",
+   "Zh_tw": "華盛頓"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PBH",
+  "AirportICAO": "VQPR",
+  "AirportID": "PBH",
+  "AirportName": {
+   "En": "Paro Airport",
+   "Zh_tw": "帕羅國際機場"
+  },
+  "AirportNationality": "BT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PDX",
+  "AirportICAO": "KPDX",
+  "AirportID": "PDX",
+  "AirportName": {
+   "En": "PORTLAND",
+   "Zh_tw": "波特蘭國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PEK",
+  "AirportICAO": "ZBAA",
+  "AirportID": "PEK",
+  "AirportName": {
+   "En": "Beijing",
+   "Zh_tw": "北京首都國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PEN",
+  "AirportICAO": "WMKP",
+  "AirportID": "PEN",
+  "AirportName": {
+   "En": "Penang",
+   "Zh_tw": "檳城國際機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Perth",
+   "Zh_tw": "伯斯"
+  },
+  "AirportIATA": "PER",
+  "AirportICAO": "YPPH",
+  "AirportID": "PER",
+  "AirportName": {
+   "En": "Perth Intl Airport",
+   "Zh_tw": "伯斯國際機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PFO",
+  "AirportICAO": "LCPH",
+  "AirportID": "PFO",
+  "AirportName": {
+   "En": "Pafos",
+   "Zh_tw": "帕福斯"
+  },
+  "AirportNationality": "CY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PHE",
+  "AirportICAO": "YPPD",
+  "AirportID": "PHE",
+  "AirportName": {
+   "En": "Port Hedland",
+   "Zh_tw": "海德蘭港"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PHL",
+  "AirportICAO": "KPHL",
+  "AirportID": "PHL",
+  "AirportName": {
+   "En": "PHILADELPHIA",
+   "Zh_tw": "費城國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Pheonix",
+   "Zh_tw": "鳳凰城"
+  },
+  "AirportIATA": "PHX",
+  "AirportICAO": "KPHX",
+  "AirportID": "PHX",
+  "AirportName": {
+   "En": "Sky Harbor Airport",
+   "Zh_tw": "鳳凰城天港國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Pittsburgh",
+   "Zh_tw": "匹茲堡"
+  },
+  "AirportIATA": "PIT",
+  "AirportICAO": "KPIT",
+  "AirportID": "PIT",
+  "AirportName": {
+   "En": "Pittsburgh Intl Airport",
+   "Zh_tw": "匹茲堡國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PKC",
+  "AirportICAO": "UHPP",
+  "AirportID": "PKC",
+  "AirportName": {
+   "En": "KAMCHATSKY",
+   "Zh_tw": "堪察加"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Phnom Pehn",
+   "Zh_tw": "金邊"
+  },
+  "AirportIATA": "PNH",
+  "AirportICAO": "VDPP",
+  "AirportID": "PNH",
+  "AirportName": {
+   "En": "Phnom Pehn Intl Aiport",
+   "Zh_tw": "金邊國際機場"
+  },
+  "AirportNationality": "KH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "POM",
+  "AirportICAO": "AYPY",
+  "AirportID": "POM",
+  "AirportName": {
+   "En": "PORT MORESBY",
+   "Zh_tw": "傑克遜斯國際機場"
+  },
+  "AirportNationality": "PG",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PPL",
+  "AirportICAO": "VNPL",
+  "AirportID": "PPL",
+  "AirportName": {
+   "En": "Phaplu機場"
+  },
+  "AirportNationality": "NP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PPS",
+  "AirportICAO": "RPVP",
+  "AirportID": "PPS",
+  "AirportName": {
+   "En": "Puerto Princesa",
+   "Zh_tw": "公主港"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Phu Quoc",
+   "Zh_tw": "富國島"
+  },
+  "AirportIATA": "PQC",
+  "AirportICAO": "VVPQ",
+  "AirportID": "PQC",
+  "AirportName": {
+   "En": "Phu Quoc International Airport",
+   "Zh_tw": "富國機場"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Prague",
+   "Zh_tw": "布拉格"
+  },
+  "AirportIATA": "PRG",
+  "AirportICAO": "LKPR",
+  "AirportID": "PRG",
+  "AirportName": {
+   "En": "Prague Airport",
+   "Zh_tw": "布拉格機場"
+  },
+  "AirportNationality": "CZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Pisa",
+   "Zh_tw": "比薩"
+  },
+  "AirportIATA": "PSA",
+  "AirportICAO": "LIRP",
+  "AirportID": "PSA",
+  "AirportName": {
+   "En": "Pisa-San Giusto Airport",
+   "Zh_tw": "比薩聖朱斯托機場"
+  },
+  "AirportNationality": "IT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PTK",
+  "AirportICAO": "KPTK",
+  "AirportID": "PTK",
+  "AirportName": {
+   "En": "Auckland Airport",
+   "Zh_tw": "PONTICAOAKLAND"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "PTY",
+  "AirportICAO": "MPTO",
+  "AirportID": "PTY",
+  "AirportName": {
+   "En": "Tocumen International Airport",
+   "Zh_tw": "巴拿馬托庫門國際機場"
+  },
+  "AirportNationality": "PA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Pusan",
+   "Zh_tw": "釜山"
+  },
+  "AirportIATA": "PUS",
+  "AirportICAO": "RKPK",
+  "AirportID": "PUS",
+  "AirportName": {
+   "En": "Pusan Gimhae Airport",
+   "Zh_tw": "釜山金海國際機場"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Shanghai",
+   "Zh_tw": "上海"
+  },
+  "AirportIATA": "PVG",
+  "AirportICAO": "ZSPD",
+  "AirportID": "PVG",
+  "AirportName": {
+   "En": "Shanghai Pudong Airport",
+   "Zh_tw": "上海"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Portland",
+   "Zh_tw": "波特蘭"
+  },
+  "AirportIATA": "PWM",
+  "AirportICAO": "KPWM",
+  "AirportID": "PWM",
+  "AirportName": {
+   "En": "Portland Intl Jetport",
+   "Zh_tw": "波特蘭國際噴射機機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "QPG",
+  "AirportICAO": "WSAP",
+  "AirportID": "QPG",
+  "AirportName": {
+   "En": "Paya Lebar",
+   "Zh_tw": "巴耶利峇"
+  },
+  "AirportNationality": "SG",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "REP",
+  "AirportICAO": "VDSR",
+  "AirportID": "REP",
+  "AirportName": {
+   "En": "Siem",
+   "Zh_tw": "吳哥國際機場"
+  },
+  "AirportNationality": "KH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "RGN",
+  "AirportICAO": "VYYY",
+  "AirportID": "RGN",
+  "AirportName": {
+   "En": "Yangon",
+   "Zh_tw": "仰光國際機場"
+  },
+  "AirportNationality": "MM",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "臺中市沙鹿區中航路一段168號",
+  "AirportCityName": {
+   "En": "Taichung",
+   "Zh_tw": "臺中"
+  },
+  "AirportIATA": "RMQ",
+  "AirportICAO": "RCMQ",
+  "AirportID": "RMQ",
+  "AirportName": {
+   "En": "Ching Chung Kang Airport",
+   "Zh_tw": "臺中國際機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(04)26155206或(04)2615-5000#9",
+  "AirportPosition": {
+   "GeoHash": "wsmcbrd91",
+   "PositionLat": 24.2552615288,
+   "PositionLon": 120.600419866
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "RNO",
+  "AirportICAO": "KRNO",
+  "AirportID": "RNO",
+  "AirportName": {
+   "En": "Reno-Tahoe International Airport",
+   "Zh_tw": "雷諾太浩國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ROR",
+  "AirportICAO": "PTRO",
+  "AirportID": "ROR",
+  "AirportName": {
+   "En": "Palau",
+   "Zh_tw": "帛琉國際機場"
+  },
+  "AirportNationality": "PW",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "RUH",
+  "AirportICAO": "OERK",
+  "AirportID": "RUH",
+  "AirportName": {
+   "En": "Riyadh",
+   "Zh_tw": "哈立德國王國際機場"
+  },
+  "AirportNationality": "SA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SAN",
+  "AirportICAO": "KSAN",
+  "AirportID": "SAN",
+  "AirportName": {
+   "En": "San Diego",
+   "Zh_tw": "聖地牙哥國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Santiago",
+   "Zh_tw": "聖地牙哥"
+  },
+  "AirportIATA": "SCL",
+  "AirportICAO": "SCEL",
+  "AirportID": "SCL",
+  "AirportName": {
+   "En": "Santiago Intl Airport",
+   "Zh_tw": "智利聖地牙哥國際機場"
+  },
+  "AirportNationality": "CL",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SDJ",
+  "AirportICAO": "RJSS",
+  "AirportID": "SDJ",
+  "AirportName": {
+   "En": "Sendai",
+   "Zh_tw": "仙台機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Sandakan",
+   "Zh_tw": "山打根"
+  },
+  "AirportIATA": "SDK",
+  "AirportICAO": "WBKS",
+  "AirportID": "SDK",
+  "AirportName": {
+   "En": "Sandakan Airport",
+   "Zh_tw": "山打根機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Rio de Janeiro",
+   "Zh_tw": "里約熱內盧"
+  },
+  "AirportIATA": "SDU",
+  "AirportICAO": "SBRJ",
+  "AirportID": "SDU",
+  "AirportName": {
+   "En": "Santos Dumont Airport",
+   "Zh_tw": "聖杜蒙特機場"
+  },
+  "AirportNationality": "BR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SEA",
+  "AirportICAO": "KSEA",
+  "AirportID": "SEA",
+  "AirportName": {
+   "En": "Seattle",
+   "Zh_tw": "西雅圖國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SFO",
+  "AirportICAO": "KSFO",
+  "AirportID": "SFO",
+  "AirportName": {
+   "En": "San Francisco",
+   "Zh_tw": "舊金山國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SFS",
+  "AirportICAO": "RPLB",
+  "AirportID": "SFS",
+  "AirportName": {
+   "En": "SFS",
+   "Zh_tw": "蘇比克"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Ho Chi Mihn City",
+   "Zh_tw": "胡志明"
+  },
+  "AirportIATA": "SGN",
+  "AirportICAO": "VVTS",
+  "AirportID": "SGN",
+  "AirportName": {
+   "En": "Tan Son Nhat Intl Airport",
+   "Zh_tw": "胡志明市"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Shanghai",
+   "Zh_tw": "上海"
+  },
+  "AirportIATA": "SHA",
+  "AirportICAO": "ZSSS",
+  "AirportID": "SHA",
+  "AirportName": {
+   "En": "Shanghai Hongqiao Airport",
+   "Zh_tw": "上海虹橋國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SHB",
+  "AirportICAO": "RJCN",
+  "AirportID": "SHB",
+  "AirportName": {
+   "En": "Nakashibetsu",
+   "Zh_tw": "中標津"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Shenyang",
+   "Zh_tw": "瀋陽"
+  },
+  "AirportIATA": "SHE",
+  "AirportICAO": "ZYTX",
+  "AirportID": "SHE",
+  "AirportName": {
+   "En": "Shenyang Taoxian Airport",
+   "Zh_tw": "瀋陽桃仙國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Okinawa",
+   "Zh_tw": "沖繩"
+  },
+  "AirportIATA": "SHI",
+  "AirportICAO": "RORS",
+  "AirportID": "SHI",
+  "AirportName": {
+   "En": "Shimoji-shima Airport",
+   "Zh_tw": "下地島機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SHJ",
+  "AirportICAO": "OMSJ",
+  "AirportID": "SHJ",
+  "AirportName": {
+   "En": "SHARJAH",
+   "Zh_tw": "沙迦"
+  },
+  "AirportNationality": "AE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SHM",
+  "AirportICAO": "RJBD",
+  "AirportID": "SHM",
+  "AirportName": {
+   "En": "Shirahama",
+   "Zh_tw": "南紀白濱機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Singapore",
+   "Zh_tw": "新加坡"
+  },
+  "AirportIATA": "SIN",
+  "AirportICAO": "WSSS",
+  "AirportID": "SIN",
+  "AirportName": {
+   "En": "Singapore-Changi Airport",
+   "Zh_tw": "新加坡樟宜國際機場"
+  },
+  "AirportNationality": "SG",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SJC",
+  "AirportICAO": "KSJC",
+  "AirportID": "SJC",
+  "AirportName": {
+   "En": "SAN JOSE",
+   "Zh_tw": "聖荷西國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SJW",
+  "AirportICAO": "ZBSJ",
+  "AirportID": "SJW",
+  "AirportName": {
+   "En": "Shijiazhuang",
+   "Zh_tw": "石家莊正定國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SMF",
+  "AirportICAO": "KSMF",
+  "AirportID": "SMF",
+  "AirportName": {
+   "En": "SACRAMENTO",
+   "Zh_tw": "沙加緬度"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Sofia",
+   "Zh_tw": "索菲雅"
+  },
+  "AirportIATA": "SOF",
+  "AirportICAO": "LBSF",
+  "AirportID": "SOF",
+  "AirportName": {
+   "En": "Sofia Airport",
+   "Zh_tw": "索菲亞國際機場"
+  },
+  "AirportNationality": "BG",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SPK",
+  "AirportICAO": "RJCJ",
+  "AirportID": "SPK",
+  "AirportName": {
+   "En": "Chitose",
+   "Zh_tw": "千穗"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SPN",
+  "AirportICAO": "PGSN",
+  "AirportID": "SPN",
+  "AirportName": {
+   "En": "SAIPAN",
+   "Zh_tw": "塞班國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Saint Louis",
+   "Zh_tw": "聖路易斯"
+  },
+  "AirportIATA": "STL",
+  "AirportICAO": "KSTL",
+  "AirportID": "STL",
+  "AirportName": {
+   "En": "St. Louis Intl Airport",
+   "Zh_tw": "聖路易國際機場"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "London",
+   "Zh_tw": "倫敦"
+  },
+  "AirportIATA": "STN",
+  "AirportICAO": "EGSS",
+  "AirportID": "STN",
+  "AirportName": {
+   "En": "Stansted Intl Airport",
+   "Zh_tw": "倫敦史坦斯特國際機場"
+  },
+  "AirportNationality": "GB",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "STP",
+  "AirportICAO": "KSTP",
+  "AirportID": "STP",
+  "AirportName": {
+   "Zh_tw": "Joint"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SUB",
+  "AirportICAO": "WARR",
+  "AirportID": "SUB",
+  "AirportName": {
+   "En": "Banda Udara",
+   "Zh_tw": "泗水朱安達國際機場"
+  },
+  "AirportNationality": "ID",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Moscow",
+   "Zh_tw": "莫斯科"
+  },
+  "AirportIATA": "SVO",
+  "AirportICAO": "UUEE",
+  "AirportID": "SVO",
+  "AirportName": {
+   "En": "Sheremetyevo Airport",
+   "Zh_tw": "莫斯科謝列梅捷沃國際機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Shantou",
+   "Zh_tw": "汕頭"
+  },
+  "AirportIATA": "SWA",
+  "AirportICAO": "ZGOW",
+  "AirportID": "SWA",
+  "AirportName": {
+   "En": "Shantou Waisha Airport",
+   "Zh_tw": "汕頭外砂機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Berlin",
+   "Zh_tw": "柏林"
+  },
+  "AirportIATA": "SXF",
+  "AirportICAO": "EDDB",
+  "AirportID": "SXF",
+  "AirportName": {
+   "En": "Berlin-Schonefeld Airport",
+   "Zh_tw": "柏林香尼斐機場"
+  },
+  "AirportNationality": "DE",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SYA",
+  "AirportICAO": "PASY",
+  "AirportID": "SYA",
+  "AirportName": {
+   "En": "SHEMYA",
+   "Zh_tw": "敘米亞"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Sydney",
+   "Zh_tw": "雪梨"
+  },
+  "AirportIATA": "SYD",
+  "AirportICAO": "YSSY",
+  "AirportID": "SYD",
+  "AirportName": {
+   "En": "Sydney Airport",
+   "Zh_tw": "雪梨國際機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SYO",
+  "AirportICAO": "RJSY",
+  "AirportID": "SYO",
+  "AirportName": {
+   "En": "Shonai",
+   "Zh_tw": "庄內"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SYX",
+  "AirportICAO": "ZJSY",
+  "AirportID": "SYX",
+  "AirportName": {
+   "En": "Phoenix",
+   "Zh_tw": "三亞鳳凰國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SZB",
+  "AirportICAO": "WMSA",
+  "AirportID": "SZB",
+  "AirportName": {
+   "En": "Sultan Abdul Aziz Shah Airport",
+   "Zh_tw": "蘇丹阿都阿?沙機場"
+  },
+  "AirportNationality": "MY",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Salzburg",
+   "Zh_tw": "薩爾茨堡"
+  },
+  "AirportIATA": "SZG",
+  "AirportICAO": "LOWS",
+  "AirportID": "SZG",
+  "AirportName": {
+   "En": "Salzburg Airport",
+   "Zh_tw": "薩爾茨堡機場"
+  },
+  "AirportNationality": "AT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "SZX",
+  "AirportICAO": "ZGSZ",
+  "AirportID": "SZX",
+  "AirportName": {
+   "En": "Shenzhen",
+   "Zh_tw": "深圳寶安國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TAE",
+  "AirportICAO": "RKTN",
+  "AirportID": "TAE",
+  "AirportName": {
+   "En": "Daegu",
+   "Zh_tw": "大邱機場"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TAK",
+  "AirportICAO": "RJOT",
+  "AirportID": "TAK",
+  "AirportName": {
+   "En": "TAKAMATSU",
+   "Zh_tw": "高松"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TAO",
+  "AirportICAO": "ZSQD",
+  "AirportID": "TAO",
+  "AirportName": {
+   "En": "Qingdao",
+   "Zh_tw": "青島流亭國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TAS",
+  "AirportICAO": "UTTT",
+  "AirportID": "TAS",
+  "AirportName": {
+   "En": "Tashkent International Airport",
+   "Zh_tw": "塔什干國際機場"
+  },
+  "AirportNationality": "TJ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TBU",
+  "AirportICAO": "NFTF",
+  "AirportID": "TBU",
+  "AirportName": {
+   "En": "Tonga",
+   "Zh_tw": "努瓜婁發國際機場"
+  },
+  "AirportNationality": "TO",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TCM",
+  "AirportICAO": "KTCM",
+  "AirportID": "TCM",
+  "AirportName": {
+   "En": "Joint Base Lewis-McChord (JBLM)",
+   "Zh_tw": "Tacoma"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Chengdu",
+   "Zh_tw": "成都"
+  },
+  "AirportIATA": "TFU",
+  "AirportICAO": "ZUTF",
+  "AirportID": "TFU",
+  "AirportName": {
+   "En": "Chengdu Tianfu",
+   "Zh_tw": "成都天府"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "THR",
+  "AirportICAO": "OIII",
+  "AirportID": "THR",
+  "AirportName": {
+   "En": "TEHRAN",
+   "Zh_tw": "梅赫拉巴德國際機場"
+  },
+  "AirportNationality": "IR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "THU",
+  "AirportICAO": "BGTL",
+  "AirportID": "THU",
+  "AirportName": {
+   "En": "Thule Greenland",
+   "Zh_tw": "格陵蘭島"
+  },
+  "AirportNationality": "GL",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TKN",
+  "AirportICAO": "RJKN",
+  "AirportID": "TKN",
+  "AirportName": {
+   "En": "Tokunoshima Airport",
+   "Zh_tw": "徳之島機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TKS",
+  "AirportICAO": "RJOS",
+  "AirportID": "TKS",
+  "AirportName": {
+   "En": "Tokushima",
+   "Zh_tw": "德島"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TLS",
+  "AirportICAO": "LFBO",
+  "AirportID": "TLS",
+  "AirportName": {
+   "En": "Toulouse",
+   "Zh_tw": "土魯斯布拉尼亞克機場"
+  },
+  "AirportNationality": "FR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Tel Aviv",
+   "Zh_tw": "特拉維夫"
+  },
+  "AirportIATA": "TLV",
+  "AirportICAO": "LLBG",
+  "AirportID": "TLV",
+  "AirportName": {
+   "En": "Ben-Gurion Airport",
+   "Zh_tw": "本古里安國際機場"
+  },
+  "AirportNationality": "IL",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TNA",
+  "AirportICAO": "ZSJN",
+  "AirportID": "TNA",
+  "AirportName": {
+   "En": "Jinan",
+   "Zh_tw": "濟南遙牆國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TNE",
+  "AirportICAO": "RJFG",
+  "AirportID": "TNE",
+  "AirportName": {
+   "En": "Tanegashima",
+   "Zh_tw": "種子島"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "臺南市南區機場路775號",
+  "AirportCityName": {
+   "En": "Tainan",
+   "Zh_tw": "臺南"
+  },
+  "AirportIATA": "TNN",
+  "AirportICAO": "RCNN",
+  "AirportID": "TNN",
+  "AirportName": {
+   "En": "Tainan Airport",
+   "Zh_tw": "臺南機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(06)2601016、(06)2601017",
+  "AirportPosition": {
+   "GeoHash": "wsj6x9d9v",
+   "PositionLat": 22.9480169792,
+   "PositionLon": 120.216053822
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TOY",
+  "AirportICAO": "RJNT",
+  "AirportID": "TOY",
+  "AirportName": {
+   "En": "Toyama /",
+   "Zh_tw": "富山機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "桃園市大園區航站南路9號",
+  "AirportCityName": {},
+  "AirportIATA": "TPE",
+  "AirportICAO": "RCTP",
+  "AirportID": "TPE",
+  "AirportName": {
+   "En": "Taoyuan",
+   "Zh_tw": "桃園國際機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "03-2735081",
+  "AirportPosition": {
+   "GeoHash": "wsqnwtnkj",
+   "PositionLat": 25.0770119995,
+   "PositionLon": 121.231976
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "臺北市松山區敦化北路340之9號",
+  "AirportCityName": {
+   "En": "Taipei",
+   "Zh_tw": "臺北"
+  },
+  "AirportIATA": "TSA",
+  "AirportICAO": "RCSS",
+  "AirportID": "TSA",
+  "AirportName": {
+   "En": "Songshan Airport",
+   "Zh_tw": "臺北松山國際機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "國內線:(02)87703460國際線:(02)877",
+  "AirportPosition": {
+   "GeoHash": "wsqqtfxqs",
+   "PositionLat": 25.0636769655,
+   "PositionLon": 121.551880574
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TSN",
+  "AirportICAO": "ZBTJ",
+  "AirportID": "TSN",
+  "AirportName": {
+   "En": "Tianjin",
+   "Zh_tw": "天津濱海國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TSV",
+  "AirportICAO": "YBTL",
+  "AirportID": "TSV",
+  "AirportName": {
+   "En": "TOWNSVILLE",
+   "Zh_tw": "湯斯維爾機場"
+  },
+  "AirportNationality": "AU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TTJ",
+  "AirportICAO": "RJOR",
+  "AirportID": "TTJ",
+  "AirportName": {
+   "En": "TOTTORI",
+   "Zh_tw": "鳥取"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "臺東縣臺東市民航路1100號",
+  "AirportCityName": {
+   "En": "Taitung",
+   "Zh_tw": "臺東"
+  },
+  "AirportIATA": "TTT",
+  "AirportICAO": "RCFN",
+  "AirportID": "TTT",
+  "AirportName": {
+   "En": "Taitung Airport",
+   "Zh_tw": "臺東機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(089)362530、(089)362531",
+  "AirportPosition": {
+   "GeoHash": "wsn17yet2",
+   "PositionLat": 22.7563383575,
+   "PositionLon": 121.107136418
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Huangshan",
+   "Zh_tw": "安徽黃山"
+  },
+  "AirportIATA": "TXN",
+  "AirportICAO": "ZSTX",
+  "AirportID": "TXN",
+  "AirportName": {
+   "En": "Huangshan Airport",
+   "Zh_tw": "黃山屯溪國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "TYN",
+  "AirportICAO": "ZBYN",
+  "AirportID": "TYN",
+  "AirportName": {
+   "En": "Taiyuan",
+   "Zh_tw": "太原武宿國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UAB",
+  "AirportICAO": "LTAG",
+  "AirportID": "UAB",
+  "AirportName": {
+   "En": "VAB"
+  },
+  "AirportNationality": "TR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UAM",
+  "AirportICAO": "PGUA",
+  "AirportID": "UAM",
+  "AirportName": {
+   "En": "ANDERSON AFB.",
+   "Zh_tw": "安德森空軍基地"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UBJ",
+  "AirportICAO": "RJDC",
+  "AirportID": "UBJ",
+  "AirportName": {
+   "En": "Yamaguchi-Ube",
+   "Zh_tw": "山口宇部機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UBP",
+  "AirportICAO": "VTUU",
+  "AirportID": "UBP",
+  "AirportName": {
+   "En": "Ubon Ratchathni",
+   "Zh_tw": "烏文府"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UFA",
+  "AirportICAO": "UWUU",
+  "AirportID": "UFA",
+  "AirportName": {
+   "En": "Ufa International Airport",
+   "Zh_tw": "烏法機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UKB",
+  "AirportICAO": "RJBE",
+  "AirportID": "UKB",
+  "AirportName": {
+   "En": "Kobe Airport",
+   "Zh_tw": "神戶"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Ulaanbaatar",
+   "Zh_tw": "烏蘭巴托"
+  },
+  "AirportIATA": "ULN",
+  "AirportICAO": "ZMUB",
+  "AirportID": "ULN",
+  "AirportName": {
+   "En": "Buyant Uhaa Intl Airport",
+   "Zh_tw": "成吉思汗國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "URC",
+  "AirportICAO": "ZWWW",
+  "AirportID": "URC",
+  "AirportName": {
+   "En": "Urumqi",
+   "Zh_tw": "烏魯木齊地窩堡國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "URT",
+  "AirportICAO": "VTSB",
+  "AirportID": "URT",
+  "AirportName": {
+   "En": "Surat Thani",
+   "Zh_tw": "素叻他尼機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "USM",
+  "AirportICAO": "VTSM",
+  "AirportID": "USM",
+  "AirportName": {
+   "En": "Samui",
+   "Zh_tw": "蘇梅國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "USN",
+  "AirportICAO": "RKPU",
+  "AirportID": "USN",
+  "AirportName": {
+   "En": "Ulsan",
+   "Zh_tw": "蔚山"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UTH",
+  "AirportICAO": "VTUD",
+  "AirportID": "UTH",
+  "AirportName": {
+   "En": "Udon Thani",
+   "Zh_tw": "烏隆他尼國際機場"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UTP",
+  "AirportICAO": "VTBU",
+  "AirportID": "UTP",
+  "AirportName": {
+   "En": "U-Tapao",
+   "Zh_tw": "烏打拋"
+  },
+  "AirportNationality": "TH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "UUS",
+  "AirportICAO": "UHSS",
+  "AirportID": "UUS",
+  "AirportName": {
+   "En": "YUZHNO-SAKHALINSK/KHOMUTOVO",
+   "Zh_tw": "庫頁島"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "VAR",
+  "AirportICAO": "LBWN",
+  "AirportID": "VAR",
+  "AirportName": {
+   "En": "VARNA BULGARIA",
+   "Zh_tw": "瓦爾納國際機場"
+  },
+  "AirportNationality": "BG",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "VCA",
+  "AirportICAO": "VVCT",
+  "AirportID": "VCA",
+  "AirportName": {
+   "En": "Can Tho",
+   "Zh_tw": "芹苴"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Venice",
+   "Zh_tw": "威尼斯"
+  },
+  "AirportIATA": "VCE",
+  "AirportICAO": "LIPZ",
+  "AirportID": "VCE",
+  "AirportName": {
+   "En": "Venice Intl Airport",
+   "Zh_tw": "威尼斯泰塞拉機場"
+  },
+  "AirportNationality": "IT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "Zh_tw": "同海"
+  },
+  "AirportIATA": "VDH",
+  "AirportICAO": "VVDH",
+  "AirportID": "VDH",
+  "AirportName": {
+   "En": "Dong Hoi",
+   "Zh_tw": "洞海機場"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "Zh_tw": "雲屯"
+  },
+  "AirportIATA": "VDO",
+  "AirportICAO": "VVVD",
+  "AirportID": "VDO",
+  "AirportName": {
+   "En": "Van Don International Airport",
+   "Zh_tw": "雲屯國際機場"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "VIE",
+  "AirportICAO": "LOWW",
+  "AirportID": "VIE",
+  "AirportName": {
+   "En": "WIEN-SCHWECHAT",
+   "Zh_tw": "維也納國際機場"
+  },
+  "AirportNationality": "AT",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Vinh",
+   "Zh_tw": "榮市"
+  },
+  "AirportIATA": "VII",
+  "AirportICAO": "VVVH",
+  "AirportID": "VII",
+  "AirportName": {
+   "En": "Vinh International Airport",
+   "Zh_tw": "榮市"
+  },
+  "AirportNationality": "VN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "VKO",
+  "AirportICAO": "UUWW",
+  "AirportID": "VKO",
+  "AirportName": {
+   "En": "Vnukovo",
+   "Zh_tw": "莫斯科伏努科沃國際機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "VNY",
+  "AirportICAO": "KVNY",
+  "AirportID": "VNY",
+  "AirportName": {
+   "En": "Van Nuys Airport",
+   "Zh_tw": "KVNY"
+  },
+  "AirportNationality": "US",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "VTE",
+  "AirportICAO": "VLVT",
+  "AirportID": "VTE",
+  "AirportName": {
+   "En": "WATTAY INTL",
+   "Zh_tw": "永珍瓦岱國際機場"
+  },
+  "AirportNationality": "IN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "VVO",
+  "AirportICAO": "UHWW",
+  "AirportID": "VVO",
+  "AirportName": {
+   "En": "VLADIVOSTOK",
+   "Zh_tw": "海參崴國際機場"
+  },
+  "AirportNationality": "RU",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Warsaw",
+   "Zh_tw": "華沙"
+  },
+  "AirportIATA": "WAW",
+  "AirportICAO": "EPWA",
+  "AirportID": "WAW",
+  "AirportName": {
+   "En": "Warsaw Intl Airport",
+   "Zh_tw": "華沙蕭邦國際機場"
+  },
+  "AirportNationality": "PL",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Weihai",
+   "Zh_tw": "威海"
+  },
+  "AirportIATA": "WEH",
+  "AirportICAO": "ZSWH",
+  "AirportID": "WEH",
+  "AirportName": {
+   "En": "Weihai Dashuibo Airport",
+   "Zh_tw": "威海大水泊機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "WKJ",
+  "AirportICAO": "RJCW",
+  "AirportID": "WKJ",
+  "AirportName": {
+   "En": "Wakkanai",
+   "Zh_tw": "稚內機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "WLG",
+  "AirportICAO": "NZWN",
+  "AirportID": "WLG",
+  "AirportName": {
+   "En": "WELLINGTON",
+   "Zh_tw": "威靈頓國際機場"
+  },
+  "AirportNationality": "NZ",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Wenzhou",
+   "Zh_tw": "浙江溫州"
+  },
+  "AirportIATA": "WNZ",
+  "AirportICAO": "ZSWZ",
+  "AirportID": "WNZ",
+  "AirportName": {
+   "En": "Wenzhou Longwan Airport",
+   "Zh_tw": "溫州龍灣國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportAddress": "澎湖縣望安鄉中社村156號",
+  "AirportCityName": {
+   "En": "Wang-an",
+   "Zh_tw": "望安"
+  },
+  "AirportIATA": "WOT",
+  "AirportICAO": "RCWA",
+  "AirportID": "WOT",
+  "AirportName": {
+   "En": "Wang-an",
+   "Zh_tw": "望安機場"
+  },
+  "AirportNationality": "TW",
+  "AirportPhone": "(06)9991806",
+  "AirportPosition": {
+   "GeoHash": "wshuzq5z7",
+   "PositionLat": 23.369167,
+   "PositionLon": 119.503611
+  },
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "WUH",
+  "AirportICAO": "ZHHH",
+  "AirportID": "WUH",
+  "AirportName": {
+   "En": "Wuhan",
+   "Zh_tw": "武漢天河國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Wuyishan",
+   "Zh_tw": "武夷山"
+  },
+  "AirportIATA": "WUS",
+  "AirportICAO": "ZSWY",
+  "AirportID": "WUS",
+  "AirportName": {
+   "En": "Wuyishan Airport",
+   "Zh_tw": "武夷山機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "WuXi",
+   "Zh_tw": "無錫"
+  },
+  "AirportIATA": "WUX",
+  "AirportICAO": "ZSWX",
+  "AirportID": "WUX",
+  "AirportName": {
+   "En": "Wuxi Shuofang Airport",
+   "Zh_tw": "無錫碩放國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "XIY",
+  "AirportICAO": "ZLXY",
+  "AirportID": "XIY",
+  "AirportName": {
+   "En": "XIAN",
+   "Zh_tw": "西安咸陽國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "XMN",
+  "AirportICAO": "ZSAM",
+  "AirportID": "XMN",
+  "AirportName": {
+   "En": "Xiamen",
+   "Zh_tw": "廈門高崎國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Xining",
+   "Zh_tw": "西寧"
+  },
+  "AirportIATA": "XNN",
+  "AirportICAO": "ZLXN",
+  "AirportID": "XNN",
+  "AirportName": {
+   "En": "Xining Caojiabao Airport",
+   "Zh_tw": "西寧曹家堡機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "XSP",
+  "AirportICAO": "WSSL",
+  "AirportID": "XSP",
+  "AirportName": {
+   "En": "Seletar",
+   "Zh_tw": "實里達"
+  },
+  "AirportNationality": "SG",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Xuzhou",
+   "Zh_tw": "徐州"
+  },
+  "AirportIATA": "XUZ",
+  "AirportICAO": "ZSXZ",
+  "AirportID": "XUZ",
+  "AirportName": {
+   "En": "Xuzhou Guanyin Airport",
+   "Zh_tw": "徐州觀音國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "XXN",
+  "AirportICAO": "OERY",
+  "AirportID": "XXN",
+  "AirportName": {
+   "En": "Riyadh",
+   "Zh_tw": "利雅德"
+  },
+  "AirportNationality": "SA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YAP",
+  "AirportICAO": "PTYA",
+  "AirportID": "YAP",
+  "AirportName": {
+   "En": "YAP INTL",
+   "Zh_tw": "雅蒲島國際機場"
+  },
+  "AirportNationality": "PW",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YGJ",
+  "AirportICAO": "RJOH",
+  "AirportID": "YGJ",
+  "AirportName": {
+   "Zh_tw": "米子機場"
+  },
+  "AirportNationality": "JP",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Yichang",
+   "Zh_tw": "宜昌"
+  },
+  "AirportIATA": "YIH",
+  "AirportICAO": "ZHYC",
+  "AirportID": "YIH",
+  "AirportName": {
+   "En": "Yichang Sanxia Airport",
+   "Zh_tw": "宜昌三峽機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Yiwu",
+   "Zh_tw": "浙江義烏"
+  },
+  "AirportIATA": "YIW",
+  "AirportICAO": "ZSYW",
+  "AirportID": "YIW",
+  "AirportName": {
+   "En": "Yiwu",
+   "Zh_tw": "義烏機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YMX",
+  "AirportICAO": "CYMX",
+  "AirportID": "YMX",
+  "AirportName": {
+   "En": "Montreal Mirabel Canada",
+   "Zh_tw": "蒙特婁(加拿大)"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YNJ",
+  "AirportICAO": "ZYYJ",
+  "AirportID": "YNJ",
+  "AirportName": {
+   "En": "Yanji",
+   "Zh_tw": "延吉朝陽川國際機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YNT",
+  "AirportICAO": "ZSYT",
+  "AirportID": "YNT",
+  "AirportName": {
+   "En": "Yantai",
+   "Zh_tw": "煙台"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YNY",
+  "AirportICAO": "RKNY",
+  "AirportID": "YNY",
+  "AirportName": {
+   "En": "Yangyang",
+   "Zh_tw": "襄陽"
+  },
+  "AirportNationality": "KR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Yan Cheng",
+   "Zh_tw": "江蘇鹽城"
+  },
+  "AirportIATA": "YNZ",
+  "AirportICAO": "ZSYN",
+  "AirportID": "YNZ",
+  "AirportName": {
+   "En": "Yan Cheng Airport",
+   "Zh_tw": "鹽城南洋機場"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YOW",
+  "AirportICAO": "CYOW",
+  "AirportID": "YOW",
+  "AirportName": {
+   "En": "Ottawa Canada",
+   "Zh_tw": "渥太華國際機場"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YQB",
+  "AirportICAO": "CYQB",
+  "AirportID": "YQB",
+  "AirportName": {
+   "En": "Quebec Canada",
+   "Zh_tw": "魁北克(加拿大)"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YQQ",
+  "AirportICAO": "CYQQ",
+  "AirportID": "YQQ",
+  "AirportName": {
+   "En": "COMOX B.C.",
+   "Zh_tw": "柯摩克斯"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Gander",
+   "Zh_tw": "甘德"
+  },
+  "AirportIATA": "YQX",
+  "AirportICAO": "CYQX",
+  "AirportID": "YQX",
+  "AirportName": {
+   "En": "Gander International Airport",
+   "Zh_tw": "甘德機場"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Yangzhou",
+   "Zh_tw": "揚州"
+  },
+  "AirportIATA": "YTY",
+  "AirportICAO": "ZSYA",
+  "AirportID": "YTY",
+  "AirportName": {
+   "En": "Yangzhou Taizhou",
+   "Zh_tw": "揚州"
+  },
+  "AirportNationality": "CN",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Montreal",
+   "Zh_tw": "蒙特婁"
+  },
+  "AirportIATA": "YUL",
+  "AirportICAO": "CYUL",
+  "AirportID": "YUL",
+  "AirportName": {
+   "En": "Montreal-Trudeau Airport",
+   "Zh_tw": "蒙特利爾國際機場"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YVR",
+  "AirportICAO": "CYVR",
+  "AirportID": "YVR",
+  "AirportName": {
+   "En": "Vancouver",
+   "Zh_tw": "溫哥華國際機場"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YXX",
+  "AirportICAO": "CYXX",
+  "AirportID": "YXX",
+  "AirportName": {
+   "En": "ABBOTSFORD B.C.",
+   "Zh_tw": "亞伯斯福特市"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YXY",
+  "AirportICAO": "CYXY",
+  "AirportID": "YXY",
+  "AirportName": {
+   "En": "Whitehorse",
+   "Zh_tw": "Whitehorse"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "YYC",
+  "AirportICAO": "CYYC",
+  "AirportID": "YYC",
+  "AirportName": {
+   "En": "CALGARY",
+   "Zh_tw": "卡加利國際機場"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Toronto",
+   "Zh_tw": "多倫多"
+  },
+  "AirportIATA": "YYZ",
+  "AirportICAO": "CYYZ",
+  "AirportID": "YYZ",
+  "AirportName": {
+   "En": "Lester B. Pearson Airport",
+   "Zh_tw": "多倫多國際機場"
+  },
+  "AirportNationality": "CA",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Zagreb",
+   "Zh_tw": "薩格勒布"
+  },
+  "AirportIATA": "ZAG",
+  "AirportICAO": "LDZA",
+  "AirportID": "ZAG",
+  "AirportName": {
+   "En": "Zagreb-Pleso Airport",
+   "Zh_tw": "薩格勒布機場"
+  },
+  "AirportNationality": "HR",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {},
+  "AirportIATA": "ZAM",
+  "AirportICAO": "RPMZ",
+  "AirportID": "ZAM",
+  "AirportName": {
+   "En": "Zamboanga",
+   "Zh_tw": "三寶顏機場"
+  },
+  "AirportNationality": "PH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ },
+ {
+  "AirportCityName": {
+   "En": "Zurich",
+   "Zh_tw": "蘇黎士"
+  },
+  "AirportIATA": "ZRH",
+  "AirportICAO": "LSZH",
+  "AirportID": "ZRH",
+  "AirportName": {
+   "En": "Zurich-Kloten Airport",
+   "Zh_tw": "蘇黎世機場"
+  },
+  "AirportNationality": "CH",
+  "AirportPosition": {},
+  "AuthorityID": "CAA",
+  "UpdateTime": "2026-12-19T16:56:49+08:00",
+  "VersionID": 6482
+ }
+]

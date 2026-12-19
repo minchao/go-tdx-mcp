@@ -1,0 +1,417 @@
+{
+ "AuthorityCode": "NWT",
+ "GeneralSchedules": [
+  {
+   "Direction": 0,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [],
+   "OperatorID": "NWTNWT-BR13055528",
+   "RouteID": "HalohaR101",
+   "RouteName": {
+    "En": " Dadaocheng Wharf-Tamsui Wharf",
+    "Zh_tw": "大稻埕碼頭-淡水客船碼頭"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 0,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "10:00",
+       "PortID": "TW019",
+       "PortName": {
+        "En": "Dadaocheng Wharf",
+        "Zh_tw": "大稻埕碼頭"
+       },
+       "StopSequence": 1,
+       "TravelTime": 80
+      },
+      {
+       "ArrivalTime": "11:20",
+       "DepartureTime": "",
+       "PortID": "TW054",
+       "PortName": {
+        "En": "Danshu",
+        "Zh_tw": "淡水客船碼頭"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "HalohaR01"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 0,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TW019",
+       "PortName": {
+        "En": "Dadaocheng Wharf",
+        "Zh_tw": "大稻埕碼頭"
+       },
+       "StopSequence": 1,
+       "TravelTime": 80
+      },
+      {
+       "ArrivalTime": "14:50",
+       "DepartureTime": "",
+       "PortID": "TW054",
+       "PortName": {
+        "En": "Danshu",
+        "Zh_tw": "淡水客船碼頭"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "HalohaR03"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [],
+   "OperatorID": "NWTNWT-BR13055528",
+   "RouteID": "HalohaR101",
+   "RouteName": {
+    "En": " Dadaocheng Wharf-Tamsui Wharf",
+    "Zh_tw": "大稻埕碼頭-淡水客船碼頭"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 0,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:30",
+       "PortID": "TW054",
+       "PortName": {
+        "En": "Danshu",
+        "Zh_tw": "淡水客船碼頭"
+       },
+       "StopSequence": 1,
+       "TravelTime": 80
+      },
+      {
+       "ArrivalTime": "12:50",
+       "DepartureTime": "",
+       "PortID": "TW019",
+       "PortName": {
+        "En": "Dadaocheng Wharf",
+        "Zh_tw": "大稻埕碼頭"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "HalohaR02"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 0,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:00",
+       "PortID": "TW054",
+       "PortName": {
+        "En": "Danshu",
+        "Zh_tw": "淡水客船碼頭"
+       },
+       "StopSequence": 1,
+       "TravelTime": 80
+      },
+      {
+       "ArrivalTime": "16:20",
+       "DepartureTime": "",
+       "PortID": "TW019",
+       "PortName": {
+        "En": "Dadaocheng Wharf",
+        "Zh_tw": "大稻埕碼頭"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "HalohaR04"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [
+    {
+     "EndTime": "19:00",
+     "MaxHeadwayMins": 50,
+     "MinHeadwayMins": 30,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StartTime": "10:00"
+    }
+   ],
+   "OperatorID": "NWTNWT-BR80552314",
+   "RouteID": "ShuFeng101",
+   "RouteName": {
+    "En": "Tamsui Wharf－Fisherman's Wharf",
+    "Zh_tw": "淡水客船碼頭－漁人碼頭"
+   },
+   "TimeTables": []
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [
+    {
+     "EndTime": "19:00",
+     "MaxHeadwayMins": 50,
+     "MinHeadwayMins": 30,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StartTime": "10:30"
+    }
+   ],
+   "OperatorID": "NWTNWT-BR80552314",
+   "RouteID": "ShuFeng101",
+   "RouteName": {
+    "En": "Tamsui Wharf－Fisherman's Wharf",
+    "Zh_tw": "淡水客船碼頭－漁人碼頭"
+   },
+   "TimeTables": []
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [
+    {
+     "EndTime": "19:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 15,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 0,
+      "Saturday": 0,
+      "Sunday": 0,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "07:00"
+    },
+    {
+     "EndTime": "20:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 15,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StartTime": "07:10"
+    }
+   ],
+   "OperatorID": "NWTNWT-BR80552314",
+   "RouteID": "ShuFeng102",
+   "RouteName": {
+    "En": "Bali Wharf-Tamsui Wharf",
+    "Zh_tw": "八里碼頭－淡水碼頭"
+   },
+   "TimeTables": []
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [
+    {
+     "EndTime": "19:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 15,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 0,
+      "Saturday": 0,
+      "Sunday": 0,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "07:00"
+    },
+    {
+     "EndTime": "20:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 15,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StartTime": "07:10"
+    }
+   ],
+   "OperatorID": "NWTNWT-BR80552314",
+   "RouteID": "ShuFeng102",
+   "RouteName": {
+    "En": "Bali Wharf-Tamsui Wharf",
+    "Zh_tw": "八里碼頭－淡水碼頭"
+   },
+   "TimeTables": []
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/01/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [],
+   "OperatorID": "NWTNWT-BR80552314",
+   "RouteID": "ZH101",
+   "RouteName": {
+    "En": "Zhongxiao Wharf－Tamsui Wharf",
+    "Zh_tw": "忠孝碼頭－淡水客運碼頭"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 0,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:00",
+       "PortID": "TW053",
+       "PortName": {
+        "En": "Zhongxiao",
+        "Zh_tw": "忠孝碼頭"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "15:10",
+       "DepartureTime": "15:20",
+       "PortID": "TW019",
+       "PortName": {
+        "En": "Dadaocheng Wharf",
+        "Zh_tw": "大稻埕碼頭"
+       },
+       "StopSequence": 2,
+       "TravelTime": 20
+      },
+      {
+       "ArrivalTime": "15:40",
+       "DepartureTime": "15:50",
+       "PortID": "TW020",
+       "PortName": {
+        "En": "Guandu Wharf",
+        "Zh_tw": "關渡碼頭"
+       },
+       "StopSequence": 3,
+       "TravelTime": 75
+      },
+      {
+       "ArrivalTime": "17:05",
+       "DepartureTime": "",
+       "PortID": "TW054",
+       "PortName": {
+        "En": "Danshu",
+        "Zh_tw": "淡水客船碼頭"
+       },
+       "StopSequence": 4,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "ZH01"
+    }
+   ]
+  }
+ ],
+ "SrcUpdateInterval": -1,
+ "SrcUpdateTime": "2026-12-16T12:00:59+08:00",
+ "UpdateInterval": -1,
+ "UpdateTime": "2026-12-16T13:30:51+08:00",
+ "VersionID": 64
+}

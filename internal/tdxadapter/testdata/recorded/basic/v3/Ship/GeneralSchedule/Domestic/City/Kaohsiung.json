@@ -1,0 +1,3112 @@
+{
+ "AuthorityCode": "KHH",
+ "GeneralSchedules": [
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [
+    {
+     "EndTime": "06:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 30,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "05:00"
+    },
+    {
+     "EndTime": "08:30",
+     "MaxHeadwayMins": 8,
+     "MinHeadwayMins": 6,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "06:00"
+    },
+    {
+     "EndTime": "09:50",
+     "MaxHeadwayMins": 10,
+     "MinHeadwayMins": 7,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "08:30"
+    },
+    {
+     "EndTime": "16:10",
+     "MaxHeadwayMins": 15,
+     "MinHeadwayMins": 10,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "09:50"
+    },
+    {
+     "EndTime": "20:00",
+     "MaxHeadwayMins": 10,
+     "MinHeadwayMins": 7,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "16:10"
+    },
+    {
+     "EndTime": "23:55",
+     "MaxHeadwayMins": 15,
+     "MinHeadwayMins": 10,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "20:00"
+    },
+    {
+     "EndTime": "02:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 30,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "23:55"
+    }
+   ],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH001",
+   "RouteName": {
+    "En": "Gushan-Cijin",
+    "Zh_tw": "鼓山－旗津"
+   },
+   "TimeTables": []
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [
+    {
+     "EndTime": "06:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 30,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "05:00"
+    },
+    {
+     "EndTime": "08:30",
+     "MaxHeadwayMins": 8,
+     "MinHeadwayMins": 6,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "06:00"
+    },
+    {
+     "EndTime": "09:50",
+     "MaxHeadwayMins": 10,
+     "MinHeadwayMins": 7,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "08:30"
+    },
+    {
+     "EndTime": "16:10",
+     "MaxHeadwayMins": 15,
+     "MinHeadwayMins": 10,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "09:50"
+    },
+    {
+     "EndTime": "20:00",
+     "MaxHeadwayMins": 10,
+     "MinHeadwayMins": 7,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "16:10"
+    },
+    {
+     "EndTime": "23:55",
+     "MaxHeadwayMins": 15,
+     "MinHeadwayMins": 10,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "20:00"
+    },
+    {
+     "EndTime": "02:00",
+     "MaxHeadwayMins": 30,
+     "MinHeadwayMins": 30,
+     "PeakFlag": "0",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StartTime": "23:55"
+    }
+   ],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH001",
+   "RouteName": {
+    "En": "Gushan-Cijin",
+    "Zh_tw": "鼓山－旗津"
+   },
+   "TimeTables": []
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH002",
+   "RouteName": {
+    "En": "Qianzhen-Zhongzhou",
+    "Zh_tw": "前鎮－中洲"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "06:15",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "06:25",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:10",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "13:20",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "10"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:30",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "15:40",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "11"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:30",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "16:40",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "12"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:20",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:30",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "13"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "18:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "18:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "14"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "19:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "15"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "20:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "20:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "16"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "21:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "21:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "17"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "22:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "22:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "18"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "06:45",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "06:55",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "2"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:15",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "07:25",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "3"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:45",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "07:55",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "4"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "08:20",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "08:30",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "5"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "09:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "6"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "10:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "10:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "7"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:00",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "11:10",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "8"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "12:20",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "12:30",
+       "DepartureTime": "",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "9"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH002",
+   "RouteName": {
+    "En": "Qianzhen-Zhongzhou",
+    "Zh_tw": "前鎮－中洲"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "06:00",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "06:10",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "12:50",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "13:00",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "10"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "14:50",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "15:00",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "11"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:00",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "16:10",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "12"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:00",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:10",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "13"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:40",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:50",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "14"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "18:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "18:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "15"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "19:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "16"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "20:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "20:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "17"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "21:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "21:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "18"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "06:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "06:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "2"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:00",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "07:10",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "3"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "07:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "4"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "08:00",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "08:10",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "5"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "08:40",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "08:50",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "6"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "09:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "7"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "10:30",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "10:40",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "8"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:40",
+       "PortID": "TW066",
+       "PortName": {
+        "En": "Zhongzhen Ferry Station",
+        "Zh_tw": "中洲輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "11:50",
+       "DepartureTime": "",
+       "PortID": "TW065",
+       "PortName": {
+        "En": "Qianzhen Ferry Station",
+        "Zh_tw": "前鎮輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "9"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH003",
+   "RouteName": {
+    "En": "Warehouse No.2-Cijin",
+    "Zh_tw": "前-棧貳庫-旗津"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:00",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "13:10",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:30",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:40",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "10"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "18:00",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "18:10",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "11"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "18:30",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "18:40",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "12"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:00",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "19:10",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "13"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:30",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "19:40",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "14"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "13:40",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "2"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "14:00",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "14:10",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "3"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "14:30",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "14:40",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "4"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:00",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "15:10",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "5"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:30",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "15:40",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "6"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:00",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "16:10",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "7"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:30",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "16:40",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "8"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:00",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:10",
+       "DepartureTime": "",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "9"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH003",
+   "RouteName": {
+    "En": "Warehouse No.2-Cijin",
+    "Zh_tw": "前-棧貳庫-旗津"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:15",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "13:25",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:45",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:55",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "10"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "18:15",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "18:25",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "11"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "18:45",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "18:55",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "12"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:15",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "19:25",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "13"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:45",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "19:55",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "14"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:45",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "13:55",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "2"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "14:15",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "14:25",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "3"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "14:45",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "14:55",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "4"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:15",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "15:25",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "5"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:45",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "15:55",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "6"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:15",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "16:25",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "7"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 0,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:45",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "16:55",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "8"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:15",
+       "PortID": "TW073",
+       "PortName": {
+        "En": "Cijin Ferry Station",
+        "Zh_tw": "高雄旗津輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:25",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "9"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH006",
+   "RouteName": {
+    "En": "The Pier-2-Hongmaogang",
+    "Zh_tw": "棧二 - 紅毛港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:10",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 40
+      },
+      {
+       "ArrivalTime": "16:50",
+       "DepartureTime": "",
+       "PortID": "TW069",
+       "PortName": {
+        "En": "Hongmaogang",
+        "Zh_tw": "文化遊艇紅毛港站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "  KHH006"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:50",
+       "PortID": "TW069",
+       "PortName": {
+        "En": "Hongmaogang",
+        "Zh_tw": "文化遊艇紅毛港站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 40
+      },
+      {
+       "ArrivalTime": "20:30",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": " KHH006"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH006",
+   "RouteName": {
+    "En": "The Pier-2-Hongmaogang",
+    "Zh_tw": "棧二 - 紅毛港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "19:50",
+       "PortID": "TW069",
+       "PortName": {
+        "En": "Hongmaogang",
+        "Zh_tw": "文化遊艇紅毛港站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 40
+      },
+      {
+       "ArrivalTime": "20:30",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": " KHH006"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2030/01/31",
+   "Frequencies": [
+    {
+     "EndTime": "14:45",
+     "MaxHeadwayMins": 0,
+     "MinHeadwayMins": 0,
+     "PeakFlag": "1",
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 0
+     },
+     "StartTime": "14:30"
+    }
+   ],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH007",
+   "RouteName": {
+    "En": "The Pier-2-The British Consulate",
+    "Zh_tw": "棧二 - 英領館"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:50",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 35
+      },
+      {
+       "ArrivalTime": "14:25",
+       "DepartureTime": "",
+       "PortID": "TW070",
+       "PortName": {
+        "En": "The British Consulate at Takow",
+        "Zh_tw": "文化遊艇英領館站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "KHH007"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2030/01/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH007",
+   "RouteName": {
+    "En": "The Pier-2-The British Consulate",
+    "Zh_tw": "棧二 - 英領館"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "14:30",
+       "PortID": "TW070",
+       "PortName": {
+        "En": "The British Consulate at Takow",
+        "Zh_tw": "文化遊艇英領館站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "14:45",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": " KHH007"
+    }
+   ]
+  },
+  {
+   "Direction": 2,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH008",
+   "RouteName": {
+    "En": "Cruise along Hongmaogang",
+    "Zh_tw": "紅毛港大港巡禮"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:40",
+       "PortID": "TW069",
+       "PortName": {
+        "En": "Hongmaogang",
+        "Zh_tw": "文化遊艇紅毛港站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 40
+      },
+      {
+       "ArrivalTime": "16:20",
+       "DepartureTime": "",
+       "PortID": "TW069",
+       "PortName": {
+        "En": "Hongmaogang",
+        "Zh_tw": "文化遊艇紅毛港站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": " KHH008"
+    }
+   ]
+  },
+  {
+   "Direction": 2,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH009",
+   "RouteName": {
+    "En": "Former British Consulate at Takao",
+    "Zh_tw": "打狗英國領事館旗鑑行程"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:50",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 110
+      },
+      {
+       "ArrivalTime": "15:40",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": " KHH009"
+    }
+   ]
+  },
+  {
+   "Direction": 2,
+   "EffectiveDate": "2025/01/01",
+   "ExpireDate": "2030/12/31",
+   "Frequencies": [],
+   "OperatorID": "KHHKHH-BR27216144",
+   "RouteID": "KHH010",
+   "RouteName": {
+    "En": "Golden Triangle of Kaohsiung Waterfront",
+    "Zh_tw": "高雄水岸金三角之旅"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:10",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 1,
+       "TravelTime": 85
+      },
+      {
+       "ArrivalTime": "17:35",
+       "DepartureTime": "",
+       "PortID": "TW064",
+       "PortName": {
+        "En": "Kaohiung Port Warehouse No.2",
+        "Zh_tw": "棧貳庫輪渡站"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": " KHH010"
+    }
+   ]
+  }
+ ],
+ "SrcUpdateInterval": -1,
+ "SrcUpdateTime": "2026-12-16T12:00:58+08:00",
+ "UpdateInterval": -1,
+ "UpdateTime": "2026-12-16T12:00:58+08:00",
+ "VersionID": 60
+}

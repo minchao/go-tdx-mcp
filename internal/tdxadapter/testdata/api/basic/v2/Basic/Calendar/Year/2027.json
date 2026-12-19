@@ -1,0 +1,12 @@
+[
+ {"CalendarDate":"2027-02-05","DayOfWeek":5,"IsHoliday":1,"IsWorkday":0,"IsLongHoliday":1,"EventName":"春節前一日"},
+ {"CalendarDate":"2027-02-06","DayOfWeek":6,"IsHoliday":1,"IsWorkday":0,"IsLongHoliday":1,"EventName":"春節"},
+ {"CalendarDate":"2027-02-07","DayOfWeek":0,"IsHoliday":1,"IsWorkday":0,"IsLongHoliday":1,"EventName":""},
+ {"CalendarDate":"2027-02-08","DayOfWeek":1,"IsHoliday":1,"IsWorkday":0,"IsLongHoliday":1,"EventName":"補假"},
+ {"CalendarDate":"2027-02-09","DayOfWeek":2,"IsHoliday":0,"IsWorkday":1,"IsLongHoliday":0,"EventName":""},
+ {"CalendarDate":"2027-02-14","DayOfWeek":0,"IsHoliday":1,"IsWorkday":0,"IsLongHoliday":0,"EventName":"情人節"},
+ {"CalendarDate":"2027-02-20","DayOfWeek":6,"IsHoliday":0,"IsWorkday":1,"IsLongHoliday":0,"EventName":"補行上班"},
+ {"CalendarDate":"2027-02-28","DayOfWeek":0,"IsHoliday":1,"IsWorkday":0,"IsLongHoliday":0,"EventName":"和平紀念日"},
+ {"CalendarDate":"2027-03-01","DayOfWeek":1,"IsHoliday":1,"IsWorkday":0,"IsLongHoliday":0,"EventName":"補假"},
+ {"CalendarDate":"2027-03-02","DayOfWeek":2,"IsHoliday":0,"IsWorkday":1,"IsLongHoliday":0,"EventName":""}
+]

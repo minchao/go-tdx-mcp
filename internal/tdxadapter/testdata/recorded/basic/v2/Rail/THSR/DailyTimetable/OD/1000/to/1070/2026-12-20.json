@@ -1,0 +1,1472 @@
+[
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0803"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "08:40",
+   "DepartureTime": "08:40",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "06:23",
+   "DepartureTime": "06:26",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "1000",
+   "StartingStationName": {
+    "En": "Taipei",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "台北"
+   },
+   "TrainNo": "0203"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "08:15",
+   "DepartureTime": "08:15",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 6
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "06:30",
+   "DepartureTime": "06:30",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 1
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0603"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "08:50",
+   "DepartureTime": "08:50",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "06:48",
+   "DepartureTime": "06:51",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0805"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "09:25",
+   "DepartureTime": "09:25",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "07:08",
+   "DepartureTime": "07:11",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0109"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "09:05",
+   "DepartureTime": "09:05",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 5
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "07:28",
+   "DepartureTime": "07:31",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0609"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "09:45",
+   "DepartureTime": "09:45",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "07:43",
+   "DepartureTime": "07:46",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0205"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "09:30",
+   "DepartureTime": "09:30",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 6
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "07:48",
+   "DepartureTime": "07:51",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0809"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "10:25",
+   "DepartureTime": "10:25",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "08:08",
+   "DepartureTime": "08:11",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0613"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "10:20",
+   "DepartureTime": "10:20",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "08:18",
+   "DepartureTime": "08:21",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0207"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "10:10",
+   "DepartureTime": "10:10",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 6
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "08:28",
+   "DepartureTime": "08:31",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0615"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "10:45",
+   "DepartureTime": "10:45",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "08:43",
+   "DepartureTime": "08:46",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0813"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "11:25",
+   "DepartureTime": "11:25",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "09:08",
+   "DepartureTime": "09:11",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0619"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "11:20",
+   "DepartureTime": "11:20",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "09:18",
+   "DepartureTime": "09:21",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0117"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "11:05",
+   "DepartureTime": "11:05",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 5
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "09:28",
+   "DepartureTime": "09:31",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0621"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "11:45",
+   "DepartureTime": "11:45",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "09:43",
+   "DepartureTime": "09:46",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "1213"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "11:30",
+   "DepartureTime": "11:30",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 6
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "09:48",
+   "DepartureTime": "09:51",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0817"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "12:25",
+   "DepartureTime": "12:25",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "10:08",
+   "DepartureTime": "10:11",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0625"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "12:20",
+   "DepartureTime": "12:20",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "10:18",
+   "DepartureTime": "10:21",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0121"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "12:05",
+   "DepartureTime": "12:05",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 5
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "10:28",
+   "DepartureTime": "10:31",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0627"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "12:45",
+   "DepartureTime": "12:45",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "10:43",
+   "DepartureTime": "10:46",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0821"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "13:25",
+   "DepartureTime": "13:25",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "11:08",
+   "DepartureTime": "11:11",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "1631"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "13:20",
+   "DepartureTime": "13:20",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "11:18",
+   "DepartureTime": "11:21",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0125"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "13:05",
+   "DepartureTime": "13:05",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 5
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "11:28",
+   "DepartureTime": "11:31",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0633"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "13:45",
+   "DepartureTime": "13:45",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "11:43",
+   "DepartureTime": "11:46",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0825"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "14:25",
+   "DepartureTime": "14:25",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "12:08",
+   "DepartureTime": "12:11",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0637"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "14:20",
+   "DepartureTime": "14:20",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "12:18",
+   "DepartureTime": "12:21",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0129"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "14:05",
+   "DepartureTime": "14:05",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 5
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "12:28",
+   "DepartureTime": "12:31",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0639"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "14:45",
+   "DepartureTime": "14:45",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "12:43",
+   "DepartureTime": "12:46",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0829"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "15:25",
+   "DepartureTime": "15:25",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 12
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "13:08",
+   "DepartureTime": "13:11",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ },
+ {
+  "DailyTrainInfo": {
+   "Direction": 0,
+   "EndingStationID": "1070",
+   "EndingStationName": {
+    "En": "Zuoying",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "左營"
+   },
+   "Note": {},
+   "Overnight": false,
+   "StartingStationID": "0990",
+   "StartingStationName": {
+    "En": "Nangang",
+    "Ja": null,
+    "Ko": null,
+    "Zh_tw": "南港"
+   },
+   "TrainNo": "0643"
+  },
+  "DestinationStopTime": {
+   "ArrivalTime": "15:20",
+   "DepartureTime": "15:20",
+   "StationID": "1070",
+   "StationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "StopSequence": 9
+  },
+  "OriginStopTime": {
+   "ArrivalTime": "13:18",
+   "DepartureTime": "13:21",
+   "StationID": "1000",
+   "StationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StopSequence": 2
+  },
+  "TrainDate": "2026-12-20",
+  "UpdateTime": "2026-11-20T07:17:37+08:00",
+  "VersionID": 1
+ }
+]

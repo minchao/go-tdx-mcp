@@ -1,0 +1,27 @@
+{
+ "UpdateTime": "x",
+ "UpdateInterval": 1,
+ "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+ "SrcUpdateInterval": 1,
+ "AuthorityCode": "TRA",
+ "StationLiveBoards": [
+  {
+   "StationID": "1000",
+   "StationName": {
+    "Zh_tw": "臺北"
+   },
+   "TrainNo": "151",
+   "TrainTypeName": {
+    "Zh_tw": "自強"
+   },
+   "EndingStationName": {
+    "Zh_tw": "彰化"
+   },
+   "Direction": 1,
+   "ScheduleDepartureTime": "08:00",
+   "DelayTime": 5,
+   "RunningStatus": 1,
+   "UpdateTime": "x"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+[
+ {"RouteUID":"HUA9001","Direction":0,"StopName":{"Zh_tw":"測試醫院"},"StopStatus":0,"EstimateTime":420,"UpdateTime":"2026-12-21T08:00:00+08:00"},
+ {"RouteUID":"HUA9001","Direction":0,"StopName":{"Zh_tw":"測試遊客中心"},"StopStatus":0,"EstimateTime":1500,"UpdateTime":"2026-12-21T08:00:00+08:00"},
+ {"RouteUID":"HUA9001","Direction":1,"StopName":{"Zh_tw":"測試醫院"},"StopStatus":1,"NextBusTime":"2026-12-21T09:30:00+08:00","UpdateTime":"2026-12-21T08:00:00+08:00"},
+ {"RouteUID":"HUA9001","Direction":1,"StopName":{"Zh_tw":"測試博物館"},"StopStatus":0,"EstimateTime":60,"UpdateTime":"2026-12-21T08:00:00+08:00"}
+]

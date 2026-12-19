@@ -1,0 +1,1190 @@
+[
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "BL",
+  "LineNo": "BL",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "BL-1",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "08:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "08:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "BL",
+  "LineNo": "BL",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "BL-1",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "BL",
+  "LineNo": "BL",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "BL-2",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "08:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "08:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "BL",
+  "LineNo": "BL",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "BL-2",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 4,
+    "MinHeadwayMins": 2,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 4,
+    "MinHeadwayMins": 2,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "BR",
+  "LineNo": "BR",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "BR-1",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "BR",
+  "LineNo": "BR",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "BR-1",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 8,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 8,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 8,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "G",
+  "LineNo": "G",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "G-1",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 8,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "G",
+  "LineNo": "G",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "G-1",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 4,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "G",
+  "LineNo": "G",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "G-2",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "G",
+  "LineNo": "G",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "G-2",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 20,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   }
+  ],
+  "LineID": "G",
+  "LineNo": "G",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "G-3",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 20,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   }
+  ],
+  "LineID": "G",
+  "LineNo": "G",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "G-3",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "O",
+  "LineNo": "O",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "O-1",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "O",
+  "LineNo": "O",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "O-1",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "O",
+  "LineNo": "O",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "O-2",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 9,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "O",
+  "LineNo": "O",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "O-2",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "R",
+  "LineNo": "R",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "R-1",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "08:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "08:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "R",
+  "LineNo": "R",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "R-1",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "07:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "07:00"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 6,
+    "MinHeadwayMins": 6,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "R",
+  "LineNo": "R",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "R-2",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "08:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "08:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 0,
+    "MinHeadwayMins": 0,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "R",
+  "LineNo": "R",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "R-2",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "06:30",
+    "MaxHeadwayMins": 15,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "17:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 10,
+    "PeakFlag": "0",
+    "StartTime": "09:00"
+   },
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 10,
+    "MinHeadwayMins": 8,
+    "PeakFlag": "0",
+    "StartTime": "19:30"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 15,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   },
+   {
+    "EndTime": "09:00",
+    "MaxHeadwayMins": 8,
+    "MinHeadwayMins": 7,
+    "PeakFlag": "1",
+    "StartTime": "06:30"
+   },
+   {
+    "EndTime": "19:30",
+    "MaxHeadwayMins": 8,
+    "MinHeadwayMins": 7,
+    "PeakFlag": "1",
+    "StartTime": "17:00"
+   }
+  ],
+  "LineID": "R",
+  "LineNo": "R",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "R-3",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": false,
+   "Saturday": false,
+   "ServiceTag": "平日",
+   "Sunday": false,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ },
+ {
+  "Headways": [
+   {
+    "EndTime": "23:00",
+    "MaxHeadwayMins": 12,
+    "MinHeadwayMins": 10,
+    "PeakFlag": "0",
+    "StartTime": "06:00"
+   },
+   {
+    "EndTime": "00:00",
+    "MaxHeadwayMins": 15,
+    "MinHeadwayMins": 12,
+    "PeakFlag": "0",
+    "StartTime": "23:00"
+   }
+  ],
+  "LineID": "R",
+  "LineNo": "R",
+  "OperationTime": {
+   "EndTime": "24:00",
+   "StartTime": "06:00"
+  },
+  "RouteID": "R-3",
+  "ServiceDay": {
+   "Friday": false,
+   "Monday": false,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "ServiceTag": "假日",
+   "Sunday": true,
+   "Thursday": false,
+   "Tuesday": false,
+   "Wednesday": false
+  },
+  "SrcUpdateTime": "2024-10-23T00:00:00+08:00",
+  "TrainType": 0,
+  "UpdateTime": "2026-09-16T18:12:57+08:00",
+  "VersionID": 7
+ }
+]

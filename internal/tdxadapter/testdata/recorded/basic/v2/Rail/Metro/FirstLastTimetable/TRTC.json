@@ -1,0 +1,632 @@
+[
+ {
+  "DestinationStaionID": "BL01",
+  "DestinationStationName": {
+   "En": "Dingpu",
+   "Ja": "頂埔",
+   "Ko": "딩푸",
+   "Zh_tw": "頂埔"
+  },
+  "FirstTrainTime": "06:00",
+  "LastTrainTime": "00:49",
+  "LineID": "BL",
+  "LineNo": "BL",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "BL12",
+  "StationName": {
+   "En": "Taipei Main Station",
+   "Ja": "台北駅",
+   "Ko": "타이베이 역",
+   "Zh_tw": "台北車站"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往頂埔",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "BL23",
+  "DestinationStationName": {
+   "En": "Taipei Nangang Exhibition Center",
+   "Ja": "南港展覧館",
+   "Ko": "난강 전람관",
+   "Zh_tw": "南港展覽館"
+  },
+  "FirstTrainTime": "06:00",
+  "LastTrainTime": "00:49",
+  "LineID": "BL",
+  "LineNo": "BL",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "BL12",
+  "StationName": {
+   "En": "Taipei Main Station",
+   "Ja": "台北駅",
+   "Ko": "타이베이 역",
+   "Zh_tw": "台北車站"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往南港展覽館",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "R01",
+  "DestinationStationName": {
+   "En": "Guangci/Fengtian Temple",
+   "Ja": null,
+   "Ko": null,
+   "Zh_tw": "廣慈/奉天宮"
+  },
+  "FirstTrainTime": "06:00",
+  "LastTrainTime": "00:45",
+  "LineID": "R",
+  "LineNo": "R",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "R10",
+  "StationName": {
+   "En": "Taipei Main Station",
+   "Ja": "台北駅",
+   "Ko": "타이베이 역",
+   "Zh_tw": "台北車站"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往廣慈/奉天宮",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "R28",
+  "DestinationStationName": {
+   "En": "Tamsui",
+   "Ja": "淡水",
+   "Ko": "단수이",
+   "Zh_tw": "淡水"
+  },
+  "FirstTrainTime": "06:00",
+  "LastTrainTime": "00:36",
+  "LineID": "R",
+  "LineNo": "R",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "R10",
+  "StationName": {
+   "En": "Taipei Main Station",
+   "Ja": "台北駅",
+   "Ko": "타이베이 역",
+   "Zh_tw": "台北車站"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往淡水",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "BL01",
+  "DestinationStationName": {
+   "En": "Dingpu",
+   "Ja": "頂埔",
+   "Ko": "딩푸",
+   "Zh_tw": "頂埔"
+  },
+  "FirstTrainTime": "06:03",
+  "LastTrainTime": "00:52",
+  "LineID": "BL",
+  "LineNo": "BL",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "BL11",
+  "StationName": {
+   "En": "Ximen",
+   "Ja": "西門",
+   "Ko": "시먼",
+   "Zh_tw": "西門"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往頂埔",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "BL23",
+  "DestinationStationName": {
+   "En": "Taipei Nangang Exhibition Center",
+   "Ja": "南港展覧館",
+   "Ko": "난강 전람관",
+   "Zh_tw": "南港展覽館"
+  },
+  "FirstTrainTime": "06:08",
+  "LastTrainTime": "00:46",
+  "LineID": "BL",
+  "LineNo": "BL",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "BL11",
+  "StationName": {
+   "En": "Ximen",
+   "Ja": "西門",
+   "Ko": "시먼",
+   "Zh_tw": "西門"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往南港展覽館",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "G01",
+  "DestinationStationName": {
+   "En": "Xindian",
+   "Ja": "新店",
+   "Ko": "신뎬",
+   "Zh_tw": "新店"
+  },
+  "FirstTrainTime": "06:00",
+  "LastTrainTime": "00:50",
+  "LineID": "G",
+  "LineNo": "G",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "G12",
+  "StationName": {
+   "En": "Ximen",
+   "Ja": "西門",
+   "Ko": "시먼",
+   "Zh_tw": "西門"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往新店",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "G19",
+  "DestinationStationName": {
+   "En": "Songshan",
+   "Ja": "松山",
+   "Ko": "송산",
+   "Zh_tw": "松山"
+  },
+  "FirstTrainTime": "06:04",
+  "LastTrainTime": "00:27",
+  "LineID": "G",
+  "LineNo": "G",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "G12",
+  "StationName": {
+   "En": "Ximen",
+   "Ja": "西門",
+   "Ko": "시먼",
+   "Zh_tw": "西門"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往松山",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "G01",
+  "DestinationStationName": {
+   "En": "Xindian",
+   "Ja": "新店",
+   "Ko": "신뎬",
+   "Zh_tw": "新店"
+  },
+  "FirstTrainTime": "06:02",
+  "LastTrainTime": "00:59",
+  "LineID": "G",
+  "LineNo": "G",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "G07",
+  "StationName": {
+   "En": "Gongguan",
+   "Ja": "公館",
+   "Ko": "궁관",
+   "Zh_tw": "公館"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往新店",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "G19",
+  "DestinationStationName": {
+   "En": "Songshan",
+   "Ja": "松山",
+   "Ko": "송산",
+   "Zh_tw": "松山"
+  },
+  "FirstTrainTime": "06:00",
+  "LastTrainTime": "00:18",
+  "LineID": "G",
+  "LineNo": "G",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "G07",
+  "StationName": {
+   "En": "Gongguan",
+   "Ja": "公館",
+   "Ko": "궁관",
+   "Zh_tw": "公館"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往松山",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "BL01",
+  "DestinationStationName": {
+   "En": "Dingpu",
+   "Ja": "頂埔",
+   "Ko": "딩푸",
+   "Zh_tw": "頂埔"
+  },
+  "FirstTrainTime": "06:03",
+  "LastTrainTime": "00:21",
+  "LineID": "BL",
+  "LineNo": "BL",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "BL18",
+  "StationName": {
+   "En": "Taipei City Hall",
+   "Ja": "台北市政府",
+   "Ko": "타이베이 시청",
+   "Zh_tw": "市政府"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往頂埔",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "BL23",
+  "DestinationStationName": {
+   "En": "Taipei Nangang Exhibition Center",
+   "Ja": "南港展覧館",
+   "Ko": "난강 전람관",
+   "Zh_tw": "南港展覽館"
+  },
+  "FirstTrainTime": "06:00",
+  "LastTrainTime": "00:59",
+  "LineID": "BL",
+  "LineNo": "BL",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "BL18",
+  "StationName": {
+   "En": "Taipei City Hall",
+   "Ja": "台北市政府",
+   "Ko": "타이베이 시청",
+   "Zh_tw": "市政府"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往南港展覽館",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "G01",
+  "DestinationStationName": {
+   "En": "Xindian",
+   "Ja": "新店",
+   "Ko": "신뎬",
+   "Zh_tw": "新店"
+  },
+  "FirstTrainTime": "06:05",
+  "LastTrainTime": "00:05",
+  "LineID": "G",
+  "LineNo": "G",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "G17",
+  "StationName": {
+   "En": "Taipei Arena",
+   "Ja": "台北アリーナ",
+   "Ko": "타이베이 아레나",
+   "Zh_tw": "台北小巨蛋"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往新店",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "G19",
+  "DestinationStationName": {
+   "En": "Songshan",
+   "Ja": "松山",
+   "Ko": "송산",
+   "Zh_tw": "松山"
+  },
+  "FirstTrainTime": "06:02",
+  "LastTrainTime": "00:52",
+  "LineID": "G",
+  "LineNo": "G",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "G17",
+  "StationName": {
+   "En": "Taipei Arena",
+   "Ja": "台北アリーナ",
+   "Ko": "타이베이 아레나",
+   "Zh_tw": "台北小巨蛋"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往松山",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "O01",
+  "DestinationStationName": {
+   "En": "Nanshijiao",
+   "Ja": "南勢角",
+   "Ko": "난스자오",
+   "Zh_tw": "南勢角"
+  },
+  "FirstTrainTime": "06:06",
+  "LastTrainTime": "00:27",
+  "LineID": "O",
+  "LineNo": "O",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "O13",
+  "StationName": {
+   "En": "Taipei Bridge",
+   "Ja": "台北橋",
+   "Ko": "타이베이 대교",
+   "Zh_tw": "台北橋"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往南勢角",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "O21",
+  "DestinationStationName": {
+   "En": "Huilong",
+   "Ja": "迴龍",
+   "Ko": "후이룽",
+   "Zh_tw": "迴龍"
+  },
+  "FirstTrainTime": "06:08",
+  "LastTrainTime": "00:51",
+  "LineID": "O",
+  "LineNo": "O",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "O13",
+  "StationName": {
+   "En": "Taipei Bridge",
+   "Ja": "台北橋",
+   "Ko": "타이베이 대교",
+   "Zh_tw": "台北橋"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往迴龍",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "R01",
+  "DestinationStationName": {
+   "En": "Guangci/Fengtian Temple",
+   "Ja": null,
+   "Ko": null,
+   "Zh_tw": "廣慈/奉天宮"
+  },
+  "FirstTrainTime": "06:04",
+  "LastTrainTime": "00:59",
+  "LineID": "R",
+  "LineNo": "R",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "R03",
+  "StationName": {
+   "En": "Taipei 101/World Trade Center",
+   "Ja": "台北101 / 世界貿易センター",
+   "Ko": "타이베이101/세계무역센터",
+   "Zh_tw": "台北101/世貿"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往廣慈/奉天宮",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ },
+ {
+  "DestinationStaionID": "R28",
+  "DestinationStationName": {
+   "En": "Tamsui",
+   "Ja": "淡水",
+   "Ko": "단수이",
+   "Zh_tw": "淡水"
+  },
+  "FirstTrainTime": "06:05",
+  "LastTrainTime": "00:05",
+  "LineID": "R",
+  "LineNo": "R",
+  "ServiceDay": {
+   "Friday": true,
+   "Monday": true,
+   "NationalHolidays": true,
+   "Saturday": true,
+   "Sunday": true,
+   "Thursday": true,
+   "Tuesday": true,
+   "Wednesday": true
+  },
+  "SrcUpdateTime": "2026-08-30T00:00:00+08:00",
+  "StationID": "R03",
+  "StationName": {
+   "En": "Taipei 101/World Trade Center",
+   "Ja": "台北101 / 世界貿易センター",
+   "Ko": "타이베이101/세계무역센터",
+   "Zh_tw": "台北101/世貿"
+  },
+  "TrainType": 0,
+  "TripHeadSign": "往淡水",
+  "UpdateTime": "2026-09-16T18:13:33+08:00",
+  "VersionID": 5
+ }
+]

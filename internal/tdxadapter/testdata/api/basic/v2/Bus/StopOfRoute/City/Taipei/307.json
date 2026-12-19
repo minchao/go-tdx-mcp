@@ -1,0 +1,262 @@
+[
+ {
+  "RouteUID": "TPE16111",
+  "RouteID": "16111",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "SubRouteUID": "TPE161110",
+  "SubRouteID": "TPE161110",
+  "SubRouteName": {
+   "Zh_tw": "307"
+  },
+  "Direction": 0,
+  "Operators": [
+   {
+    "OperatorID": "1",
+    "OperatorNo": "1",
+    "OperatorName": {
+     "Zh_tw": "首都客運"
+    }
+   }
+  ],
+  "Stops": [
+   {
+    "StopUID": "TPE1",
+    "StopID": "1",
+    "StopName": {
+     "Zh_tw": "撫遠街"
+    },
+    "StopSequence": 1,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.01,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE2",
+    "StopID": "2",
+    "StopName": {
+     "Zh_tw": "松山車站"
+    },
+    "StopSequence": 2,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.02,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE3",
+    "StopID": "3",
+    "StopName": {
+     "Zh_tw": "台北車站"
+    },
+    "StopSequence": 3,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.03,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE4",
+    "StopID": "4",
+    "StopName": {
+     "Zh_tw": "西門"
+    },
+    "StopSequence": 4,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.04,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE5",
+    "StopID": "5",
+    "StopName": {
+     "Zh_tw": "板橋前站"
+    },
+    "StopSequence": 5,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.05,
+     "PositionLon": 121.5
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1
+ },
+ {
+  "RouteUID": "TPE16111",
+  "RouteID": "16111",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "SubRouteUID": "TPE161111",
+  "SubRouteID": "TPE161111",
+  "SubRouteName": {
+   "Zh_tw": "307"
+  },
+  "Direction": 1,
+  "Operators": [
+   {
+    "OperatorID": "1",
+    "OperatorNo": "1",
+    "OperatorName": {
+     "Zh_tw": "首都客運"
+    }
+   }
+  ],
+  "Stops": [
+   {
+    "StopUID": "TPE15",
+    "StopID": "15",
+    "StopName": {
+     "Zh_tw": "板橋前站"
+    },
+    "StopSequence": 1,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.01,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE14",
+    "StopID": "14",
+    "StopName": {
+     "Zh_tw": "西門"
+    },
+    "StopSequence": 2,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.02,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE13",
+    "StopID": "13",
+    "StopName": {
+     "Zh_tw": "臺北車站"
+    },
+    "StopSequence": 3,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.03,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE12",
+    "StopID": "12",
+    "StopName": {
+     "Zh_tw": "松山車站"
+    },
+    "StopSequence": 4,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.04,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE11",
+    "StopID": "11",
+    "StopName": {
+     "Zh_tw": "撫遠街"
+    },
+    "StopSequence": 5,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.05,
+     "PositionLon": 121.5
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1
+ },
+ {
+  "RouteUID": "TPE16112",
+  "RouteID": "16112",
+  "RouteName": {
+   "Zh_tw": "307區"
+  },
+  "SubRouteUID": "TPE161120",
+  "SubRouteID": "TPE161120",
+  "SubRouteName": {
+   "Zh_tw": "307區"
+  },
+  "Direction": 0,
+  "Operators": [
+   {
+    "OperatorID": "1",
+    "OperatorNo": "1",
+    "OperatorName": {
+     "Zh_tw": "首都客運"
+    }
+   }
+  ],
+  "Stops": [
+   {
+    "StopUID": "TPE1",
+    "StopID": "1",
+    "StopName": {
+     "Zh_tw": "撫遠街"
+    },
+    "StopSequence": 1,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.01,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE2",
+    "StopID": "2",
+    "StopName": {
+     "Zh_tw": "松山車站"
+    },
+    "StopSequence": 2,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.02,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE3",
+    "StopID": "3",
+    "StopName": {
+     "Zh_tw": "台北車站"
+    },
+    "StopSequence": 3,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.03,
+     "PositionLon": 121.5
+    }
+   },
+   {
+    "StopUID": "TPE4",
+    "StopID": "4",
+    "StopName": {
+     "Zh_tw": "西門"
+    },
+    "StopSequence": 4,
+    "StationGroupID": "g",
+    "StopPosition": {
+     "PositionLat": 25.04,
+     "PositionLon": 121.5
+    }
+   }
+  ],
+  "UpdateTime": "2026-12-19T00:00:00+08:00",
+  "VersionID": 1
+ }
+]

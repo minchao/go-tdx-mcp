@@ -1,0 +1,7 @@
+[
+ {"FlightDate":"2026-12-21","FlightNumber":"9001","AirlineID":"ZZ","DepartureAirportID":"TSA","ArrivalAirportID":"KNH","ScheduleDepartureTime":"2026-12-21T06:30","ActualDepartureTime":"2026-12-21T06:35","DepartureRemark":"出發DEPARTED","Terminal":"1","Gate":"3","UpdateTime":"2026-12-21T08:00:00+08:00"},
+ {"FlightDate":"2026-12-21","FlightNumber":"9003","AirlineID":"ZZ","DepartureAirportID":"TSA","ArrivalAirportID":"HND","ScheduleDepartureTime":"2026-12-21T08:30","EstimatedDepartureTime":"2026-12-21T09:10","DepartureRemark":"延遲DELAY","Terminal":"2","Gate":"12","CheckCounter":"5","AcType":"A321","UpdateTime":"2026-12-21T08:00:00+08:00"},
+ {"FlightDate":"2026-12-21","FlightNumber":"7003","AirlineID":"YY","DepartureAirportID":"TSA","ArrivalAirportID":"HND","ScheduleDepartureTime":"2026-12-21T08:30","EstimatedDepartureTime":"2026-12-21T09:10","DepartureRemark":"延遲DELAY","Terminal":"2","Gate":"12","UpdateTime":"2026-12-21T08:00:00+08:00"},
+ {"FlightDate":"2026-12-21","FlightNumber":"9005","AirlineID":"ZZ","DepartureAirportID":"TSA","ArrivalAirportID":"MZG","ScheduleDepartureTime":"2026-12-21T07:40","DepartureRemark":"取消CANCELLED","Terminal":"1","Gate":"5","UpdateTime":"2026-12-21T08:00:00+08:00"},
+ {"FlightDate":"2026-12-20","FlightNumber":"9007","AirlineID":"ZZ","DepartureAirportID":"TSA","ArrivalAirportID":"KHH","ScheduleDepartureTime":"2026-12-20T21:00","DepartureRemark":"出發","Terminal":"1","Gate":"1","UpdateTime":"2026-12-21T08:00:00+08:00"}
+]

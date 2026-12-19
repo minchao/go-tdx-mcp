@@ -1,0 +1,669 @@
+{
+ "AvailableSeats": [
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0109"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0117"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainNo": "0121"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0125"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0129"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainNo": "0133"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0137"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0141"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0145"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0149"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0153"
+  },
+  {
+   "BusinessSeatStatus": "L",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0157"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0161"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0165"
+  },
+  {
+   "BusinessSeatStatus": "L",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0203"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainNo": "0205"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0207"
+  },
+  {
+   "BusinessSeatStatus": "X",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0249"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainNo": "0295"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0333"
+  },
+  {
+   "BusinessSeatStatus": "L",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0603"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainNo": "0609"
+  },
+  {
+   "BusinessSeatStatus": "L",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainNo": "0613"
+  },
+  {
+   "BusinessSeatStatus": "L",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainNo": "0615"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainNo": "0619"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0621"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0625"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0627"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0633"
+  },
+  {
+   "BusinessSeatStatus": "O",
+   "DestinationStationCode": "ZUY",
+   "DestinationStationID": "1070",
+   "DestinationStationName": {
+    "En": "Zuoying",
+    "Ja": "左營",
+    "Ko": "쭤잉",
+    "Zh_tw": "左營"
+   },
+   "Direction": 0,
+   "OriginStationCode": "TPE",
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Ja": "台北",
+    "Ko": "타이페이",
+    "Zh_tw": "台北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainNo": "0637"
+  }
+ ],
+ "SrcUpdateInterval": -1,
+ "SrcUpdateTime": "2026-12-19T19:45:01+08:00",
+ "TrainDate": "2026-12-20",
+ "UpdateInterval": -1,
+ "UpdateTime": "2026-12-19T19:47:30+08:00"
+}

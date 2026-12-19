@@ -1,0 +1,722 @@
+[
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "中正區",
+  "LocationTownCode": "63000050",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "100009臺北市中正區忠孝西路1段49號",
+  "StationID": "BL12",
+  "StationName": {
+   "En": "Taipei Main Station",
+   "Ja": "台北駅",
+   "Ko": "타이베이 역",
+   "Zh_tw": "台北車站"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmpw32",
+   "PositionLat": 25.04631,
+   "PositionLon": 121.517415
+  },
+  "StationUID": "TRTC-BL12",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "中正區",
+  "LocationTownCode": "63000050",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "100009臺北市中正區忠孝西路1段49號",
+  "StationID": "R10",
+  "StationName": {
+   "En": "Taipei Main Station",
+   "Ja": "台北駅",
+   "Ko": "타이베이 역",
+   "Zh_tw": "台北車站"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmpw32",
+   "PositionLat": 25.04631,
+   "PositionLon": 121.517415
+  },
+  "StationUID": "TRTC-R10",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "中正區",
+  "LocationTownCode": "63000050",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "100005臺北市中正區寶慶路32之1號B1",
+  "StationID": "BL11",
+  "StationName": {
+   "En": "Ximen",
+   "Ja": "西門",
+   "Ko": "시먼",
+   "Zh_tw": "西門"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqkyzcc",
+   "PositionLat": 25.042274,
+   "PositionLon": 121.508511
+  },
+  "StationUID": "TRTC-BL11",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "中正區",
+  "LocationTownCode": "63000050",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "100005臺北市中正區寶慶路32之1號B1",
+  "StationID": "G12",
+  "StationName": {
+   "En": "Ximen",
+   "Ja": "西門",
+   "Ko": "시먼",
+   "Zh_tw": "西門"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqkyzcc",
+   "PositionLat": 25.042274,
+   "PositionLon": 121.508511
+  },
+  "StationUID": "TRTC-G12",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "100046臺北市中正區羅斯福路4段64之1號B1",
+  "StationID": "G07",
+  "StationName": {
+   "En": "Gongguan",
+   "Ja": "公館",
+   "Ko": "궁관",
+   "Zh_tw": "公館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqm9f9e",
+   "PositionLat": 25.014781,
+   "PositionLon": 121.534358
+  },
+  "StationUID": "TRTC-G07",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "萬華區",
+  "LocationTownCode": "63000070",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "108015臺北市萬華區西園路1段153號",
+  "StationID": "BL10",
+  "StationName": {
+   "En": "Longshan Temple",
+   "Ja": "龍山寺",
+   "Ko": "용산사",
+   "Zh_tw": "龍山寺"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqkv9c4",
+   "PositionLat": 25.03528,
+   "PositionLon": 121.500325
+  },
+  "StationUID": "TRTC-BL10",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "中正區",
+  "LocationTownCode": "63000050",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "100024臺北市中正區忠孝東路1段58號B1",
+  "StationID": "BL13",
+  "StationName": {
+   "En": "Shandao Temple",
+   "Ja": "善導寺",
+   "Ko": "산다오사",
+   "Zh_tw": "善導寺"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmr4zz",
+   "PositionLat": 25.04468,
+   "PositionLon": 121.523885
+  },
+  "StationUID": "TRTC-BL13",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106083臺北市大安區新生南路1段67號",
+  "StationID": "BL14",
+  "StationName": {
+   "En": "Zhongxiao Xinsheng",
+   "Ja": "忠孝新生",
+   "Ko": "중샤오 신성",
+   "Zh_tw": "忠孝新生"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmwcd3",
+   "PositionLat": 25.042383,
+   "PositionLon": 121.532886
+  },
+  "StationUID": "TRTC-BL14",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106071臺北市大安區忠孝東路4段47號",
+  "StationID": "BL15",
+  "StationName": {
+   "En": "Zhongxiao Fuxing",
+   "Ja": "忠孝復興",
+   "Ko": "중샤오 푸싱",
+   "Zh_tw": "忠孝復興"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmy9qp",
+   "PositionLat": 25.041633,
+   "PositionLon": 121.543769
+  },
+  "StationUID": "TRTC-BL15",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106057臺北市大安區忠孝東路4段182號",
+  "StationID": "BL16",
+  "StationName": {
+   "En": "Zhongxiao Dunhua",
+   "Ja": "忠孝敦化",
+   "Ko": "중샤오 둔화",
+   "Zh_tw": "忠孝敦化"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmywm6",
+   "PositionLat": 25.041505,
+   "PositionLon": 121.55045
+  },
+  "StationUID": "TRTC-BL16",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "信義區",
+  "LocationTownCode": "63000020",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "110054臺北市信義區忠孝東路4段400號",
+  "StationID": "BL17",
+  "StationName": {
+   "En": "Sun Yat-Sen Memorial Hall",
+   "Ja": "国父紀念館",
+   "Ko": "국부 기념관",
+   "Zh_tw": "國父紀念館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqqnesw",
+   "PositionLat": 25.04137,
+   "PositionLon": 121.557815
+  },
+  "StationUID": "TRTC-BL17",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "信義區",
+  "LocationTownCode": "63000020",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "110060臺北市信義區忠孝東路5段2號",
+  "StationID": "BL18",
+  "StationName": {
+   "En": "Taipei City Hall",
+   "Ja": "台北市政府",
+   "Ko": "타이베이 시청",
+   "Zh_tw": "市政府"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqqq97j",
+   "PositionLat": 25.041135,
+   "PositionLon": 121.565685
+  },
+  "StationUID": "TRTC-BL18",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "信義區",
+  "LocationTownCode": "63000020",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "110037臺北市信義區忠孝東路5段455號",
+  "StationID": "BL19",
+  "StationName": {
+   "En": "Yongchun",
+   "Ja": "永春",
+   "Ko": "융춘",
+   "Zh_tw": "永春"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqqw91d",
+   "PositionLat": 25.040855,
+   "PositionLon": 121.5762
+  },
+  "StationUID": "TRTC-BL19",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "南港區",
+  "LocationTownCode": "63000090",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "115025臺北市南港區忠孝東路6段2號",
+  "StationID": "BL20",
+  "StationName": {
+   "En": "Houshanpi",
+   "Ja": "後山埤",
+   "Ko": "허우산피",
+   "Zh_tw": "後山埤"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqqxm80",
+   "PositionLat": 25.044715,
+   "PositionLon": 121.58227
+  },
+  "StationUID": "TRTC-BL20",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "南港區",
+  "LocationTownCode": "63000090",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "115007臺北市南港區忠孝東路6段451號",
+  "StationID": "BL21",
+  "StationName": {
+   "En": "Kunyang",
+   "Ja": "昆陽",
+   "Ko": "쿤양",
+   "Zh_tw": "昆陽"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqwbm3x",
+   "PositionLat": 25.050459,
+   "PositionLon": 121.593228
+  },
+  "StationUID": "TRTC-BL21",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "南港區",
+  "LocationTownCode": "63000090",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "115011臺北市南港區忠孝東路7段380號",
+  "StationID": "BL22",
+  "StationName": {
+   "En": "Nangang",
+   "Ja": "南港",
+   "Ko": "난강",
+   "Zh_tw": "南港"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqx0x6x",
+   "PositionLat": 25.052035,
+   "PositionLon": 121.60697
+  },
+  "StationUID": "TRTC-BL22",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "南港區",
+  "LocationTownCode": "63000090",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "板南線：115021臺北市南港區研究院路1段1號",
+  "StationID": "BL23",
+  "StationName": {
+   "En": "Taipei Nangang Exhibition Center",
+   "Ja": "南港展覧館",
+   "Ko": "난강 전람관",
+   "Zh_tw": "南港展覽館"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqx3neq",
+   "PositionLat": 25.054919,
+   "PositionLon": 121.616861
+  },
+  "StationUID": "TRTC-BL23",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "文山區",
+  "LocationTownCode": "63000080",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "116016臺北市文山區新光路2段32號",
+  "StationID": "BR01",
+  "StationName": {
+   "En": "Taipei Zoo",
+   "Ja": "動物園",
+   "Ko": "동물원",
+   "Zh_tw": "動物園"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqnwg3p",
+   "PositionLat": 24.998205,
+   "PositionLon": 121.579501
+  },
+  "StationUID": "TRTC-BR01",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "文山區",
+  "LocationTownCode": "63000080",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "116027臺北市文山區木柵路4段135號",
+  "StationID": "BR02",
+  "StationName": {
+   "En": "Muzha",
+   "Ja": "木柵",
+   "Ko": "무자",
+   "Zh_tw": "木柵"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqnqyc7",
+   "PositionLat": 24.99824,
+   "PositionLon": 121.573127
+  },
+  "StationUID": "TRTC-BR02",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "文山區",
+  "LocationTownCode": "63000080",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "116027臺北市文山區萬芳路60號",
+  "StationID": "BR03",
+  "StationName": {
+   "En": "Wanfang Community",
+   "Ja": "万芳コミュニティ",
+   "Ko": "완팡 단지",
+   "Zh_tw": "萬芳社區"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqnqg5j",
+   "PositionLat": 24.99857,
+   "PositionLon": 121.568088
+  },
+  "StationUID": "TRTC-BR03",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "文山區",
+  "LocationTownCode": "63000080",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "116081臺北市文山區興隆路3段113號",
+  "StationID": "BR04",
+  "StationName": {
+   "En": "Wanfang Hospital",
+   "Ja": "万芳病院",
+   "Ko": "완팡 병원",
+   "Zh_tw": "萬芳醫院"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqnngzs",
+   "PositionLat": 24.99932,
+   "PositionLon": 121.558092
+  },
+  "StationUID": "TRTC-BR04",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "文山區",
+  "LocationTownCode": "63000080",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "116081臺北市文山區辛亥路4段128號",
+  "StationID": "BR05",
+  "StationName": {
+   "En": "Xinhai",
+   "Ja": "辛亥",
+   "Ko": "신하이",
+   "Zh_tw": "辛亥"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqq055k",
+   "PositionLat": 25.005455,
+   "PositionLon": 121.557046
+  },
+  "StationUID": "TRTC-BR05",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106043臺北市大安區和平東路3段410號",
+  "StationID": "BR06",
+  "StationName": {
+   "En": "Linguang",
+   "Ja": "麟光",
+   "Ko": "린광",
+   "Zh_tw": "麟光"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqq4krq",
+   "PositionLat": 25.018495,
+   "PositionLon": 121.558834
+  },
+  "StationUID": "TRTC-BR06",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106039臺北市大安區和平東路3段168號",
+  "StationID": "BR07",
+  "StationName": {
+   "En": "Liuzhangli",
+   "Ja": "六張犁",
+   "Ko": "류장리",
+   "Zh_tw": "六張犁"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqq52nq",
+   "PositionLat": 25.02381,
+   "PositionLon": 121.55302
+  },
+  "StationUID": "TRTC-BR07",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106101臺北市大安區復興南路2段235號",
+  "StationID": "BR08",
+  "StationName": {
+   "En": "Technology Building",
+   "Ja": "テクノロジービル",
+   "Ko": "테크놀로지 빌딩",
+   "Zh_tw": "科技大樓"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmgc5x",
+   "PositionLat": 25.02612,
+   "PositionLon": 121.543462
+  },
+  "StationUID": "TRTC-BR08",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106097臺北市大安區信義路4段2號",
+  "StationID": "BR09",
+  "StationName": {
+   "En": "Daan",
+   "Ja": "大安",
+   "Ko": "다안",
+   "Zh_tw": "大安"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmv0mw",
+   "PositionLat": 25.033311,
+   "PositionLon": 121.54237
+  },
+  "StationUID": "TRTC-BR09",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "大安區",
+  "LocationTownCode": "63000030",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "106084臺北市大安區忠孝東路3段302號",
+  "StationID": "BR10",
+  "StationName": {
+   "En": "Zhongxiao Fuxing",
+   "Ja": "忠孝復興",
+   "Ko": "중샤오 푸싱",
+   "Zh_tw": "忠孝復興"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqmy97j",
+   "PositionLat": 25.041104,
+   "PositionLon": 121.543703
+  },
+  "StationUID": "TRTC-BR10",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": true,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "松山區",
+  "LocationTownCode": "63000010",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "105020臺北市松山區南京東路3段253號",
+  "StationID": "BR11",
+  "StationName": {
+   "En": "Nanjing Fuxing",
+   "Ja": "南京復興",
+   "Ko": "난징 푸싱",
+   "Zh_tw": "南京復興"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqtb9fe",
+   "PositionLat": 25.052044,
+   "PositionLon": 121.544303
+  },
+  "StationUID": "TRTC-BR11",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "中山區",
+  "LocationTownCode": "63000040",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "104079臺北市中山區復興北路376號",
+  "StationID": "BR12",
+  "StationName": {
+   "En": "Zhongshan Junior High School",
+   "Ja": "中山中学校",
+   "Ko": "중산 중학교",
+   "Zh_tw": "中山國中"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqtf1y1",
+   "PositionLat": 25.06085,
+   "PositionLon": 121.544215
+  },
+  "StationUID": "TRTC-BR12",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ },
+ {
+  "BikeAllowOnHoliday": false,
+  "LocationCity": "臺北市",
+  "LocationCityCode": "TPE",
+  "LocationTown": "松山區",
+  "LocationTownCode": "63000010",
+  "SrcUpdateTime": "2026-09-30T00:00:00+08:00",
+  "StationAddress": "105008臺北市松山區敦化北路338號",
+  "StationID": "BR13",
+  "StationName": {
+   "En": "Songshan Airport",
+   "Ja": "松山空港",
+   "Ko": "송산공항",
+   "Zh_tw": "松山機場"
+  },
+  "StationPosition": {
+   "GeoHash": "wsqqtfx5n",
+   "PositionLat": 25.063111,
+   "PositionLon": 121.55162
+  },
+  "StationUID": "TRTC-BR13",
+  "UpdateTime": "2026-10-02T17:00:00+08:00",
+  "VersionID": 8
+ }
+]

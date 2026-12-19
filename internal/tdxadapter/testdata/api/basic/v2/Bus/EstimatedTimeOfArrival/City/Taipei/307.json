@@ -1,0 +1,79 @@
+[
+ {
+  "StopUID": "TPE1",
+  "SubRouteUID": "TPE161110",
+  "Direction": 0,
+  "StopStatus": 3,
+  "PlateNumb": "-1",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "UpdateTime": "2026-12-19T08:00:10+08:00",
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00"
+ },
+ {
+  "StopUID": "TPE2",
+  "SubRouteUID": "TPE161110",
+  "Direction": 0,
+  "StopStatus": 0,
+  "PlateNumb": "KKA-001",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "UpdateTime": "2026-12-19T08:00:10+08:00",
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+  "EstimateTime": 0
+ },
+ {
+  "StopUID": "TPE3",
+  "SubRouteUID": "TPE161110",
+  "Direction": 0,
+  "StopStatus": 0,
+  "PlateNumb": "KKA-001",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "UpdateTime": "2026-12-19T08:00:10+08:00",
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+  "EstimateTime": 185
+ },
+ {
+  "StopUID": "TPE4",
+  "SubRouteUID": "TPE161110",
+  "Direction": 0,
+  "StopStatus": 0,
+  "PlateNumb": "KKA-002",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "UpdateTime": "2026-12-19T08:00:10+08:00",
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+  "EstimateTime": 600
+ },
+ {
+  "StopUID": "TPE5",
+  "SubRouteUID": "TPE161110",
+  "Direction": 0,
+  "StopStatus": 0,
+  "PlateNumb": "KKA-002",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "UpdateTime": "2026-12-19T08:00:10+08:00",
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+  "EstimateTime": 900
+ },
+ {
+  "StopUID": "TPE13",
+  "SubRouteUID": "TPE161111",
+  "Direction": 1,
+  "StopStatus": 0,
+  "PlateNumb": "KKA-003",
+  "RouteName": {
+   "Zh_tw": "307"
+  },
+  "UpdateTime": "2026-12-19T08:00:10+08:00",
+  "SrcUpdateTime": "2026-12-19T08:00:00+08:00",
+  "EstimateTime": 120
+ }
+]

@@ -1,0 +1,186 @@
+{
+ "UpdateTime": "x",
+ "UpdateInterval": 1,
+ "SrcUpdateTime": "x",
+ "SrcUpdateInterval": 1,
+ "AuthorityCode": "TRA",
+ "TrainDate": "2026-12-21",
+ "TrainTimetables": [
+  {
+   "TrainInfo": {
+    "TrainNo": "123",
+    "TrainTypeName": {
+     "Zh_tw": "自強(3000)"
+    },
+    "EndingStationName": {
+     "Zh_tw": "彰化"
+    },
+    "StartingStationName": {
+     "Zh_tw": "臺北"
+    },
+    "RouteID": "1",
+    "Direction": 1,
+    "BikeFlag": 0,
+    "BreastFeedFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "ExtraTrainFlag": 0,
+    "PackageServiceFlag": 0,
+    "SuspendedFlag": 0,
+    "WheelChairFlag": 0
+   },
+   "StopTimes": [
+    {
+     "StationID": "1000",
+     "StationName": {
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 1,
+     "DepartureTime": "09:00",
+     "SuspendedFlag": 0
+    },
+    {
+     "StationID": "3360",
+     "StationName": {
+      "Zh_tw": "彰化"
+     },
+     "StopSequence": 2,
+     "ArrivalTime": "11:10",
+     "SuspendedFlag": 0
+    }
+   ]
+  },
+  {
+   "TrainInfo": {
+    "TrainNo": "111",
+    "TrainTypeName": {
+     "Zh_tw": "區間"
+    },
+    "EndingStationName": {
+     "Zh_tw": "彰化"
+    },
+    "StartingStationName": {
+     "Zh_tw": "臺北"
+    },
+    "RouteID": "1",
+    "Direction": 1,
+    "BikeFlag": 0,
+    "BreastFeedFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "ExtraTrainFlag": 0,
+    "PackageServiceFlag": 0,
+    "SuspendedFlag": 0,
+    "WheelChairFlag": 0
+   },
+   "StopTimes": [
+    {
+     "StationID": "1000",
+     "StationName": {
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 1,
+     "DepartureTime": "07:30",
+     "SuspendedFlag": 0
+    },
+    {
+     "StationID": "3360",
+     "StationName": {
+      "Zh_tw": "彰化"
+     },
+     "StopSequence": 2,
+     "ArrivalTime": "10:40",
+     "SuspendedFlag": 0
+    }
+   ]
+  },
+  {
+   "TrainInfo": {
+    "TrainNo": "151",
+    "TrainTypeName": {
+     "Zh_tw": "自強"
+    },
+    "EndingStationName": {
+     "Zh_tw": "彰化"
+    },
+    "StartingStationName": {
+     "Zh_tw": "臺北"
+    },
+    "RouteID": "1",
+    "Direction": 1,
+    "BikeFlag": 0,
+    "BreastFeedFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "ExtraTrainFlag": 0,
+    "PackageServiceFlag": 0,
+    "SuspendedFlag": 0,
+    "WheelChairFlag": 0
+   },
+   "StopTimes": [
+    {
+     "StationID": "1000",
+     "StationName": {
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 1,
+     "DepartureTime": "08:00",
+     "SuspendedFlag": 0
+    },
+    {
+     "StationID": "3360",
+     "StationName": {
+      "Zh_tw": "彰化"
+     },
+     "StopSequence": 2,
+     "ArrivalTime": "10:05",
+     "SuspendedFlag": 0
+    }
+   ]
+  },
+  {
+   "TrainInfo": {
+    "TrainNo": "1",
+    "TrainTypeName": {
+     "Zh_tw": "普悠瑪"
+    },
+    "EndingStationName": {
+     "Zh_tw": "彰化"
+    },
+    "StartingStationName": {
+     "Zh_tw": "臺北"
+    },
+    "RouteID": "1",
+    "Direction": 1,
+    "BikeFlag": 0,
+    "BreastFeedFlag": 0,
+    "DailyFlag": 1,
+    "DiningFlag": 0,
+    "ExtraTrainFlag": 0,
+    "PackageServiceFlag": 0,
+    "SuspendedFlag": 0,
+    "WheelChairFlag": 0
+   },
+   "StopTimes": [
+    {
+     "StationID": "1000",
+     "StationName": {
+      "Zh_tw": "臺北"
+     },
+     "StopSequence": 1,
+     "DepartureTime": "23:50",
+     "SuspendedFlag": 0
+    },
+    {
+     "StationID": "3360",
+     "StationName": {
+      "Zh_tw": "彰化"
+     },
+     "StopSequence": 2,
+     "ArrivalTime": "01:20",
+     "SuspendedFlag": 0
+    }
+   ]
+  }
+ ]
+}

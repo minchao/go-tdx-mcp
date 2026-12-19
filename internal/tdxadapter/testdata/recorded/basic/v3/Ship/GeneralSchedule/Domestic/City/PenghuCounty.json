@@ -1,0 +1,2829 @@
+{
+ "AuthorityCode": "PEN",
+ "GeneralSchedules": [
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2027/11/30",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96402002",
+   "RouteID": "2039",
+   "RouteName": {
+    "En": "Makung-Huayu",
+    "Zh_tw": "馬公漁港-花嶼漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:00",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 60
+      },
+      {
+       "ArrivalTime": "08:00",
+       "DepartureTime": "",
+       "PortID": "TW062",
+       "PortName": {
+        "En": "Hua Islet",
+        "Zh_tw": "花嶼"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0700"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2027/11/30",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96402002",
+   "RouteID": "2039",
+   "RouteName": {
+    "En": "Makung-Huayu",
+    "Zh_tw": "馬公漁港-花嶼漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 0,
+      "NationalHolidays": 1,
+      "Saturday": 0,
+      "Sunday": 0,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "08:30",
+       "PortID": "TW062",
+       "PortName": {
+        "En": "Hua Islet",
+        "Zh_tw": "花嶼"
+       },
+       "StopSequence": 1,
+       "TravelTime": 60
+      },
+      {
+       "ArrivalTime": "09:30",
+       "DepartureTime": "",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0830"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "14:00",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 60
+      },
+      {
+       "ArrivalTime": "15:00",
+       "DepartureTime": "",
+       "PortID": "TW062",
+       "PortName": {
+        "En": "Hua Islet",
+        "Zh_tw": "花嶼"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1400"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:30",
+       "PortID": "TW062",
+       "PortName": {
+        "En": "Hua Islet",
+        "Zh_tw": "花嶼"
+       },
+       "StopSequence": 1,
+       "TravelTime": 60
+      },
+      {
+       "ArrivalTime": "16:30",
+       "DepartureTime": "",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1530"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2029/12/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96402002",
+   "RouteID": "2040",
+   "RouteName": {
+    "En": "Wangan-Jiangjiyuenyu",
+    "Zh_tw": "望安漁港-將軍漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 5
+      },
+      {
+       "ArrivalTime": "07:55",
+       "DepartureTime": "",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0750"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:20",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 5
+      },
+      {
+       "ArrivalTime": "09:25",
+       "DepartureTime": "",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0920"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "10:40",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 5
+      },
+      {
+       "ArrivalTime": "10:45",
+       "DepartureTime": "",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1040"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:15",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 5
+      },
+      {
+       "ArrivalTime": "13:20",
+       "DepartureTime": "",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1315"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:00",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 5
+      },
+      {
+       "ArrivalTime": "17:05",
+       "DepartureTime": "",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1700"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2029/12/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96402002",
+   "RouteID": "2040",
+   "RouteName": {
+    "En": "Wangan-Jiangjiyuenyu",
+    "Zh_tw": "望安漁港-將軍漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "08:00",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "08:10",
+       "DepartureTime": "",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0800"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "09:40",
+       "DepartureTime": "",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0930"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "10:50",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "11:00",
+       "DepartureTime": "",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1050"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:25",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "13:35",
+       "DepartureTime": "",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1325"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:10",
+       "PortID": "TW030",
+       "PortName": {
+        "En": "Penghu Jiang Jiyuen Port",
+        "Zh_tw": "澎湖將軍南漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 10
+      },
+      {
+       "ArrivalTime": "17:20",
+       "DepartureTime": "",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1710"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/10/01",
+   "ExpireDate": "2036/10/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2041",
+   "RouteName": {
+    "En": "Chongguang-Dachang",
+    "Zh_tw": "重光漁港-大倉漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:00",
+       "PortID": "TW045",
+       "PortName": {
+        "En": "Penghu Dachan Port",
+        "Zh_tw": "澎湖大倉漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "07:15",
+       "DepartureTime": "",
+       "PortID": "TW046",
+       "PortName": {
+        "En": "Penghu Chongguang Port",
+        "Zh_tw": "澎湖重光漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0700"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "15:00",
+       "PortID": "TW045",
+       "PortName": {
+        "En": "Penghu Dachan Port",
+        "Zh_tw": "澎湖大倉漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "15:15",
+       "DepartureTime": "",
+       "PortID": "TW046",
+       "PortName": {
+        "En": "Penghu Chongguang Port",
+        "Zh_tw": "澎湖重光漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1500"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/10/01",
+   "ExpireDate": "2036/10/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2041",
+   "RouteName": {
+    "En": "Chongguang-Dachang",
+    "Zh_tw": "重光漁港-大倉漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:00",
+       "PortID": "TW046",
+       "PortName": {
+        "En": "Penghu Chongguang Port",
+        "Zh_tw": "澎湖重光漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "11:15",
+       "DepartureTime": "",
+       "PortID": "TW045",
+       "PortName": {
+        "En": "Penghu Dachan Port",
+        "Zh_tw": "澎湖大倉漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1100"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:30",
+       "PortID": "TW046",
+       "PortName": {
+        "En": "Penghu Chongguang Port",
+        "Zh_tw": "澎湖重光漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "17:45",
+       "DepartureTime": "",
+       "PortID": "TW045",
+       "PortName": {
+        "En": "Penghu Dachan Port",
+        "Zh_tw": "澎湖大倉漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1730"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2036/01/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2042",
+   "RouteName": {
+    "En": "Citou-Yuanbei",
+    "Zh_tw": "岐頭漁港-員貝漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "06:30",
+       "PortID": "TW044",
+       "PortName": {
+        "En": "Penghu Yuanbei Port",
+        "Zh_tw": "澎湖員貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "06:45",
+       "DepartureTime": "",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0630"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TW044",
+       "PortName": {
+        "En": "Penghu Yuanbei Port",
+        "Zh_tw": "澎湖員貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 20
+      },
+      {
+       "ArrivalTime": "13:50",
+       "DepartureTime": "",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1330"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:10",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "17:25",
+       "DepartureTime": "",
+       "PortID": "TW044",
+       "PortName": {
+        "En": "Penghu Yuanbei Port",
+        "Zh_tw": "澎湖員貝漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1710"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:00",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "11:15",
+       "DepartureTime": "",
+       "PortID": "TW044",
+       "PortName": {
+        "En": "Penghu Yuanbei Port",
+        "Zh_tw": "澎湖員貝漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "2042"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2036/01/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2042",
+   "RouteName": {
+    "En": "Citou-Yuanbei",
+    "Zh_tw": "岐頭漁港-員貝漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:00",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "11:15",
+       "DepartureTime": "",
+       "PortID": "TW044",
+       "PortName": {
+        "En": "Penghu Yuanbei Port",
+        "Zh_tw": "澎湖員貝漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1100"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:10",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 15
+      },
+      {
+       "ArrivalTime": "17:25",
+       "DepartureTime": "",
+       "PortID": "TW044",
+       "PortName": {
+        "En": "Penghu Yuanbei Port",
+        "Zh_tw": "澎湖員貝漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "17:10"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/10/01",
+   "ExpireDate": "2036/10/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2043",
+   "RouteName": {
+    "En": "Citou-Niaoyu",
+    "Zh_tw": "岐頭漁港-鳥嶼漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:00",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "07:25",
+       "DepartureTime": "",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0700"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:40",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "08:05",
+       "DepartureTime": "",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0740"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 20
+      },
+      {
+       "ArrivalTime": "13:50",
+       "DepartureTime": "",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1330"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:30",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "16:55",
+       "DepartureTime": "",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1630"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/10/01",
+   "ExpireDate": "2036/10/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2043",
+   "RouteName": {
+    "En": "Citou-Niaoyu",
+    "Zh_tw": "岐頭漁港-鳥嶼漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:15",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "07:40",
+       "DepartureTime": "",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0715"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:30",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "11:55",
+       "DepartureTime": "",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1130"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:00",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "16:25",
+       "DepartureTime": "",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1600"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "ServiceTag": "每周五17:10開航",
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:00",
+       "PortID": "TW042",
+       "PortName": {
+        "En": "Penghu Citou Port",
+        "Zh_tw": "澎湖岐頭漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "17:25",
+       "DepartureTime": "",
+       "PortID": "TW043",
+       "PortName": {
+        "En": "Penghu Niaoyu Port",
+        "Zh_tw": "澎湖鳥嶼漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1700"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/10/01",
+   "ExpireDate": "2036/10/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2044",
+   "RouteName": {
+    "En": "Chihkan-Jibei",
+    "Zh_tw": "赤崁漁港-吉貝漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "06:15",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "06:40",
+       "DepartureTime": "",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0615"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:00",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "07:25",
+       "DepartureTime": "",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0700"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "11:15",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "11:40",
+       "DepartureTime": "",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1115"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "13:55",
+       "DepartureTime": "",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1330"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "ServiceTag": "每周五17:00開航",
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "16:30",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "16:55",
+       "DepartureTime": "",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1630"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "ServiceTag": "每周五17:30開航",
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:00",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "17:25",
+       "DepartureTime": "",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1700"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/10/01",
+   "ExpireDate": "2036/10/01",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96922355",
+   "RouteID": "2044",
+   "RouteName": {
+    "En": "Chihkan-Jibei",
+    "Zh_tw": "赤崁漁港-吉貝漁港"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "07:00",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "07:25",
+       "DepartureTime": "",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0700"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "13:55",
+       "DepartureTime": "",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1330"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 0,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:00",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "17:25",
+       "DepartureTime": "",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1700"
+    },
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 0,
+      "NationalHolidays": 0,
+      "Saturday": 0,
+      "Sunday": 0,
+      "Thursday": 0,
+      "Tuesday": 0,
+      "Wednesday": 0
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "17:30",
+       "PortID": "TW027",
+       "PortName": {
+        "En": "Ceiba",
+        "Zh_tw": "吉貝漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 25
+      },
+      {
+       "ArrivalTime": "17:55",
+       "DepartureTime": "",
+       "PortID": "TW028",
+       "PortName": {
+        "En": "Chihkan",
+        "Zh_tw": "赤崁漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1730"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2037/05/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96402002",
+   "RouteID": "2047",
+   "RouteName": {
+    "En": "Makung-Wangan-Dongyuping-Dongji",
+    "Zh_tw": "馬公-望安-東坪-東吉"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:00",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 185
+      },
+      {
+       "ArrivalTime": "12:05",
+       "DepartureTime": "",
+       "PortID": "TW021",
+       "PortName": {
+        "En": "Dongji Island",
+        "Zh_tw": "東吉港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0900"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2037/05/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96402002",
+   "RouteID": "2047",
+   "RouteName": {
+    "En": "Makung-Wangan-Dongyuping-Dongji",
+    "Zh_tw": "馬公-望安-東坪-東吉"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "12:15",
+       "PortID": "TW021",
+       "PortName": {
+        "En": "Dongji Island",
+        "Zh_tw": "東吉港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 165
+      },
+      {
+       "ArrivalTime": "15:00",
+       "DepartureTime": "",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "1215"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/06/01",
+   "ExpireDate": "2027/06/30",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/12/01",
+   "ExpireDate": "2027/12/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/02/01",
+   "ExpireDate": "2027/02/28",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/08/01",
+   "ExpireDate": "2027/08/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/03/01",
+   "ExpireDate": "2027/03/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/10/01",
+   "ExpireDate": "2027/10/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/11/01",
+   "ExpireDate": "2027/11/30",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/04/01",
+   "ExpireDate": "2027/04/30",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/09/01",
+   "ExpireDate": "2027/09/30",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/05/01",
+   "ExpireDate": "2027/05/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2026/12/01",
+   "ExpireDate": "2026/12/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/07/01",
+   "ExpireDate": "2027/07/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 0,
+   "EffectiveDate": "2027/01/01",
+   "ExpireDate": "2027/01/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "09:30",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "10:20",
+       "DepartureTime": "10:50",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "11:35",
+       "DepartureTime": "",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2027/01/01",
+   "ExpireDate": "2027/01/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "14:15",
+       "DepartureTime": "14:30",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "15:20",
+       "DepartureTime": "",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2027/08/01",
+   "ExpireDate": "2027/08/31",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "14:15",
+       "DepartureTime": "14:30",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "15:20",
+       "DepartureTime": "",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  },
+  {
+   "Direction": 1,
+   "EffectiveDate": "2027/02/01",
+   "ExpireDate": "2027/02/28",
+   "Frequencies": [],
+   "OperatorID": "PENPEN-BR96575876",
+   "RouteID": "NANHAI",
+   "RouteName": {
+    "En": "TWMZG03-TWTNM-TWCMJ",
+    "Zh_tw": "馬公-望安-七美"
+   },
+   "TimeTables": [
+    {
+     "ServiceDay": {
+      "Friday": 1,
+      "Monday": 1,
+      "NationalHolidays": 1,
+      "Saturday": 1,
+      "Sunday": 1,
+      "Thursday": 1,
+      "Tuesday": 1,
+      "Wednesday": 1
+     },
+     "StopTimes": [
+      {
+       "ArrivalTime": "",
+       "DepartureTime": "13:30",
+       "PortID": "TWCMJ",
+       "PortName": {
+        "En": "Chi Mei",
+        "Zh_tw": "澎湖七美漁港"
+       },
+       "StopSequence": 1,
+       "TravelTime": 45
+      },
+      {
+       "ArrivalTime": "14:15",
+       "DepartureTime": "14:30",
+       "PortID": "TWWOT",
+       "PortName": {
+        "En": "Wonan",
+        "Zh_tw": "望安港"
+       },
+       "StopSequence": 2,
+       "TravelTime": 50
+      },
+      {
+       "ArrivalTime": "15:20",
+       "DepartureTime": "",
+       "PortID": "TWMZG03",
+       "PortName": {
+        "En": "Makung 3rd Port",
+        "Zh_tw": "馬公第三漁港"
+       },
+       "StopSequence": 3,
+       "TravelTime": 0
+      }
+     ],
+     "TripID": "0011"
+    }
+   ]
+  }
+ ],
+ "SrcUpdateInterval": -1,
+ "SrcUpdateTime": "2026-12-18T10:00:52+08:00",
+ "UpdateInterval": -1,
+ "UpdateTime": "2026-12-18T11:00:52+08:00",
+ "VersionID": 136
+}

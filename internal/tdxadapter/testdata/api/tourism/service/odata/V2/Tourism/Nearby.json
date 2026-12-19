@@ -1,0 +1,11 @@
+{"RelationClass":"Nearby","UpdateTime":"2026-12-21T07:00:00+08:00",
+ "RelatedBusStops":[
+  {"StopUID":"TPE15315","StopID":"15315","StopName":"臺北車站(忠孝)","PositionLat":25.0465,"PositionLon":121.5175},
+  {"StopUID":"TPE15316","StopID":"15316","StopName":"臺北車站(忠孝)","PositionLat":25.0465,"PositionLon":121.5175},
+  {"StopUID":"TPE15250","StopID":"15250","StopName":"臺北車站(忠孝)","PositionLat":25.0467,"PositionLon":121.5180},
+  {"StopUID":"TPE99999","StopID":"99999","StopName":"很遠的站","PositionLat":25.0600,"PositionLon":121.5400}],
+ "RelatedMetroStations":[{"StationUID":"TRTC-R10","StationID":"R10","StationName":"台北車站","PositionLat":25.0461,"PositionLon":121.5174}],
+ "RelatedTraRailStations":[{"StationUID":"TRA-1000","StationID":"1000","StationName":"臺北","PositionLat":25.0478,"PositionLon":121.5170}],
+ "RelatedBikeStations":[{"StationUID":"TPE500101001","StationID":"500101001","StationName":"YouBike2.0_捷運台北車站","PositionLat":25.0470,"PositionLon":121.5165}],
+ "RelatedAttractions":[{"AttractionID":"C1_1","AttractionName":"國立臺灣博物館","PositionLat":25.0428,"PositionLon":121.5150}],
+ "RelatedRestaurants":null}

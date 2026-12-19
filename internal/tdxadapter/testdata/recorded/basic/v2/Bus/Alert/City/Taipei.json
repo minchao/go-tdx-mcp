@@ -1,0 +1,5376 @@
+[
+ {
+  "AlertID": "20892",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-0900-4",
+  "Effect": 1,
+  "EndTime": "2026-12-20T09:00:00+08:00",
+  "PublishTime": "2026-12-10T15:32:08+08:00",
+  "Scope": {
+   "Routes": [
+    {
+     "Direction": 0,
+     "RouteID": "11851",
+     "RouteName": {
+      "En": "276",
+      "Zh_tw": "276"
+     }
+    }
+   ],
+   "Stops": [
+    {
+     "StationID": "1541",
+     "StopID": "12178",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "50160",
+     "StopID": "12180",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "16005",
+     "StopID": "12182",
+     "StopName": {
+      "En": "NanJing-SanMin Intersection",
+      "Zh_tw": "南京三民路口"
+     }
+    },
+    {
+     "StationID": "16006",
+     "StopID": "12184",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "4097",
+     "StopID": "12204",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "16264",
+     "StopID": "12206",
+     "StopName": {
+      "En": "Tatung Company (Qingguang Market)",
+      "Zh_tw": "大同公司(晴光市場)"
+     }
+    },
+    {
+     "StationID": "1169",
+     "StopID": "12208",
+     "StopName": {
+      "En": "Tatung U.",
+      "Zh_tw": "大同大學"
+     }
+    },
+    {
+     "StationID": "101",
+     "StopID": "12210",
+     "StopName": {
+      "En": "Taipei Fine Arts Museum",
+      "Zh_tw": "臺北市立美術館"
+     }
+    },
+    {
+     "StationID": "16029",
+     "StopID": "12281",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "16030",
+     "StopID": "12282",
+     "StopName": {
+      "En": "NanJing-SanMin Intersection",
+      "Zh_tw": "南京三民路口"
+     }
+    },
+    {
+     "StationID": "1545",
+     "StopID": "12283",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "1542",
+     "StopID": "12284",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "4740",
+     "StopID": "124205",
+     "StopName": {
+      "En": "CHING-KUO Chihai Cultural Park",
+      "Zh_tw": "經國七海文化園區"
+     }
+    },
+    {
+     "StationID": "16029",
+     "StopID": "13129",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "16030",
+     "StopID": "13130",
+     "StopName": {
+      "En": "NanJing-SanMin Intersection",
+      "Zh_tw": "南京三民路口"
+     }
+    },
+    {
+     "StationID": "1545",
+     "StopID": "13131",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "1542",
+     "StopID": "13132",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "1541",
+     "StopID": "13186",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "50160",
+     "StopID": "13188",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "16005",
+     "StopID": "13190",
+     "StopName": {
+      "En": "NanJing-SanMin Intersection",
+      "Zh_tw": "南京三民路口"
+     }
+    },
+    {
+     "StationID": "16006",
+     "StopID": "13192",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "1548",
+     "StopID": "13194",
+     "StopName": {
+      "En": "Nanjing \u0026 Dunhua Intersection (Taipei Arena)",
+      "Zh_tw": "南京敦化路口(小巨蛋)"
+     }
+    },
+    {
+     "StationID": "4097",
+     "StopID": "13208",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "16264",
+     "StopID": "13210",
+     "StopName": {
+      "En": "Tatung Company (Qingguang Market)",
+      "Zh_tw": "大同公司(晴光市場)"
+     }
+    },
+    {
+     "StationID": "1169",
+     "StopID": "13212",
+     "StopName": {
+      "En": "Tatung U.",
+      "Zh_tw": "大同大學"
+     }
+    },
+    {
+     "StationID": "101",
+     "StopID": "13214",
+     "StopName": {
+      "En": "Taipei Fine Arts Museum",
+      "Zh_tw": "臺北市立美術館"
+     }
+    },
+    {
+     "StationID": "4098",
+     "StopID": "13268",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1000112",
+     "StopID": "13269",
+     "StopName": {
+      "En": "Minquan and Jilin Intersection",
+      "Zh_tw": "民權吉林路口"
+     }
+    },
+    {
+     "StationID": "6707",
+     "StopID": "13270",
+     "StopName": {
+      "En": "MRT Xingtian Temple Sta. (Songjiang Rd.)",
+      "Zh_tw": "捷運行天宮站(松江路)"
+     }
+    },
+    {
+     "StationID": "1294",
+     "StopID": "13271",
+     "StopName": {
+      "En": "ChangChun\u0026SongJiang Intersection",
+      "Zh_tw": "長春松江路口"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-10T15:32:08+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-0900-4",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20970",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "臺北最High新年城-2027跨年晚會(3)0000-0300",
+  "Effect": 1,
+  "EndTime": "2027-01-01T03:00:00+08:00",
+  "PublishTime": "2026-12-17T16:13:00+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2027",
+     "StopID": "11648",
+     "StopName": {
+      "En": "Baoqing Rd.",
+      "Zh_tw": "寶慶路"
+     }
+    },
+    {
+     "StationID": "6685",
+     "StopID": "11650",
+     "StopName": {
+      "En": "Hengyang Rd. Entrance",
+      "Zh_tw": "衡陽路口"
+     }
+    },
+    {
+     "StationID": "1165603382",
+     "StopID": "11652",
+     "StopName": {
+      "En": "Taiwan Museum (Xiangyang)",
+      "Zh_tw": "博物館(襄陽)"
+     }
+    },
+    {
+     "StationID": "1994",
+     "StopID": "11654",
+     "StopName": {
+      "En": "MRT NTU Hospital Station",
+      "Zh_tw": "捷運台大醫院站"
+     }
+    },
+    {
+     "StationID": "1165604850",
+     "StopID": "11726",
+     "StopName": {
+      "En": "Chongqing S. Road Sec. 1",
+      "Zh_tw": "重慶南路一段"
+     }
+    },
+    {
+     "StationID": "1848",
+     "StopID": "11727",
+     "StopName": {
+      "En": "2/28 Peace Park",
+      "Zh_tw": "二二八和平公園"
+     }
+    },
+    {
+     "StationID": "2002",
+     "StopID": "11728",
+     "StopName": {
+      "En": "Boai Rd.",
+      "Zh_tw": "博愛路"
+     }
+    },
+    {
+     "StationID": "1000108",
+     "StopID": "11729",
+     "StopName": {
+      "En": "Taipei Post Office",
+      "Zh_tw": "臺北郵局"
+     }
+    },
+    {
+     "StationID": "1891",
+     "StopID": "181708",
+     "StopName": {
+      "En": "Taipei Main Station (Chongqing)",
+      "Zh_tw": "臺北車站(重慶)"
+     }
+    },
+    {
+     "StationID": "1975",
+     "StopID": "192124",
+     "StopName": {
+      "En": "Xiaonanmen",
+      "Zh_tw": "小南門"
+     }
+    },
+    {
+     "StationID": "1926",
+     "StopID": "192125",
+     "StopName": {
+      "En": "TCUH, Heping Branch",
+      "Zh_tw": "聯合醫院和平院區"
+     }
+    },
+    {
+     "StationID": "4606",
+     "StopID": "192126",
+     "StopName": {
+      "En": "Dapu St.",
+      "Zh_tw": "大埔街"
+     }
+    },
+    {
+     "StationID": "4145",
+     "StopID": "192127",
+     "StopName": {
+      "En": "Shaan Village",
+      "Zh_tw": "廈安里"
+     }
+    },
+    {
+     "StationID": "1777",
+     "StopID": "192128",
+     "StopName": {
+      "En": "Nanjichang Apartment",
+      "Zh_tw": "南機場公寓"
+     }
+    },
+    {
+     "StationID": "1743",
+     "StopID": "192129",
+     "StopName": {
+      "En": "Zhonghua and Nanhai Intersection",
+      "Zh_tw": "中華南海路口"
+     }
+    },
+    {
+     "StationID": "1788",
+     "StopID": "192130",
+     "StopName": {
+      "En": "Guoxing Rd. Entrance",
+      "Zh_tw": "國興路口"
+     }
+    },
+    {
+     "StationID": "1748",
+     "StopID": "192131",
+     "StopName": {
+      "En": "Guting Junior High School",
+      "Zh_tw": "古亭國中"
+     }
+    },
+    {
+     "StationID": "1817",
+     "StopID": "192132",
+     "StopName": {
+      "En": "Wanhua Hospital",
+      "Zh_tw": "萬華醫院"
+     }
+    },
+    {
+     "StationID": "1790",
+     "StopID": "192134",
+     "StopName": {
+      "En": "Guoxing Rd. Entrance 1",
+      "Zh_tw": "國興路口一"
+     }
+    },
+    {
+     "StationID": "4602",
+     "StopID": "192135",
+     "StopName": {
+      "En": "Guoxing Rd. Entrance",
+      "Zh_tw": "國興路口"
+     }
+    },
+    {
+     "StationID": "4603",
+     "StopID": "192136",
+     "StopName": {
+      "En": "Zhonghua and Nanhai Intersection",
+      "Zh_tw": "中華南海路口"
+     }
+    },
+    {
+     "StationID": "4604",
+     "StopID": "192137",
+     "StopName": {
+      "En": "Nanjichang Apartment",
+      "Zh_tw": "南機場公寓"
+     }
+    },
+    {
+     "StationID": "4605",
+     "StopID": "192138",
+     "StopName": {
+      "En": "Shaan Village",
+      "Zh_tw": "廈安里"
+     }
+    },
+    {
+     "StationID": "1737",
+     "StopID": "192139",
+     "StopName": {
+      "En": "Dapu St.",
+      "Zh_tw": "大埔街"
+     }
+    },
+    {
+     "StationID": "1165604845",
+     "StopID": "192140",
+     "StopName": {
+      "En": "TCUH, Heping Branch",
+      "Zh_tw": "聯合醫院和平院區"
+     }
+    },
+    {
+     "StationID": "50040",
+     "StopID": "192142",
+     "StopName": {
+      "En": "MRT Ximen Sta.",
+      "Zh_tw": "捷運西門站"
+     }
+    },
+    {
+     "StationID": "20405",
+     "StopID": "199228",
+     "StopName": {
+      "En": "Youth Park (Traffic Teaching Area)",
+      "Zh_tw": "青年公園(交通教學區)"
+     }
+    },
+    {
+     "StationID": "20406",
+     "StopID": "199229",
+     "StopName": {
+      "En": "Youth Park",
+      "Zh_tw": "青年公園(馬場町)"
+     }
+    },
+    {
+     "StationID": "1165604787",
+     "StopID": "199230",
+     "StopName": {
+      "En": "Qingnian Social Housing",
+      "Zh_tw": "青年社宅"
+     }
+    },
+    {
+     "StationID": "4644",
+     "StopID": "199231",
+     "StopName": {
+      "En": "Qingnian Rd.",
+      "Zh_tw": "青年路"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-17T16:13:00+08:00",
+  "StartTime": "2027-01-01T00:00:00+08:00",
+  "Status": 2,
+  "Title": "臺北最High新年城-2027跨年晚會(3)0000-0300",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20904",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-0900-6",
+  "Effect": 1,
+  "EndTime": "2026-12-20T09:00:00+08:00",
+  "PublishTime": "2026-12-11T15:01:07+08:00",
+  "Scope": {
+   "Routes": [
+    {
+     "Direction": 0,
+     "RouteID": "10278",
+     "RouteName": {
+      "En": "669",
+      "Zh_tw": "669"
+     }
+    }
+   ],
+   "Stops": [
+    {
+     "StationID": "2320",
+     "StopID": "12494",
+     "StopName": {
+      "En": "MRT Technology Building Station",
+      "Zh_tw": "捷運科技大樓站"
+     }
+    },
+    {
+     "StationID": "6997",
+     "StopID": "12496",
+     "StopName": {
+      "En": "Kaiping Culinary School",
+      "Zh_tw": "開平餐飲學校"
+     }
+    },
+    {
+     "StationID": "6996",
+     "StopID": "12498",
+     "StopName": {
+      "En": "Daan Vocational High School (MRT Daan Sta.)",
+      "Zh_tw": "大安高工(捷運大安站)"
+     }
+    },
+    {
+     "StationID": "6995",
+     "StopID": "12500",
+     "StopName": {
+      "En": "MRT Daan Sta. (Fuxing)",
+      "Zh_tw": "捷運大安站(復興)"
+     }
+    },
+    {
+     "StationID": "6994",
+     "StopID": "12502",
+     "StopName": {
+      "En": "Dongfeng \u0026 Fuxing Intersection",
+      "Zh_tw": "東豐復興路口"
+     }
+    },
+    {
+     "StationID": "2218",
+     "StopID": "12504",
+     "StopName": {
+      "En": "TCUH, Renai Branch",
+      "Zh_tw": "聯合醫院仁愛院區"
+     }
+    },
+    {
+     "StationID": "6993",
+     "StopID": "12506",
+     "StopName": {
+      "En": "MRT Zhongxiao Fuxing Sta.",
+      "Zh_tw": "捷運忠孝復興站"
+     }
+    },
+    {
+     "StationID": "6992",
+     "StopID": "12507",
+     "StopName": {
+      "En": "Fuxing S. Rd. (Zhonglun Village)",
+      "Zh_tw": "復興南路(中崙里)"
+     }
+    },
+    {
+     "StationID": "1000237",
+     "StopID": "12508",
+     "StopName": {
+      "En": "Zhima Building",
+      "Zh_tw": "芝麻大廈"
+     }
+    },
+    {
+     "StationID": "1000238",
+     "StopID": "12509",
+     "StopName": {
+      "En": "MRT Nanjing Fuxing Station",
+      "Zh_tw": "捷運南京復興站"
+     }
+    },
+    {
+     "StationID": "2200",
+     "StopID": "12582",
+     "StopName": {
+      "En": "Fuxing S. Rd. (Pitou Village)",
+      "Zh_tw": "復興南路(埤頭里)"
+     }
+    },
+    {
+     "StationID": "1165604767",
+     "StopID": "12583",
+     "StopName": {
+      "En": "MRT Zhongxiao Fuxing Sta.",
+      "Zh_tw": "捷運忠孝復興站"
+     }
+    },
+    {
+     "StationID": "2351",
+     "StopID": "12584",
+     "StopName": {
+      "En": "Huaisheng Junior High School",
+      "Zh_tw": "懷生國中"
+     }
+    },
+    {
+     "StationID": "2349",
+     "StopID": "12585",
+     "StopName": {
+      "En": "TCUH, Renai Branch",
+      "Zh_tw": "聯合醫院仁愛院區"
+     }
+    },
+    {
+     "StationID": "2257",
+     "StopID": "12586",
+     "StopName": {
+      "En": "Dongfeng \u0026 Fuxing Intersection",
+      "Zh_tw": "東豐復興路口"
+     }
+    },
+    {
+     "StationID": "2183",
+     "StopID": "12587",
+     "StopName": {
+      "En": "Daan Vocational High School (MRT Daan Sta.)",
+      "Zh_tw": "大安高工(捷運大安站)"
+     }
+    },
+    {
+     "StationID": "2330",
+     "StopID": "12588",
+     "StopName": {
+      "En": "Kaiping Culinary School",
+      "Zh_tw": "開平餐飲學校"
+     }
+    },
+    {
+     "StationID": "1000231",
+     "StopID": "12589",
+     "StopName": {
+      "En": "MRT Technology Building Sta.",
+      "Zh_tw": "捷運科技大樓站"
+     }
+    },
+    {
+     "StationID": "1488",
+     "StopID": "12612",
+     "StopName": {
+      "En": "Bade \u0026 Dunhua Intersection",
+      "Zh_tw": "八德敦化路口"
+     }
+    },
+    {
+     "StationID": "13109",
+     "StopID": "12613",
+     "StopName": {
+      "En": "Civic Blvd. and Dunhua Intersection",
+      "Zh_tw": "市民敦化路口"
+     }
+    },
+    {
+     "StationID": "2262",
+     "StopID": "12614",
+     "StopName": {
+      "En": "ZhongXiao-DunHua Intersection",
+      "Zh_tw": "忠孝敦化路口"
+     }
+    },
+    {
+     "StationID": "13111",
+     "StopID": "12615",
+     "StopName": {
+      "En": "Renai and Dunhua Intersection",
+      "Zh_tw": "仁愛敦化路口"
+     }
+    },
+    {
+     "StationID": "13112",
+     "StopID": "12616",
+     "StopName": {
+      "En": "Xinyi \u0026 Dunhua Intersection",
+      "Zh_tw": "信義敦化路口"
+     }
+    },
+    {
+     "StationID": "1165610330",
+     "StopID": "12617",
+     "StopName": {
+      "En": "Daan Junior High School",
+      "Zh_tw": "大安國中"
+     }
+    },
+    {
+     "StationID": "2241",
+     "StopID": "12618",
+     "StopName": {
+      "En": "Chenggong Public Housing",
+      "Zh_tw": "成功國宅"
+     }
+    },
+    {
+     "StationID": "13115",
+     "StopID": "12619",
+     "StopName": {
+      "En": "Fengchu Park",
+      "Zh_tw": "鳳雛公園"
+     }
+    },
+    {
+     "StationID": "2345",
+     "StopID": "12642",
+     "StopName": {
+      "En": "Longmen Jr. High School (Heping)",
+      "Zh_tw": "龍門國中(和平)"
+     }
+    },
+    {
+     "StationID": "2327",
+     "StopID": "12644",
+     "StopName": {
+      "En": "Fuxing S. Rd. Entrance",
+      "Zh_tw": "復興南路口"
+     }
+    },
+    {
+     "StationID": "2300",
+     "StopID": "12646",
+     "StopName": {
+      "En": "National Taipei University of Education",
+      "Zh_tw": "國立臺北教育大學"
+     }
+    },
+    {
+     "StationID": "2267",
+     "StopID": "12648",
+     "StopName": {
+      "En": "Wolong St.",
+      "Zh_tw": "臥龍街"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-11T15:01:07+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-0900-6",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20897",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-0900-5",
+  "Effect": 1,
+  "EndTime": "2026-12-20T09:00:00+08:00",
+  "PublishTime": "2026-12-10T16:56:35+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2070",
+     "StopID": "13694",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "13695",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "1541",
+     "StopID": "13699",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "50160",
+     "StopID": "13700",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "50003",
+     "StopID": "13701",
+     "StopName": {
+      "En": "Xisong Elementary School",
+      "Zh_tw": "西松國小"
+     }
+    },
+    {
+     "StationID": "50006",
+     "StopID": "13702",
+     "StopName": {
+      "En": "Sanmin and Jiankang Intersection (Xisong High School)",
+      "Zh_tw": "三民健康路口(西松高中)"
+     }
+    },
+    {
+     "StationID": "10404",
+     "StopID": "13703",
+     "StopName": {
+      "En": "SanMin Rd. Entrance",
+      "Zh_tw": "三民路"
+     }
+    },
+    {
+     "StationID": "1000074",
+     "StopID": "13704",
+     "StopName": {
+      "En": "Minsheng Activity Center",
+      "Zh_tw": "民生社區活動中心"
+     }
+    },
+    {
+     "StationID": "1000075",
+     "StopID": "13705",
+     "StopName": {
+      "En": "Lianhe Village 2",
+      "Zh_tw": "聯合二村"
+     }
+    },
+    {
+     "StationID": "10408",
+     "StopID": "13706",
+     "StopName": {
+      "En": "Jieshou Junior High School",
+      "Zh_tw": "介壽國中"
+     }
+    },
+    {
+     "StationID": "10421",
+     "StopID": "13707",
+     "StopName": {
+      "En": "Civil Service Housing",
+      "Zh_tw": "公教住宅"
+     }
+    },
+    {
+     "StationID": "4097",
+     "StopID": "13715",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "16264",
+     "StopID": "13716",
+     "StopName": {
+      "En": "Tatung Company (Qingguang Market)",
+      "Zh_tw": "大同公司(晴光市場)"
+     }
+    },
+    {
+     "StationID": "1169",
+     "StopID": "13717",
+     "StopName": {
+      "En": "Tatung U.",
+      "Zh_tw": "大同大學"
+     }
+    },
+    {
+     "StationID": "101",
+     "StopID": "13718",
+     "StopName": {
+      "En": "Taipei Fine Arts Museum",
+      "Zh_tw": "臺北市立美術館"
+     }
+    },
+    {
+     "StationID": "1495",
+     "StopID": "13776",
+     "StopName": {
+      "En": "Civil Service Housing",
+      "Zh_tw": "公教住宅"
+     }
+    },
+    {
+     "StationID": "1497",
+     "StopID": "13777",
+     "StopName": {
+      "En": "Jieshou Junior High School",
+      "Zh_tw": "介壽國中"
+     }
+    },
+    {
+     "StationID": "1597",
+     "StopID": "13778",
+     "StopName": {
+      "En": "Lianhe Village 2",
+      "Zh_tw": "聯合二村"
+     }
+    },
+    {
+     "StationID": "1506",
+     "StopID": "13779",
+     "StopName": {
+      "En": "Minsheng Activity Center",
+      "Zh_tw": "民生社區活動中心"
+     }
+    },
+    {
+     "StationID": "1492",
+     "StopID": "13780",
+     "StopName": {
+      "En": "SanMin Rd. Entrance",
+      "Zh_tw": "三民路"
+     }
+    },
+    {
+     "StationID": "1489",
+     "StopID": "13781",
+     "StopName": {
+      "En": "Sanmin and Jiankang Intersection (Xisong High School)",
+      "Zh_tw": "三民健康路口(西松高中)"
+     }
+    },
+    {
+     "StationID": "1521",
+     "StopID": "13782",
+     "StopName": {
+      "En": "Xisong Elementary School",
+      "Zh_tw": "西松國小"
+     }
+    },
+    {
+     "StationID": "1545",
+     "StopID": "13783",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "1542",
+     "StopID": "13784",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "2069",
+     "StopID": "13787",
+     "StopName": {
+      "En": "City Hall",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2105",
+     "StopID": "13788",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "8672",
+     "StopID": "138440",
+     "StopName": {
+      "En": "Fuhua Market",
+      "Zh_tw": "福華商場"
+     }
+    },
+    {
+     "StationID": "6682",
+     "StopID": "14454",
+     "StopName": {
+      "En": "Renai and Xinsheng Intersection",
+      "Zh_tw": "仁愛新生路口"
+     }
+    },
+    {
+     "StationID": "2264",
+     "StopID": "14456",
+     "StopName": {
+      "En": "MRT Zhongxiao Xinsheng Sta.",
+      "Zh_tw": "捷運忠孝新生站"
+     }
+    },
+    {
+     "StationID": "6683",
+     "StopID": "14458",
+     "StopName": {
+      "En": "Guanghua Market",
+      "Zh_tw": "光華商場"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-10T16:56:35+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-0900-5",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20891",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-0900-3",
+  "Effect": 1,
+  "EndTime": "2026-12-20T09:00:00+08:00",
+  "PublishTime": "2026-12-10T14:41:19+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "1000398",
+     "StopID": "10042",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1235",
+     "StopID": "10044",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "4098",
+     "StopID": "10046",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1000112",
+     "StopID": "10048",
+     "StopName": {
+      "En": "Minquan and Jilin Intersection",
+      "Zh_tw": "民權吉林路口"
+     }
+    },
+    {
+     "StationID": "1239",
+     "StopID": "10050",
+     "StopName": {
+      "En": "Minquan and Songjiang Intersection",
+      "Zh_tw": "民權松江路口"
+     }
+    },
+    {
+     "StationID": "1242",
+     "StopID": "10052",
+     "StopName": {
+      "En": "Minquan \u0026 Jianguo Intersection",
+      "Zh_tw": "民權建國路口"
+     }
+    },
+    {
+     "StationID": "1000186",
+     "StopID": "10054",
+     "StopName": {
+      "En": "Minquan and Longjiang Intersection",
+      "Zh_tw": "民權龍江路口"
+     }
+    },
+    {
+     "StationID": "1574",
+     "StopID": "10058",
+     "StopName": {
+      "En": "MRT Zhongshan Junior High School Sta.",
+      "Zh_tw": "捷運中山國中站"
+     }
+    },
+    {
+     "StationID": "1523",
+     "StopID": "10060",
+     "StopName": {
+      "En": "Minsheng \u0026 Fuxing Intersection",
+      "Zh_tw": "民生復興路口"
+     }
+    },
+    {
+     "StationID": "1561",
+     "StopID": "10062",
+     "StopName": {
+      "En": "Minsheng \u0026 Dunhua Intersection",
+      "Zh_tw": "民生敦化路口"
+     }
+    },
+    {
+     "StationID": "1495",
+     "StopID": "10064",
+     "StopName": {
+      "En": "Civil Service Housing",
+      "Zh_tw": "公教住宅"
+     }
+    },
+    {
+     "StationID": "1497",
+     "StopID": "10066",
+     "StopName": {
+      "En": "Jieshou Junior High School",
+      "Zh_tw": "介壽國中"
+     }
+    },
+    {
+     "StationID": "1597",
+     "StopID": "10068",
+     "StopName": {
+      "En": "Lianhe Village 2",
+      "Zh_tw": "聯合二村"
+     }
+    },
+    {
+     "StationID": "1506",
+     "StopID": "10070",
+     "StopName": {
+      "En": "Activity Center",
+      "Zh_tw": "民生社區活動中心"
+     }
+    },
+    {
+     "StationID": "1594",
+     "StopID": "10072",
+     "StopName": {
+      "En": "Guanghe New Village",
+      "Zh_tw": "廣合新村"
+     }
+    },
+    {
+     "StationID": "8671",
+     "StopID": "10074",
+     "StopName": {
+      "En": "Sanmin Elementary School",
+      "Zh_tw": "三民國小"
+     }
+    },
+    {
+     "StationID": "1503",
+     "StopID": "10076",
+     "StopName": {
+      "En": "Xinyi Village",
+      "Zh_tw": "新益里"
+     }
+    },
+    {
+     "StationID": "1507",
+     "StopID": "10078",
+     "StopName": {
+      "En": "Minsheng Junior High School",
+      "Zh_tw": "民生國中"
+     }
+    },
+    {
+     "StationID": "60133",
+     "StopID": "10080",
+     "StopName": {
+      "En": "Xindong St. Entrance",
+      "Zh_tw": "新東街口"
+     }
+    },
+    {
+     "StationID": "1000074",
+     "StopID": "10082",
+     "StopName": {
+      "En": "Activity Center",
+      "Zh_tw": "民生社區活動中心"
+     }
+    },
+    {
+     "StationID": "1000075",
+     "StopID": "10084",
+     "StopName": {
+      "En": "Lianhe Village 2",
+      "Zh_tw": "聯合二村"
+     }
+    },
+    {
+     "StationID": "10408",
+     "StopID": "10086",
+     "StopName": {
+      "En": "Jieshou Junior High School",
+      "Zh_tw": "介壽國中"
+     }
+    },
+    {
+     "StationID": "10421",
+     "StopID": "10088",
+     "StopName": {
+      "En": "Civil Service Housing",
+      "Zh_tw": "公教住宅"
+     }
+    },
+    {
+     "StationID": "1580",
+     "StopID": "10090",
+     "StopName": {
+      "En": "Fujin St. Entrance",
+      "Zh_tw": "富錦街口"
+     }
+    },
+    {
+     "StationID": "1536",
+     "StopID": "10092",
+     "StopName": {
+      "En": "Songshan Airport",
+      "Zh_tw": "松山機場"
+     }
+    },
+    {
+     "StationID": "1000393",
+     "StopID": "10094",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "60134",
+     "StopID": "10096",
+     "StopName": {
+      "En": "Minquan and Dunhua Intersection",
+      "Zh_tw": "民權敦化路口"
+     }
+    },
+    {
+     "StationID": "1000329",
+     "StopID": "10098",
+     "StopName": {
+      "En": "Minquan and Fuxing Intersection",
+      "Zh_tw": "民權復興路口"
+     }
+    },
+    {
+     "StationID": "1000184",
+     "StopID": "10100",
+     "StopName": {
+      "En": "Minquan and Longjiang Intersection",
+      "Zh_tw": "民權龍江路口"
+     }
+    },
+    {
+     "StationID": "4081",
+     "StopID": "10102",
+     "StopName": {
+      "En": "Minquan \u0026 Jianguo Intersection",
+      "Zh_tw": "民權建國路口"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-10T14:41:19+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-0900-3",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20890",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-0900-2",
+  "Effect": 1,
+  "EndTime": "2026-12-20T09:00:00+08:00",
+  "PublishTime": "2026-12-10T11:46:59+08:00",
+  "Scope": {
+   "Routes": [
+    {
+     "Direction": 0,
+     "RouteID": "11091",
+     "RouteName": {
+      "En": "37",
+      "Zh_tw": "37"
+     }
+    },
+    {
+     "Direction": 0,
+     "RouteID": "15362",
+     "RouteName": {
+      "En": "72",
+      "Zh_tw": "72"
+     }
+    }
+   ],
+   "Stops": [
+    {
+     "StationID": "1000398",
+     "StopID": "11878",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1235",
+     "StopID": "11879",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "4098",
+     "StopID": "11880",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1000112",
+     "StopID": "11881",
+     "StopName": {
+      "En": "Minquan and Jilin Intersection",
+      "Zh_tw": "民權吉林路口"
+     }
+    },
+    {
+     "StationID": "6707",
+     "StopID": "11882",
+     "StopName": {
+      "En": "MRT Xingtian Temple Sta. (Songjiang Rd.)",
+      "Zh_tw": "捷運行天宮站(松江路)"
+     }
+    },
+    {
+     "StationID": "1294",
+     "StopID": "11883",
+     "StopName": {
+      "En": "ChangChun\u0026SongJiang Intersection",
+      "Zh_tw": "長春松江路口"
+     }
+    },
+    {
+     "StationID": "1000806",
+     "StopID": "11884",
+     "StopName": {
+      "En": "MRT Songjiang Nanjing Sta.",
+      "Zh_tw": "捷運松江南京站"
+     }
+    },
+    {
+     "StationID": "1280",
+     "StopID": "11885",
+     "StopName": {
+      "En": "Changan\u0026SongJiang Intersection",
+      "Zh_tw": "長安松江路口"
+     }
+    },
+    {
+     "StationID": "6684",
+     "StopID": "11886",
+     "StopName": {
+      "En": "Guanghua Market",
+      "Zh_tw": "光華商場"
+     }
+    },
+    {
+     "StationID": "6654",
+     "StopID": "11887",
+     "StopName": {
+      "En": "Jingan Park",
+      "Zh_tw": "進安公園"
+     }
+    },
+    {
+     "StationID": "1194",
+     "StopID": "11888",
+     "StopName": {
+      "En": "Central Pictures Bade Bldg.",
+      "Zh_tw": "中影八德大樓"
+     }
+    },
+    {
+     "StationID": "1196",
+     "StopID": "11889",
+     "StopName": {
+      "En": "Zhonglun",
+      "Zh_tw": "中崙"
+     }
+    },
+    {
+     "StationID": "1214",
+     "StopID": "11890",
+     "StopName": {
+      "En": "Adventist Hospital",
+      "Zh_tw": "臺安醫院"
+     }
+    },
+    {
+     "StationID": "13109",
+     "StopID": "11891",
+     "StopName": {
+      "En": "Civic Blvd. and Dunhua Intersection",
+      "Zh_tw": "市民敦化路口"
+     }
+    },
+    {
+     "StationID": "2262",
+     "StopID": "11892",
+     "StopName": {
+      "En": "ZhongXiao-DunHua Intersection",
+      "Zh_tw": "忠孝敦化路口"
+     }
+    },
+    {
+     "StationID": "13111",
+     "StopID": "11893",
+     "StopName": {
+      "En": "Renai and Dunhua Intersection",
+      "Zh_tw": "仁愛敦化路口"
+     }
+    },
+    {
+     "StationID": "1165604826",
+     "StopID": "11894",
+     "StopName": {
+      "En": "Xinyi \u0026 Dunhua Intersection",
+      "Zh_tw": "信義敦化路口"
+     }
+    },
+    {
+     "StationID": "2113",
+     "StopID": "11895",
+     "StopName": {
+      "En": "XinYi \u0026 DaAn Intersection",
+      "Zh_tw": "信義大安路口"
+     }
+    },
+    {
+     "StationID": "2282",
+     "StopID": "11896",
+     "StopName": {
+      "En": "MRT Daan Sta. (Xinyi)",
+      "Zh_tw": "捷運大安站(信義)"
+     }
+    },
+    {
+     "StationID": "6995",
+     "StopID": "11897",
+     "StopName": {
+      "En": "MRT Daan Sta. (Fuxing)",
+      "Zh_tw": "捷運大安站(復興)"
+     }
+    },
+    {
+     "StationID": "6994",
+     "StopID": "11898",
+     "StopName": {
+      "En": "Dongfeng \u0026 Fuxing Intersection",
+      "Zh_tw": "東豐復興路口"
+     }
+    },
+    {
+     "StationID": "2218",
+     "StopID": "11899",
+     "StopName": {
+      "En": "TCUH, Renai Branch",
+      "Zh_tw": "聯合醫院仁愛院區"
+     }
+    },
+    {
+     "StationID": "6993",
+     "StopID": "11900",
+     "StopName": {
+      "En": "MRT Zhongxiao Fuxing Sta.",
+      "Zh_tw": "捷運忠孝復興站"
+     }
+    },
+    {
+     "StationID": "6992",
+     "StopID": "11901",
+     "StopName": {
+      "En": "Fuxing S. Rd. (Zhonglun Village)",
+      "Zh_tw": "復興南路(中崙里)"
+     }
+    },
+    {
+     "StationID": "1203",
+     "StopID": "11902",
+     "StopName": {
+      "En": "Changan and Fuxing Intersection",
+      "Zh_tw": "長安復興路口"
+     }
+    },
+    {
+     "StationID": "1292",
+     "StopID": "11903",
+     "StopName": {
+      "En": "Changan and Longjiang Intersection",
+      "Zh_tw": "長安龍江路口"
+     }
+    },
+    {
+     "StationID": "1000255",
+     "StopID": "11904",
+     "StopName": {
+      "En": "Zhongshan Girls High School",
+      "Zh_tw": "中山女高"
+     }
+    },
+    {
+     "StationID": "1286",
+     "StopID": "11905",
+     "StopName": {
+      "En": "Changan E. Rd. Sec. 2",
+      "Zh_tw": "長安東路二段"
+     }
+    },
+    {
+     "StationID": "6702",
+     "StopID": "11906",
+     "StopName": {
+      "En": "MRT Songjiang Nanjing Sta.",
+      "Zh_tw": "捷運松江南京站"
+     }
+    },
+    {
+     "StationID": "1270",
+     "StopID": "11907",
+     "StopName": {
+      "En": "ChangChun\u0026SongJiang Intersection",
+      "Zh_tw": "長春松江路口"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-10T11:46:59+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-0900-2",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20889",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-0900-1",
+  "Effect": 1,
+  "EndTime": "2026-12-20T09:00:00+08:00",
+  "PublishTime": "2026-12-10T11:02:33+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "1165603308",
+     "StopID": "10061",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1236",
+     "StopID": "10063",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "1000393",
+     "StopID": "10065",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1165604811",
+     "StopID": "10067",
+     "StopName": {
+      "En": "Chengyuan High School",
+      "Zh_tw": "成淵高中"
+     }
+    },
+    {
+     "StationID": "1000894",
+     "StopID": "10069",
+     "StopName": {
+      "En": "Datong Police Sta.",
+      "Zh_tw": "大同分局"
+     }
+    },
+    {
+     "StationID": "1000398",
+     "StopID": "10071",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1235",
+     "StopID": "10073",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "4098",
+     "StopID": "10075",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1000112",
+     "StopID": "10077",
+     "StopName": {
+      "En": "Minquan and Jilin Intersection",
+      "Zh_tw": "民權吉林路口"
+     }
+    },
+    {
+     "StationID": "6713",
+     "StopID": "11430",
+     "StopName": {
+      "En": "Taipei First Girls High School (Gongyuan)",
+      "Zh_tw": "一女中(公園)"
+     }
+    },
+    {
+     "StationID": "1993",
+     "StopID": "11432",
+     "StopName": {
+      "En": "MRT NTU Hospital Station",
+      "Zh_tw": "捷運台大醫院站"
+     }
+    },
+    {
+     "StationID": "1890",
+     "StopID": "11434",
+     "StopName": {
+      "En": "Taipei Main Sta. (Qingdao)",
+      "Zh_tw": "臺北車站(青島)"
+     }
+    },
+    {
+     "StationID": "1919",
+     "StopID": "11436",
+     "StopName": {
+      "En": "Executive Yuan",
+      "Zh_tw": "行政院"
+     }
+    },
+    {
+     "StationID": "1000712",
+     "StopID": "11438",
+     "StopName": {
+      "En": "ZhongShan Market",
+      "Zh_tw": "中山市場"
+     }
+    },
+    {
+     "StationID": "16022",
+     "StopID": "11440",
+     "StopName": {
+      "En": "Nanjing \u0026 Linsen Intersection",
+      "Zh_tw": "南京林森路口"
+     }
+    },
+    {
+     "StationID": "16023",
+     "StopID": "11442",
+     "StopName": {
+      "En": "Nanjing \u0026 Jilin Intersection",
+      "Zh_tw": "南京吉林路口"
+     }
+    },
+    {
+     "StationID": "16024",
+     "StopID": "11444",
+     "StopName": {
+      "En": "MRT Songjiang Nanjing Sta.",
+      "Zh_tw": "捷運松江南京站"
+     }
+    },
+    {
+     "StationID": "16012",
+     "StopID": "11466",
+     "StopName": {
+      "En": "Nanjing \u0026 Jilin Intersection",
+      "Zh_tw": "南京吉林路口"
+     }
+    },
+    {
+     "StationID": "16013",
+     "StopID": "11468",
+     "StopName": {
+      "En": "Nanjing \u0026 Linsen Intersection",
+      "Zh_tw": "南京林森路口"
+     }
+    },
+    {
+     "StationID": "1000064",
+     "StopID": "11470",
+     "StopName": {
+      "En": "ZhongShan Market",
+      "Zh_tw": "中山市場"
+     }
+    },
+    {
+     "StationID": "50688",
+     "StopID": "11472",
+     "StopName": {
+      "En": "Executive Yuan",
+      "Zh_tw": "行政院"
+     }
+    },
+    {
+     "StationID": "1884",
+     "StopID": "11476",
+     "StopName": {
+      "En": "Taipei Main Sta. (Gongyuan)",
+      "Zh_tw": "臺北車站(公園)"
+     }
+    },
+    {
+     "StationID": "1994",
+     "StopID": "11478",
+     "StopName": {
+      "En": "MRT NTU Hospital Station",
+      "Zh_tw": "捷運台大醫院站"
+     }
+    },
+    {
+     "StationID": "1847",
+     "StopID": "11480",
+     "StopName": {
+      "En": "Taipei First Girls High School (Gongyuan)",
+      "Zh_tw": "一女中(公園)"
+     }
+    },
+    {
+     "StationID": "1912",
+     "StopID": "11482",
+     "StopName": {
+      "En": "Affiliated Experimental Elementary School of University of Taipei",
+      "Zh_tw": "市立大學附小"
+     }
+    },
+    {
+     "StationID": "2122",
+     "StopID": "11606",
+     "StopName": {
+      "En": "Xinyi and Songren Intersection (Songren)",
+      "Zh_tw": "信義松仁路口(松仁)"
+     }
+    },
+    {
+     "StationID": "2070",
+     "StopID": "11608",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "11610",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2046",
+     "StopID": "11612",
+     "StopName": {
+      "En": "World Trade Center (Keelung Rd.)",
+      "Zh_tw": "世貿中心(基隆路)"
+     }
+    },
+    {
+     "StationID": "6939",
+     "StopID": "11634",
+     "StopName": {
+      "En": "MRT Dongmen Sta.",
+      "Zh_tw": "捷運東門站"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-10T11:02:33+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-0900-1",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20971",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "116年臺北市元旦升旗路跑",
+  "Effect": 1,
+  "EndTime": "2027-01-01T09:10:00+08:00",
+  "PublishTime": "2026-12-18T10:53:47+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "6925",
+     "StopID": "125202",
+     "StopName": {
+      "En": "Renai Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "13404",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "2305",
+     "StopID": "13405",
+     "StopName": {
+      "En": "Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "1864",
+     "StopID": "13406",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "1862",
+     "StopID": "13407",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6921",
+     "StopID": "13408",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "13421",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "13422",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6926",
+     "StopID": "13423",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "6925",
+     "StopID": "13424",
+     "StopName": {
+      "En": "Renai Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "6924",
+     "StopID": "13426",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "15120",
+     "StopID": "13645",
+     "StopName": {
+      "En": "Wuxing Elementary School(Keelung Rd.)",
+      "Zh_tw": "世貿中心(基隆路)"
+     }
+    },
+    {
+     "StationID": "2072",
+     "StopID": "13646",
+     "StopName": {
+      "En": "CityCouncil",
+      "Zh_tw": "市議會"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "13647",
+     "StopName": {
+      "En": "Dr.SunYat-senMemorialHall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "13648",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6926",
+     "StopID": "13670",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "13673",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "152379",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "15727",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "2305",
+     "StopID": "15728",
+     "StopName": {
+      "En": "Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "1864",
+     "StopID": "15729",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "1862",
+     "StopID": "15730",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6921",
+     "StopID": "15731",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2072",
+     "StopID": "15736",
+     "StopName": {
+      "En": "City Council",
+      "Zh_tw": "市議會"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "15737",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "15738",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6926",
+     "StopID": "15739",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-18T10:53:47+08:00",
+  "StartTime": "2027-01-01T07:30:00+08:00",
+  "Status": 2,
+  "Title": "116年臺北市元旦升旗路跑",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20969",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "臺北最High新年城-2027跨年晚會(3)2200-0300-2",
+  "Effect": 1,
+  "EndTime": "2027-01-01T03:00:00+08:00",
+  "PublishTime": "2026-12-17T15:55:02+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2318",
+     "StopID": "10184",
+     "StopName": {
+      "En": "MRT Zhongxiao Dunhua Sta.",
+      "Zh_tw": "捷運忠孝敦化站"
+     }
+    },
+    {
+     "StationID": "2272",
+     "StopID": "10185",
+     "StopName": {
+      "En": "Apollo Building",
+      "Zh_tw": "阿波羅大廈"
+     }
+    },
+    {
+     "StationID": "2361",
+     "StopID": "10186",
+     "StopName": {
+      "En": "Tourism Administration, MOTC",
+      "Zh_tw": "交通部觀光署"
+     }
+    },
+    {
+     "StationID": "388",
+     "StopID": "10187",
+     "StopName": {
+      "En": "MRT Sun Yat-sen Memorial Hall Sta. (Zhongxiao)",
+      "Zh_tw": "捷運國父紀念館站(忠孝)"
+     }
+    },
+    {
+     "StationID": "2348",
+     "StopID": "10188",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    },
+    {
+     "StationID": "2094",
+     "StopID": "10189",
+     "StopName": {
+      "En": "Songshan High School (Songlong)",
+      "Zh_tw": "松山高中(松隆)"
+     }
+    },
+    {
+     "StationID": "2104",
+     "StopID": "10190",
+     "StopName": {
+      "En": "Songlong Rd. Entrance",
+      "Zh_tw": "松隆路口"
+     }
+    },
+    {
+     "StationID": "1000426",
+     "StopID": "10214",
+     "StopName": {
+      "En": "Songlong Rd. Entrance",
+      "Zh_tw": "松隆路口"
+     }
+    },
+    {
+     "StationID": "15111",
+     "StopID": "10216",
+     "StopName": {
+      "En": "Songshan High School (Songlong)",
+      "Zh_tw": "松山高中(松隆)"
+     }
+    },
+    {
+     "StationID": "3929",
+     "StopID": "10218",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    },
+    {
+     "StationID": "389",
+     "StopID": "10220",
+     "StopName": {
+      "En": "MRT Sun Yat-sen Memorial Hall Sta. (Zhongxiao)",
+      "Zh_tw": "捷運國父紀念館站(忠孝)"
+     }
+    },
+    {
+     "StationID": "3930",
+     "StopID": "10222",
+     "StopName": {
+      "En": "Tourism Administration, MOTC",
+      "Zh_tw": "交通部觀光署"
+     }
+    },
+    {
+     "StationID": "3931",
+     "StopID": "10224",
+     "StopName": {
+      "En": "Apollo Building",
+      "Zh_tw": "阿波羅大廈"
+     }
+    },
+    {
+     "StationID": "372",
+     "StopID": "10226",
+     "StopName": {
+      "En": "MRT Zhongxiao Dunhua Sta.",
+      "Zh_tw": "捷運忠孝敦化站"
+     }
+    },
+    {
+     "StationID": "2095",
+     "StopID": "10765",
+     "StopName": {
+      "En": "Songshan High School (Keelung Rd.)",
+      "Zh_tw": "松山高中(基隆路)"
+     }
+    },
+    {
+     "StationID": "2150",
+     "StopID": "10767",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    },
+    {
+     "StationID": "2095",
+     "StopID": "10921",
+     "StopName": {
+      "En": "Songshan High School (Keelung Rd.)",
+      "Zh_tw": "松山高中(基隆路)"
+     }
+    },
+    {
+     "StationID": "2150",
+     "StopID": "10923",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    },
+    {
+     "StationID": "6722",
+     "StopID": "10927",
+     "StopName": {
+      "En": "Taipei City Hall (Songzhi)",
+      "Zh_tw": "市政府(松智)"
+     }
+    },
+    {
+     "StationID": "2105",
+     "StopID": "10929",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2121",
+     "StopID": "10931",
+     "StopName": {
+      "En": "Xinyi and Songren Intersection (Songren)",
+      "Zh_tw": "信義松仁路口(松仁)"
+     }
+    },
+    {
+     "StationID": "2122",
+     "StopID": "10967",
+     "StopName": {
+      "En": "Xinyi and Songren Intersection (Songren)",
+      "Zh_tw": "信義松仁路口(松仁)"
+     }
+    },
+    {
+     "StationID": "2070",
+     "StopID": "10969",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "4031",
+     "StopID": "10971",
+     "StopName": {
+      "En": "Taipei City Hall (Songzhi)",
+      "Zh_tw": "市政府(松智)"
+     }
+    },
+    {
+     "StationID": "2139",
+     "StopID": "10973",
+     "StopName": {
+      "En": "City Fire Department (Songren)",
+      "Zh_tw": "消防局(松仁)"
+     }
+    },
+    {
+     "StationID": "2149",
+     "StopID": "10975",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    },
+    {
+     "StationID": "15119",
+     "StopID": "10977",
+     "StopName": {
+      "En": "Songshan High School (Keelung Rd.)",
+      "Zh_tw": "松山高中(基隆路)"
+     }
+    },
+    {
+     "StationID": "4828",
+     "StopID": "125827",
+     "StopName": {
+      "En": "Yongji and Songxin Intersection",
+      "Zh_tw": "永吉松信路口"
+     }
+    },
+    {
+     "StationID": "4827",
+     "StopID": "12865",
+     "StopName": {
+      "En": "Yongji and Songxin Intersection",
+      "Zh_tw": "永吉松信路口"
+     }
+    },
+    {
+     "StationID": "4829",
+     "StopID": "12867",
+     "StopName": {
+      "En": "futai Park",
+      "Zh_tw": "富台公園"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-17T15:55:02+08:00",
+  "StartTime": "2026-12-31T22:00:00+08:00",
+  "Status": 2,
+  "Title": "臺北最High新年城-2027跨年晚會(3)2200-0300-2",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20968",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "臺北最High新年城-2027跨年晚會(3)2200-0300-1",
+  "Effect": 1,
+  "EndTime": "2027-01-01T03:00:00+08:00",
+  "PublishTime": "2026-12-17T15:09:27+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "1000426",
+     "StopID": "10634",
+     "StopName": {
+      "En": "Songlong Rd.",
+      "Zh_tw": "松隆路口"
+     }
+    },
+    {
+     "StationID": "15111",
+     "StopID": "10636",
+     "StopName": {
+      "En": "Songshan High School (Songlong)",
+      "Zh_tw": "松山高中(松隆)"
+     }
+    },
+    {
+     "StationID": "3929",
+     "StopID": "10638",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    },
+    {
+     "StationID": "389",
+     "StopID": "10640",
+     "StopName": {
+      "En": "MRT Sun Yat-sen Memorial Hall Sta. (Zhongxiao)",
+      "Zh_tw": "捷運國父紀念館站(忠孝)"
+     }
+    },
+    {
+     "StationID": "3930",
+     "StopID": "10642",
+     "StopName": {
+      "En": "Tourism Administration, MOTC",
+      "Zh_tw": "交通部觀光署"
+     }
+    },
+    {
+     "StationID": "3931",
+     "StopID": "10644",
+     "StopName": {
+      "En": "Apollo Building",
+      "Zh_tw": "阿波羅大廈"
+     }
+    },
+    {
+     "StationID": "372",
+     "StopID": "10646",
+     "StopName": {
+      "En": "MRT Zhongxiao Dunhua Sta.",
+      "Zh_tw": "捷運忠孝敦化站"
+     }
+    },
+    {
+     "StationID": "2318",
+     "StopID": "10680",
+     "StopName": {
+      "En": "MRT Zhongxiao Dunhua Sta.",
+      "Zh_tw": "捷運忠孝敦化站"
+     }
+    },
+    {
+     "StationID": "2272",
+     "StopID": "10681",
+     "StopName": {
+      "En": "Apollo Building",
+      "Zh_tw": "阿波羅大廈"
+     }
+    },
+    {
+     "StationID": "2361",
+     "StopID": "10682",
+     "StopName": {
+      "En": "Tourism Administration, MOTC",
+      "Zh_tw": "交通部觀光署"
+     }
+    },
+    {
+     "StationID": "388",
+     "StopID": "10683",
+     "StopName": {
+      "En": "MRT Sun Yat-sen Memorial Hall Sta. (Zhongxiao)",
+      "Zh_tw": "捷運國父紀念館站(忠孝)"
+     }
+    },
+    {
+     "StationID": "2348",
+     "StopID": "10684",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    },
+    {
+     "StationID": "2094",
+     "StopID": "10685",
+     "StopName": {
+      "En": "Songshan High School (Songlong)",
+      "Zh_tw": "松山高中(松隆)"
+     }
+    },
+    {
+     "StationID": "2104",
+     "StopID": "10686",
+     "StopName": {
+      "En": "Songlong Rd. Entrance",
+      "Zh_tw": "松隆路口"
+     }
+    },
+    {
+     "StationID": "1701",
+     "StopID": "10760",
+     "StopName": {
+      "En": "MRT Houshanpi Sta.",
+      "Zh_tw": "捷運後山埤站(忠孝)"
+     }
+    },
+    {
+     "StationID": "3926",
+     "StopID": "10762",
+     "StopName": {
+      "En": "Yongchun Village (Zhongxiao)",
+      "Zh_tw": "永春里(忠孝)"
+     }
+    },
+    {
+     "StationID": "3927",
+     "StopID": "10764",
+     "StopName": {
+      "En": "MRT Yongchun Sta. (Zhongxiao)",
+      "Zh_tw": "捷運永春站(忠孝)"
+     }
+    },
+    {
+     "StationID": "3928",
+     "StopID": "10766",
+     "StopName": {
+      "En": "Songshan High School of Agriculture and Industry",
+      "Zh_tw": "市立工農"
+     }
+    },
+    {
+     "StationID": "2149",
+     "StopID": "10768",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    },
+    {
+     "StationID": "3929",
+     "StopID": "10770",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    },
+    {
+     "StationID": "389",
+     "StopID": "10772",
+     "StopName": {
+      "En": "MRT Sun Yat-sen Memorial Hall Sta. (Zhongxiao)",
+      "Zh_tw": "捷運國父紀念館站(忠孝)"
+     }
+    },
+    {
+     "StationID": "3930",
+     "StopID": "10774",
+     "StopName": {
+      "En": "Tourism Administration, MOTC",
+      "Zh_tw": "交通部觀光署"
+     }
+    },
+    {
+     "StationID": "3931",
+     "StopID": "10776",
+     "StopName": {
+      "En": "Apollo Building",
+      "Zh_tw": "阿波羅大廈"
+     }
+    },
+    {
+     "StationID": "372",
+     "StopID": "10778",
+     "StopName": {
+      "En": "MRT Zhongxiao Dunhua Sta.",
+      "Zh_tw": "捷運忠孝敦化站"
+     }
+    },
+    {
+     "StationID": "2318",
+     "StopID": "10845",
+     "StopName": {
+      "En": "MRT Zhongxiao Dunhua Sta.",
+      "Zh_tw": "捷運忠孝敦化站"
+     }
+    },
+    {
+     "StationID": "2272",
+     "StopID": "10846",
+     "StopName": {
+      "En": "Apollo Building",
+      "Zh_tw": "阿波羅大廈"
+     }
+    },
+    {
+     "StationID": "2361",
+     "StopID": "10847",
+     "StopName": {
+      "En": "Tourism Administration, MOTC",
+      "Zh_tw": "交通部觀光署"
+     }
+    },
+    {
+     "StationID": "388",
+     "StopID": "10848",
+     "StopName": {
+      "En": "MRT Sun Yat-sen Memorial Hall Sta. (Zhongxiao)",
+      "Zh_tw": "捷運國父紀念館站(忠孝)"
+     }
+    },
+    {
+     "StationID": "2348",
+     "StopID": "10849",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    },
+    {
+     "StationID": "3916",
+     "StopID": "10850",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-17T16:05:41+08:00",
+  "StartTime": "2026-12-31T22:00:00+08:00",
+  "Status": 2,
+  "Title": "臺北最High新年城-2027跨年晚會(3)2200-0300-1",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20966",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "臺北最High新年城-2027跨年晚會(2)",
+  "Effect": 1,
+  "EndTime": "2026-12-31T22:00:00+08:00",
+  "PublishTime": "2026-12-17T11:55:49+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2150",
+     "StopID": "10767",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    },
+    {
+     "StationID": "15119",
+     "StopID": "10769",
+     "StopName": {
+      "En": "Songshan High School (Keelung Rd.)",
+      "Zh_tw": "松山高中(基隆路)"
+     }
+    },
+    {
+     "StationID": "6722",
+     "StopID": "10927",
+     "StopName": {
+      "En": "Taipei City Hall (Songzhi)",
+      "Zh_tw": "市政府(松智)"
+     }
+    },
+    {
+     "StationID": "2105",
+     "StopID": "10929",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2070",
+     "StopID": "10969",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "4031",
+     "StopID": "10971",
+     "StopName": {
+      "En": "Taipei City Hall (Songzhi)",
+      "Zh_tw": "市政府(松智)"
+     }
+    },
+    {
+     "StationID": "2122",
+     "StopID": "11606",
+     "StopName": {
+      "En": "Xinyi and Songren Intersection (Songren)",
+      "Zh_tw": "信義松仁路口(松仁)"
+     }
+    },
+    {
+     "StationID": "2070",
+     "StopID": "11608",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "11610",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2046",
+     "StopID": "11612",
+     "StopName": {
+      "En": "World Trade Center (Keelung Rd.)",
+      "Zh_tw": "世貿中心(基隆路)"
+     }
+    },
+    {
+     "StationID": "15120",
+     "StopID": "11682",
+     "StopName": {
+      "En": "World Trade Center (Keelung)",
+      "Zh_tw": "世貿中心(基隆路)"
+     }
+    },
+    {
+     "StationID": "2069",
+     "StopID": "11684",
+     "StopName": {
+      "En": "Taipei City Hall(Songshou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2105",
+     "StopID": "11686",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2121",
+     "StopID": "11688",
+     "StopName": {
+      "En": "Xinyi and Songren Intersection (Songren)",
+      "Zh_tw": "信義松仁路口(松仁)"
+     }
+    },
+    {
+     "StationID": "2150",
+     "StopID": "12873",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    },
+    {
+     "StationID": "6921",
+     "StopID": "13408",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "13421",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "13422",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6929",
+     "StopID": "136163",
+     "StopName": {
+      "En": "Xinyi and Songren Intersection (Xinyi)",
+      "Zh_tw": "信義松仁路口(信義)"
+     }
+    },
+    {
+     "StationID": "2029",
+     "StopID": "136164",
+     "StopName": {
+      "En": "MRT Taipei 101 / World Trade Center Sta. (City Hall Rd.)",
+      "Zh_tw": "捷運台北101/世貿站(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "136165",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "3916",
+     "StopID": "136166",
+     "StopName": {
+      "En": "MRT Taipei City Hall Sta.",
+      "Zh_tw": "捷運市政府站"
+     }
+    },
+    {
+     "StationID": "15120",
+     "StopID": "13645",
+     "StopName": {
+      "En": "Wuxing Elementary School(Keelung Rd.)",
+      "Zh_tw": "世貿中心(基隆路)"
+     }
+    },
+    {
+     "StationID": "2072",
+     "StopID": "13646",
+     "StopName": {
+      "En": "CityCouncil",
+      "Zh_tw": "市議會"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "13647",
+     "StopName": {
+      "En": "Dr.SunYat-senMemorialHall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "13648",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "2070",
+     "StopID": "13694",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "13695",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2069",
+     "StopID": "13787",
+     "StopName": {
+      "En": "City Hall",
+      "Zh_tw": "市政府(松壽)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-17T11:55:49+08:00",
+  "StartTime": "2026-12-31T19:00:00+08:00",
+  "Status": 2,
+  "Title": "臺北最High新年城-2027跨年晚會(2)",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20965",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "臺北最High新年城-2027跨年晚會(1)1/1-2",
+  "Effect": 1,
+  "EndTime": "2027-01-02T12:00:00+08:00",
+  "PublishTime": "2026-12-17T10:56:45+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "136165",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "13695",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2069",
+     "StopID": "13787",
+     "StopName": {
+      "En": "City Hall",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148753",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "16911",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "172348",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "172369",
+     "StopName": {
+      "En": "Taipei City Hall(Shifu)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "17607",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "17936",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "205332",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "208013",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "208014",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "208015",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "217126",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "27228",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "35761",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "39702",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "41564",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "41565",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "44529",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "44530",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "55478",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "56848",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "57686",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-17T10:56:45+08:00",
+  "StartTime": "2027-01-01T03:00:00+08:00",
+  "Status": 2,
+  "Title": "臺北最High新年城-2027跨年晚會(1)1/1-2",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20964",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "臺北最High新年城-2027跨年晚會(1)12/25-31",
+  "Effect": 1,
+  "EndTime": "2026-12-31T19:00:00+08:00",
+  "PublishTime": "2026-12-17T10:55:31+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "136165",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "13695",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2069",
+     "StopID": "13787",
+     "StopName": {
+      "En": "City Hall",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148753",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "16911",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "172348",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "172369",
+     "StopName": {
+      "En": "Taipei City Hall(Shifu)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "17607",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "17936",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "205332",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "208013",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "208014",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "208015",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "217126",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "27228",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "35761",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "39702",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "41564",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "41565",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "44529",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "44530",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "55478",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "56848",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "57686",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-17T10:55:31+08:00",
+  "StartTime": "2026-12-25T13:00:00+08:00",
+  "Status": 2,
+  "Title": "臺北最High新年城-2027跨年晚會(1)12/25-31",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20936",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "聯合報(往東)今日未營運12/27-12/30",
+  "Effect": 1,
+  "EndTime": "2027-12-30T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:35:46+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2348",
+     "StopID": "215997",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    },
+    {
+     "StationID": "2348",
+     "StopID": "215998",
+     "StopName": {
+      "En": "United Daily News",
+      "Zh_tw": "聯合報"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:35:46+08:00",
+  "StartTime": "2027-12-27T00:00:00+08:00",
+  "Status": 2,
+  "Title": "聯合報(往東)今日未營運12/27-12/30",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20924",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日10/25",
+  "Effect": 1,
+  "EndTime": "2027-10-25T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:28:17+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:28:17+08:00",
+  "StartTime": "2027-10-25T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日10/25",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20923",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日10/11",
+  "Effect": 1,
+  "EndTime": "2027-10-11T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:27:55+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:27:55+08:00",
+  "StartTime": "2027-10-11T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日10/11",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20922",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日9/28",
+  "Effect": 1,
+  "EndTime": "2027-09-28T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:27:35+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:27:35+08:00",
+  "StartTime": "2027-09-28T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日9/28",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20921",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日9/15",
+  "Effect": 1,
+  "EndTime": "2027-09-15T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:27:14+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:27:14+08:00",
+  "StartTime": "2027-09-15T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日9/15",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20920",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日6/9",
+  "Effect": 1,
+  "EndTime": "2027-06-09T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:26:53+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:26:53+08:00",
+  "StartTime": "2027-06-09T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日6/9",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20919",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日4/30",
+  "Effect": 1,
+  "EndTime": "2027-04-30T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:26:30+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:26:30+08:00",
+  "StartTime": "2027-04-30T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日4/30",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20917",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日3/1",
+  "Effect": 1,
+  "EndTime": "2027-03-01T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:25:34+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:25:34+08:00",
+  "StartTime": "2027-03-01T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日3/1",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20915",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "市府假日交管特殊日1/1",
+  "Effect": 1,
+  "EndTime": "2027-01-01T23:59:00+08:00",
+  "PublishTime": "2026-12-16T16:24:04+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "32711",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "40473",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-16T16:24:04+08:00",
+  "StartTime": "2027-01-01T05:00:00+08:00",
+  "Status": 2,
+  "Title": "市府假日交管特殊日1/1",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20913",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "116年臺北市元旦升旗路跑",
+  "Effect": 1,
+  "EndTime": "2027-01-01T09:10:00+08:00",
+  "PublishTime": "2026-12-14T16:10:08+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "6925",
+     "StopID": "125202",
+     "StopName": {
+      "En": "Renai Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "6924",
+     "StopID": "125203",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "13404",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "2305",
+     "StopID": "13405",
+     "StopName": {
+      "En": "Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "1864",
+     "StopID": "13406",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "1862",
+     "StopID": "13407",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6921",
+     "StopID": "13408",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "13409",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "13421",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "13422",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6926",
+     "StopID": "13423",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "6925",
+     "StopID": "13424",
+     "StopName": {
+      "En": "Renai Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "6924",
+     "StopID": "13426",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "15120",
+     "StopID": "13645",
+     "StopName": {
+      "En": "Wuxing Elementary School(Keelung Rd.)",
+      "Zh_tw": "世貿中心(基隆路)"
+     }
+    },
+    {
+     "StationID": "2072",
+     "StopID": "13646",
+     "StopName": {
+      "En": "CityCouncil",
+      "Zh_tw": "市議會"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "13647",
+     "StopName": {
+      "En": "Dr.SunYat-senMemorialHall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "13648",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6926",
+     "StopID": "13670",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "13673",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148800",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "152379",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "1863",
+     "StopID": "15727",
+     "StopName": {
+      "En": "Renai \u0026 Anhe Intersection",
+      "Zh_tw": "仁愛安和路口"
+     }
+    },
+    {
+     "StationID": "2305",
+     "StopID": "15728",
+     "StopName": {
+      "En": "Cathay General Hospital",
+      "Zh_tw": "仁愛國泰醫院"
+     }
+    },
+    {
+     "StationID": "1864",
+     "StopID": "15729",
+     "StopName": {
+      "En": "Renai \u0026 Yanji Intersection",
+      "Zh_tw": "仁愛延吉街口"
+     }
+    },
+    {
+     "StationID": "1862",
+     "StopID": "15730",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    },
+    {
+     "StationID": "6921",
+     "StopID": "15731",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "15732",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2072",
+     "StopID": "15736",
+     "StopName": {
+      "En": "City Council",
+      "Zh_tw": "市議會"
+     }
+    },
+    {
+     "StationID": "6922",
+     "StopID": "15737",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "6923",
+     "StopID": "15738",
+     "StopName": {
+      "En": "Renai \u0026 Guangfu Intersection",
+      "Zh_tw": "仁愛光復路口"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-14T16:10:08+08:00",
+  "StartTime": "2027-01-01T07:30:00+08:00",
+  "Status": 2,
+  "Title": "116年臺北市元旦升旗路跑",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20912",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(7)",
+  "Effect": 1,
+  "EndTime": "2026-12-20T14:00:00+08:00",
+  "PublishTime": "2026-12-14T15:22:44+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "16029",
+     "StopID": "10459",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "1298",
+     "StopID": "12279",
+     "StopName": {
+      "En": "Changchun \u0026 Dunhua Roads",
+      "Zh_tw": "長春敦化路口"
+     }
+    },
+    {
+     "StationID": "13107",
+     "StopID": "12280",
+     "StopName": {
+      "En": "Taipei Arena",
+      "Zh_tw": "臺北小巨蛋"
+     }
+    },
+    {
+     "StationID": "16029",
+     "StopID": "12281",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "16029",
+     "StopID": "12339",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "16029",
+     "StopID": "13129",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "16029",
+     "StopID": "15274",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "2033",
+     "StopID": "19675",
+     "StopName": {
+      "En": "Sanzhangli",
+      "Zh_tw": "三張犁"
+     }
+    },
+    {
+     "StationID": "60124",
+     "StopID": "19676",
+     "StopName": {
+      "En": "Citizens Housing",
+      "Zh_tw": "市民住宅"
+     }
+    },
+    {
+     "StationID": "2140",
+     "StopID": "19677",
+     "StopName": {
+      "En": "Dr. Sun Yat-sen Memorial Hall",
+      "Zh_tw": "國父紀念館"
+     }
+    },
+    {
+     "StationID": "2321",
+     "StopID": "19678",
+     "StopName": {
+      "En": "MRT Sun Yat-sen Memorial Hall Sta. (Guangfu)",
+      "Zh_tw": "捷運國父紀念館站(光復)"
+     }
+    },
+    {
+     "StationID": "60137",
+     "StopID": "19679",
+     "StopName": {
+      "En": "Taipei City Motor Vehicles Office (Guangfu)",
+      "Zh_tw": "臺北市區監理所(光復)"
+     }
+    },
+    {
+     "StationID": "1590",
+     "StopID": "19680",
+     "StopName": {
+      "En": "Veterans Service Center",
+      "Zh_tw": "榮民服務處"
+     }
+    },
+    {
+     "StationID": "16006",
+     "StopID": "19681",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "1548",
+     "StopID": "19682",
+     "StopName": {
+      "En": "Nanjing \u0026 Dunhua Intersection (Taipei Arena)",
+      "Zh_tw": "南京敦化路口(小巨蛋)"
+     }
+    },
+    {
+     "StationID": "1547",
+     "StopID": "19683",
+     "StopName": {
+      "En": "MRT Nanjing Fuxing Station",
+      "Zh_tw": "捷運南京復興站"
+     }
+    },
+    {
+     "StationID": "1556",
+     "StopID": "19684",
+     "StopName": {
+      "En": "Nanjing \u0026 Longjiang Intersection",
+      "Zh_tw": "南京龍江路口"
+     }
+    },
+    {
+     "StationID": "1546",
+     "StopID": "19685",
+     "StopName": {
+      "En": "Nanjing \u0026 Jianguo Intersection",
+      "Zh_tw": "南京建國路口"
+     }
+    },
+    {
+     "StationID": "16011",
+     "StopID": "19686",
+     "StopName": {
+      "En": "MRT Songjiang Nanjing Sta.",
+      "Zh_tw": "捷運松江南京站"
+     }
+    },
+    {
+     "StationID": "16012",
+     "StopID": "19687",
+     "StopName": {
+      "En": "Nanjing \u0026 Jilin Intersection",
+      "Zh_tw": "南京吉林路口"
+     }
+    },
+    {
+     "StationID": "16013",
+     "StopID": "19688",
+     "StopName": {
+      "En": "Nanjing \u0026 Linsen Intersection",
+      "Zh_tw": "南京林森路口"
+     }
+    },
+    {
+     "StationID": "16014",
+     "StopID": "19689",
+     "StopName": {
+      "En": "MRT Zhongshan Sta. (Zhiren High School)",
+      "Zh_tw": "捷運中山站(志仁高中)"
+     }
+    },
+    {
+     "StationID": "1449",
+     "StopID": "19691",
+     "StopName": {
+      "En": "Old Taipei Railway Sta.",
+      "Zh_tw": "後車站"
+     }
+    },
+    {
+     "StationID": "16019",
+     "StopID": "19692",
+     "StopName": {
+      "En": "Taipei Circle (Chongqing)",
+      "Zh_tw": "圓環(重慶)"
+     }
+    },
+    {
+     "StationID": "16015",
+     "StopID": "19693",
+     "StopName": {
+      "En": "Taipei Circle (Nanjing)",
+      "Zh_tw": "圓環(南京)"
+     }
+    },
+    {
+     "StationID": "16021",
+     "StopID": "19694",
+     "StopName": {
+      "En": "MRT Zhongshan Sta. (Zhiren High School)",
+      "Zh_tw": "捷運中山站(志仁高中)"
+     }
+    },
+    {
+     "StationID": "16022",
+     "StopID": "19695",
+     "StopName": {
+      "En": "Nanjing \u0026 Linsen Intersection",
+      "Zh_tw": "南京林森路口"
+     }
+    },
+    {
+     "StationID": "16023",
+     "StopID": "19696",
+     "StopName": {
+      "En": "Nanjing \u0026 Jilin Intersection",
+      "Zh_tw": "南京吉林路口"
+     }
+    },
+    {
+     "StationID": "16024",
+     "StopID": "19697",
+     "StopName": {
+      "En": "MRT Songjiang Nanjing Sta.",
+      "Zh_tw": "捷運松江南京站"
+     }
+    },
+    {
+     "StationID": "50005",
+     "StopID": "19698",
+     "StopName": {
+      "En": "Nanjing \u0026 Jianguo Intersection",
+      "Zh_tw": "南京建國路口"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-14T15:22:44+08:00",
+  "StartTime": "2026-12-20T12:30:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(7)",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20911",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0900-1230",
+  "Effect": 1,
+  "EndTime": "2026-12-20T12:30:00+08:00",
+  "PublishTime": "2026-12-14T15:05:54+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "1510",
+     "StopID": "12664",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "18125",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "18992",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "20901",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "23588",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "27666",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "40555",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "40682",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "43531",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    },
+    {
+     "StationID": "1510",
+     "StopID": "58498",
+     "StopName": {
+      "En": "Municipal　gymnasiumn",
+      "Zh_tw": "市立體育場"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-14T15:05:54+08:00",
+  "StartTime": "2026-12-20T09:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0900-1230",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20908",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-1230",
+  "Effect": 1,
+  "EndTime": "2026-12-20T12:30:00+08:00",
+  "PublishTime": "2026-12-11T16:56:50+08:00",
+  "Scope": {
+   "Routes": [
+    {
+     "Direction": 0,
+     "RouteID": "10232",
+     "RouteName": {
+      "En": "R25",
+      "Zh_tw": "紅25"
+     }
+    },
+    {
+     "Direction": 0,
+     "RouteID": "10841",
+     "RouteName": {
+      "En": "0East",
+      "Zh_tw": "0東"
+     }
+    },
+    {
+     "Direction": 0,
+     "RouteID": "11031",
+     "RouteName": {
+      "En": "BR10",
+      "Zh_tw": "棕10"
+     }
+    },
+    {
+     "Direction": 0,
+     "RouteID": "19298",
+     "RouteName": {
+      "En": "R25Shuttle",
+      "Zh_tw": "紅25區"
+     }
+    }
+   ],
+   "Stops": [
+    {
+     "StationID": "1001141",
+     "StopID": "10417",
+     "StopName": {
+      "En": "Nanjing and Jiuzong Intersection",
+      "Zh_tw": "南京舊宗路口"
+     }
+    },
+    {
+     "StationID": "1165603388",
+     "StopID": "10419",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "16005",
+     "StopID": "10421",
+     "StopName": {
+      "En": "NanJing-SanMin Intersection",
+      "Zh_tw": "南京三民路口"
+     }
+    },
+    {
+     "StationID": "16006",
+     "StopID": "10423",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "1548",
+     "StopID": "10425",
+     "StopName": {
+      "En": "Nanjing \u0026 Dunhua Intersection (Taipei Arena)",
+      "Zh_tw": "南京敦化路口(小巨蛋)"
+     }
+    },
+    {
+     "StationID": "1547",
+     "StopID": "10427",
+     "StopName": {
+      "En": "MRT Nanjing Fuxing Station",
+      "Zh_tw": "捷運南京復興站"
+     }
+    },
+    {
+     "StationID": "1556",
+     "StopID": "10429",
+     "StopName": {
+      "En": "Nanjing \u0026 Longjiang Intersection",
+      "Zh_tw": "南京龍江路口"
+     }
+    },
+    {
+     "StationID": "1546",
+     "StopID": "10431",
+     "StopName": {
+      "En": "Nanjing \u0026 Jianguo Intersection",
+      "Zh_tw": "南京建國路口"
+     }
+    },
+    {
+     "StationID": "16011",
+     "StopID": "10433",
+     "StopName": {
+      "En": "MRT Songjiang Nanjing Sta.",
+      "Zh_tw": "捷運松江南京站"
+     }
+    },
+    {
+     "StationID": "16012",
+     "StopID": "10435",
+     "StopName": {
+      "En": "Nanjing \u0026 Jilin Intersection",
+      "Zh_tw": "南京吉林路口"
+     }
+    },
+    {
+     "StationID": "16013",
+     "StopID": "10437",
+     "StopName": {
+      "En": "Nanjing \u0026 Linsen Intersection",
+      "Zh_tw": "南京林森路口"
+     }
+    },
+    {
+     "StationID": "16014",
+     "StopID": "10439",
+     "StopName": {
+      "En": "MRT Zhongshan Sta. (Zhiren High School)",
+      "Zh_tw": "捷運中山站(志仁高中)"
+     }
+    },
+    {
+     "StationID": "16021",
+     "StopID": "10443",
+     "StopName": {
+      "En": "MRT Zhongshan Sta. (Zhiren High School)",
+      "Zh_tw": "捷運中山站(志仁高中)"
+     }
+    },
+    {
+     "StationID": "16022",
+     "StopID": "10445",
+     "StopName": {
+      "En": "Nanjing \u0026 Linsen Intersection",
+      "Zh_tw": "南京林森路口"
+     }
+    },
+    {
+     "StationID": "16023",
+     "StopID": "10447",
+     "StopName": {
+      "En": "Nanjing \u0026 Jilin Intersection",
+      "Zh_tw": "南京吉林路口"
+     }
+    },
+    {
+     "StationID": "16024",
+     "StopID": "10449",
+     "StopName": {
+      "En": "MRT Songjiang Nanjing Sta.",
+      "Zh_tw": "捷運松江南京站"
+     }
+    },
+    {
+     "StationID": "50005",
+     "StopID": "10451",
+     "StopName": {
+      "En": "Nanjing \u0026 Jianguo Intersection",
+      "Zh_tw": "南京建國路口"
+     }
+    },
+    {
+     "StationID": "50002",
+     "StopID": "10453",
+     "StopName": {
+      "En": "Nanjing \u0026 Longjiang Intersection",
+      "Zh_tw": "南京龍江路口"
+     }
+    },
+    {
+     "StationID": "50004",
+     "StopID": "10455",
+     "StopName": {
+      "En": "MRT Nanjing Fuxing Station",
+      "Zh_tw": "捷運南京復興站"
+     }
+    },
+    {
+     "StationID": "50001",
+     "StopID": "10457",
+     "StopName": {
+      "En": "Nanjing \u0026 Dunhua Intersection (Taipei Arena)",
+      "Zh_tw": "南京敦化路口(小巨蛋)"
+     }
+    },
+    {
+     "StationID": "16029",
+     "StopID": "10459",
+     "StopName": {
+      "En": "Nanjing \u0026 Ningan Intersection",
+      "Zh_tw": "南京寧安街口"
+     }
+    },
+    {
+     "StationID": "16030",
+     "StopID": "10461",
+     "StopName": {
+      "En": "NanJing-SanMin Intersection",
+      "Zh_tw": "南京三民路口"
+     }
+    },
+    {
+     "StationID": "1165603387",
+     "StopID": "10463",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "1001142",
+     "StopID": "10465",
+     "StopName": {
+      "En": "Nanjing \u0026 Jiuzong Intersection",
+      "Zh_tw": "南京舊宗路口"
+     }
+    },
+    {
+     "StationID": "1492",
+     "StopID": "10753",
+     "StopName": {
+      "En": "Sanmin Rd.",
+      "Zh_tw": "三民路"
+     }
+    },
+    {
+     "StationID": "1489",
+     "StopID": "10755",
+     "StopName": {
+      "En": "Sanmin and Jiankang Intersection (Xisong High School)",
+      "Zh_tw": "三民健康路口(西松高中)"
+     }
+    },
+    {
+     "StationID": "1521",
+     "StopID": "10757",
+     "StopName": {
+      "En": "Xisong Elementary School",
+      "Zh_tw": "西松國小"
+     }
+    },
+    {
+     "StationID": "1545",
+     "StopID": "10759",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "1542",
+     "StopID": "10761",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "1541",
+     "StopID": "10773",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-11T16:56:50+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-1230",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20906",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-1000",
+  "Effect": 1,
+  "EndTime": "2026-12-20T10:00:00+08:00",
+  "PublishTime": "2026-12-11T15:50:56+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "2070",
+     "StopID": "13694",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "2067",
+     "StopID": "13695",
+     "StopName": {
+      "En": "Taipei City Hall (SongShou)",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "1541",
+     "StopID": "13699",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "50160",
+     "StopID": "13700",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "50003",
+     "StopID": "13701",
+     "StopName": {
+      "En": "Xisong Elementary School",
+      "Zh_tw": "西松國小"
+     }
+    },
+    {
+     "StationID": "50006",
+     "StopID": "13702",
+     "StopName": {
+      "En": "Sanmin and Jiankang Intersection (Xisong High School)",
+      "Zh_tw": "三民健康路口(西松高中)"
+     }
+    },
+    {
+     "StationID": "10404",
+     "StopID": "13703",
+     "StopName": {
+      "En": "SanMin Rd. Entrance",
+      "Zh_tw": "三民路"
+     }
+    },
+    {
+     "StationID": "1000074",
+     "StopID": "13704",
+     "StopName": {
+      "En": "Minsheng Activity Center",
+      "Zh_tw": "民生社區活動中心"
+     }
+    },
+    {
+     "StationID": "1000075",
+     "StopID": "13705",
+     "StopName": {
+      "En": "Lianhe Village 2",
+      "Zh_tw": "聯合二村"
+     }
+    },
+    {
+     "StationID": "10408",
+     "StopID": "13706",
+     "StopName": {
+      "En": "Jieshou Junior High School",
+      "Zh_tw": "介壽國中"
+     }
+    },
+    {
+     "StationID": "10421",
+     "StopID": "13707",
+     "StopName": {
+      "En": "Civil Service Housing",
+      "Zh_tw": "公教住宅"
+     }
+    },
+    {
+     "StationID": "1495",
+     "StopID": "13776",
+     "StopName": {
+      "En": "Civil Service Housing",
+      "Zh_tw": "公教住宅"
+     }
+    },
+    {
+     "StationID": "1497",
+     "StopID": "13777",
+     "StopName": {
+      "En": "Jieshou Junior High School",
+      "Zh_tw": "介壽國中"
+     }
+    },
+    {
+     "StationID": "1597",
+     "StopID": "13778",
+     "StopName": {
+      "En": "Lianhe Village 2",
+      "Zh_tw": "聯合二村"
+     }
+    },
+    {
+     "StationID": "1506",
+     "StopID": "13779",
+     "StopName": {
+      "En": "Minsheng Activity Center",
+      "Zh_tw": "民生社區活動中心"
+     }
+    },
+    {
+     "StationID": "1492",
+     "StopID": "13780",
+     "StopName": {
+      "En": "SanMin Rd. Entrance",
+      "Zh_tw": "三民路"
+     }
+    },
+    {
+     "StationID": "1489",
+     "StopID": "13781",
+     "StopName": {
+      "En": "Sanmin and Jiankang Intersection (Xisong High School)",
+      "Zh_tw": "三民健康路口(西松高中)"
+     }
+    },
+    {
+     "StationID": "1521",
+     "StopID": "13782",
+     "StopName": {
+      "En": "Xisong Elementary School",
+      "Zh_tw": "西松國小"
+     }
+    },
+    {
+     "StationID": "1545",
+     "StopID": "13783",
+     "StopName": {
+      "En": "Nanjing Apartment (MRT Nanjing Sanmin Sta.)",
+      "Zh_tw": "南京公寓(捷運南京三民)"
+     }
+    },
+    {
+     "StationID": "1542",
+     "StopID": "13784",
+     "StopName": {
+      "En": "Dongxing Rd. 1",
+      "Zh_tw": "東興路一"
+     }
+    },
+    {
+     "StationID": "2069",
+     "StopID": "13787",
+     "StopName": {
+      "En": "City Hall",
+      "Zh_tw": "市政府(松壽)"
+     }
+    },
+    {
+     "StationID": "2105",
+     "StopID": "13788",
+     "StopName": {
+      "En": "Songshou Rd. Entrance",
+      "Zh_tw": "松壽路口"
+     }
+    },
+    {
+     "StationID": "4171",
+     "StopID": "148753",
+     "StopName": {
+      "En": "Taipei City Hall(City Hall Rd.)",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2028",
+     "StopID": "163425",
+     "StopName": {
+      "En": "Taipei 101(Songzhi)",
+      "Zh_tw": "101國際購物中心"
+     }
+    },
+    {
+     "StationID": "6928",
+     "StopID": "163426",
+     "StopName": {
+      "En": "MRT Taipei 101 / World Trade Center Sta. (XinYi)",
+      "Zh_tw": "捷運台北101/世貿站(信義)"
+     }
+    },
+    {
+     "StationID": "2029",
+     "StopID": "163427",
+     "StopName": {
+      "En": "MRT Taipei 101 / World Trade Center Sta. (City Hall Rd.)",
+      "Zh_tw": "捷運台北101/世貿站(市府)"
+     }
+    },
+    {
+     "StationID": "6929",
+     "StopID": "16907",
+     "StopName": {
+      "En": "Xinyi and Songren Intersection (Xinyi)",
+      "Zh_tw": "信義松仁路口(信義)"
+     }
+    },
+    {
+     "StationID": "2029",
+     "StopID": "16909",
+     "StopName": {
+      "En": "MRT Taipei 101 / World Trade Center Sta. (City Hall Rd.)",
+      "Zh_tw": "捷運台北101/世貿站(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "16911",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    },
+    {
+     "StationID": "2063",
+     "StopID": "17607",
+     "StopName": {
+      "En": "Taipei City Hall",
+      "Zh_tw": "市政府(市府)"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-11T15:50:56+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-1000",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20905",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "2026臺北馬拉松暨早餐跑(6)0500-0900-7",
+  "Effect": 1,
+  "EndTime": "2026-12-20T09:00:00+08:00",
+  "PublishTime": "2026-12-11T15:27:32+08:00",
+  "Scope": {
+   "Routes": [
+    {
+     "Direction": 0,
+     "RouteID": "15711",
+     "RouteName": {
+      "En": "M9",
+      "Zh_tw": "市民小巴9"
+     }
+    }
+   ],
+   "Stops": [
+    {
+     "StationID": "1361",
+     "StopID": "109814",
+     "StopName": {
+      "En": "Xinsheng Park",
+      "Zh_tw": "新生公園"
+     }
+    },
+    {
+     "StationID": "6666",
+     "StopID": "109815",
+     "StopName": {
+      "En": "The Second Wholesale Fruit and Vegetable Market",
+      "Zh_tw": "第二果菜市場"
+     }
+    },
+    {
+     "StationID": "1000766",
+     "StopID": "109816",
+     "StopName": {
+      "En": "Rongxing Garden",
+      "Zh_tw": "榮星花園"
+     }
+    },
+    {
+     "StationID": "1165603308",
+     "StopID": "11365",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1236",
+     "StopID": "11367",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "1000393",
+     "StopID": "11369",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1165604811",
+     "StopID": "11371",
+     "StopName": {
+      "En": "Chengyuan High School",
+      "Zh_tw": "成淵高中"
+     }
+    },
+    {
+     "StationID": "1000894",
+     "StopID": "11373",
+     "StopName": {
+      "En": "Datong Police Sta.",
+      "Zh_tw": "大同分局"
+     }
+    },
+    {
+     "StationID": "1000398",
+     "StopID": "11375",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1235",
+     "StopID": "11377",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "4098",
+     "StopID": "11379",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1165603308",
+     "StopID": "11801",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "1236",
+     "StopID": "11803",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "1000393",
+     "StopID": "11805",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1165604811",
+     "StopID": "11807",
+     "StopName": {
+      "En": "Chengyuan High School",
+      "Zh_tw": "成淵高中"
+     }
+    },
+    {
+     "StationID": "1000894",
+     "StopID": "11809",
+     "StopName": {
+      "En": "Datong Police Sta.",
+      "Zh_tw": "大同分局"
+     }
+    },
+    {
+     "StationID": "1000398",
+     "StopID": "11811",
+     "StopName": {
+      "En": "MRT Minquan W. Rd. Station",
+      "Zh_tw": "捷運民權西路站"
+     }
+    },
+    {
+     "StationID": "1235",
+     "StopID": "11813",
+     "StopName": {
+      "En": "Minquan and Zhongshan Intersection",
+      "Zh_tw": "民權中山路口"
+     }
+    },
+    {
+     "StationID": "4098",
+     "StopID": "11815",
+     "StopName": {
+      "En": "MRT Zhongshan Elementary School Sta.",
+      "Zh_tw": "捷運中山國小站"
+     }
+    },
+    {
+     "StationID": "101",
+     "StopID": "12017",
+     "StopName": {
+      "En": "Taipei Municipal Meishu Hall",
+      "Zh_tw": "臺北市立美術館"
+     }
+    },
+    {
+     "StationID": "1356",
+     "StopID": "12019",
+     "StopName": {
+      "En": "The Grand Hotel",
+      "Zh_tw": "圓山大飯店"
+     }
+    },
+    {
+     "StationID": "1195",
+     "StopID": "12021",
+     "StopName": {
+      "En": "Radio Taiwan International",
+      "Zh_tw": "中央電台"
+     }
+    },
+    {
+     "StationID": "1260",
+     "StopID": "12023",
+     "StopName": {
+      "En": "Martyr Shrine",
+      "Zh_tw": "忠烈祠"
+     }
+    },
+    {
+     "StationID": "4740",
+     "StopID": "124213",
+     "StopName": {
+      "En": "CHING-KUO Chihai Cultural Park",
+      "Zh_tw": "經國七海文化園區"
+     }
+    },
+    {
+     "StationID": "2317",
+     "StopID": "130123",
+     "StopName": {
+      "En": "MRT Zhongxiao Fuxing Sta.",
+      "Zh_tw": "捷運忠孝復興站"
+     }
+    },
+    {
+     "StationID": "2183",
+     "StopID": "134855",
+     "StopName": {
+      "En": "Daan Vocational High School (MRT Daan Sta.)",
+      "Zh_tw": "大安高工(捷運大安站)"
+     }
+    },
+    {
+     "StationID": "6996",
+     "StopID": "134856",
+     "StopName": {
+      "En": "Daan Vocational High School (MRT Daan Sta.)",
+      "Zh_tw": "大安高工(捷運大安站)"
+     }
+    },
+    {
+     "StationID": "1919",
+     "StopID": "155270",
+     "StopName": {
+      "En": "Executive Yuan",
+      "Zh_tw": "行政院"
+     }
+    },
+    {
+     "StationID": "1000712",
+     "StopID": "155271",
+     "StopName": {
+      "En": "Zhongshan Market",
+      "Zh_tw": "中山市場"
+     }
+    },
+    {
+     "StationID": "1000157",
+     "StopID": "155272",
+     "StopName": {
+      "En": "The Ambassador Hotel",
+      "Zh_tw": "國賓飯店"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-11T15:27:32+08:00",
+  "StartTime": "2026-12-20T05:00:00+08:00",
+  "Status": 2,
+  "Title": "2026臺北馬拉松暨早餐跑(6)0500-0900-7",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20900",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "圓山大飯店舉辦大型宴會活動12/26-27",
+  "Effect": 1,
+  "EndTime": "2026-12-27T23:59:00+08:00",
+  "PublishTime": "2026-12-10T17:06:44+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "1165604765",
+     "StopID": "198423",
+     "StopName": {
+      "En": "Grand Hotel",
+      "Zh_tw": "圓山飯店"
+     }
+    },
+    {
+     "StationID": "1165604765",
+     "StopID": "202080",
+     "StopName": {
+      "En": "Grand Hotel",
+      "Zh_tw": "圓山飯店"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-10T17:06:44+08:00",
+  "StartTime": "2026-12-26T00:00:00+08:00",
+  "Status": 2,
+  "Title": "圓山大飯店舉辦大型宴會活動12/26-27",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ },
+ {
+  "AlertID": "20899",
+  "Cause": 11,
+  "Department": "臺北市公共運輸處",
+  "Description": "圓山大飯店舉辦大型宴會活動12/20",
+  "Effect": 1,
+  "EndTime": "2026-12-20T23:59:00+08:00",
+  "PublishTime": "2026-12-10T17:06:19+08:00",
+  "Scope": {
+   "Stops": [
+    {
+     "StationID": "1165604765",
+     "StopID": "198423",
+     "StopName": {
+      "En": "Grand Hotel",
+      "Zh_tw": "圓山飯店"
+     }
+    },
+    {
+     "StationID": "1165604765",
+     "StopID": "202080",
+     "StopName": {
+      "En": "Grand Hotel",
+      "Zh_tw": "圓山飯店"
+     }
+    }
+   ]
+  },
+  "SrcUpdateTime": "2026-12-10T17:06:19+08:00",
+  "StartTime": "2026-12-20T00:00:00+08:00",
+  "Status": 2,
+  "Title": "圓山大飯店舉辦大型宴會活動12/20",
+  "UpdateTime": "2026-12-19T01:25:56+08:00"
+ }
+]

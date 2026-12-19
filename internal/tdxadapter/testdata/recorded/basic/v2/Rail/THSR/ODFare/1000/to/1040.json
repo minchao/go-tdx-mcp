@@ -1,0 +1,72 @@
+[
+ {
+  "DestinationStationID": "1040",
+  "DestinationStationName": {
+   "En": "Taichung",
+   "Ja": "台中",
+   "Ko": "타이중",
+   "Zh_tw": "台中"
+  },
+  "Direction": 0,
+  "Fares": [
+   {
+    "CabinClass": 1,
+    "FareClass": 1,
+    "Price": 700,
+    "TicketType": 1
+   },
+   {
+    "CabinClass": 2,
+    "FareClass": 1,
+    "Price": 1250,
+    "TicketType": 1
+   },
+   {
+    "CabinClass": 3,
+    "FareClass": 1,
+    "Price": 675,
+    "TicketType": 1
+   },
+   {
+    "CabinClass": 1,
+    "FareClass": 9,
+    "Price": 350,
+    "TicketType": 1
+   },
+   {
+    "CabinClass": 2,
+    "FareClass": 9,
+    "Price": 625,
+    "TicketType": 1
+   },
+   {
+    "CabinClass": 3,
+    "FareClass": 9,
+    "Price": 335,
+    "TicketType": 1
+   },
+   {
+    "CabinClass": 1,
+    "FareClass": 1,
+    "Price": 665,
+    "TicketType": 8
+   },
+   {
+    "CabinClass": 2,
+    "FareClass": 1,
+    "Price": 1185,
+    "TicketType": 8
+   }
+  ],
+  "OriginStationID": "1000",
+  "OriginStationName": {
+   "En": "Taipei",
+   "Ja": "台北",
+   "Ko": "타이페이",
+   "Zh_tw": "台北"
+  },
+  "SrcUpdateTime": "2024-06-07T20:05:43+08:00",
+  "UpdateTime": "2026-12-19T08:21:52+08:00",
+  "VersionID": 1299
+ }
+]

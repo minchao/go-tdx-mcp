@@ -1,0 +1,281 @@
+{
+ "AuthorityCode": "TRA",
+ "AvailableSeatStatuses": [
+  {
+   "ArrivalTime": "12:04",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "L",
+   "DepartureTime": "08:00",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 1,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 994,
+    "Child": 497,
+    "Senior": 497
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "111",
+   "TrainTypeCode": 11,
+   "TravelTime": 244,
+   "TripLine": 1,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  },
+  {
+   "ArrivalTime": "13:05",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "X",
+   "DepartureTime": "08:13",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 1,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 994,
+    "Child": 497,
+    "Senior": 497
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "109",
+   "TrainTypeCode": 3,
+   "TravelTime": 292,
+   "TripLine": 1,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  },
+  {
+   "ArrivalTime": "14:08",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "X",
+   "DepartureTime": "09:00",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 1,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 994,
+    "Child": 497,
+    "Senior": 497
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "O",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "115",
+   "TrainTypeCode": 3,
+   "TravelTime": 308,
+   "TripLine": 1,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  },
+  {
+   "ArrivalTime": "14:41",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "X",
+   "DepartureTime": "09:25",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 1,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 994,
+    "Child": 497,
+    "Senior": 497
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "171",
+   "TrainTypeCode": 2,
+   "TravelTime": 316,
+   "TripLine": 2,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  },
+  {
+   "ArrivalTime": "14:03",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "L",
+   "DepartureTime": "10:00",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 1,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 994,
+    "Child": 497,
+    "Senior": 497
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "L",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "131",
+   "TrainTypeCode": 11,
+   "TravelTime": 243,
+   "TripLine": 1,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  },
+  {
+   "ArrivalTime": "14:56",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "L",
+   "DepartureTime": "10:20",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 1,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 994,
+    "Child": 497,
+    "Senior": 497
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "117",
+   "TrainTypeCode": 11,
+   "TravelTime": 276,
+   "TripLine": 1,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  },
+  {
+   "ArrivalTime": "17:00",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "X",
+   "DepartureTime": "10:29",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 0,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 1286,
+    "Child": 643,
+    "Senior": 643
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "422",
+   "TrainTypeCode": 11,
+   "TravelTime": 391,
+   "TripLine": 0,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  },
+  {
+   "ArrivalTime": "15:36",
+   "AuthorityCode": "TRA",
+   "BusinessSeatStatus": "L",
+   "DepartureTime": "11:00",
+   "DestinationStationID": "4400",
+   "DestinationStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "Direction": 1,
+   "EndingStationID": "4400",
+   "EndingStationName": {
+    "En": "Kaohsiung",
+    "Zh_tw": "高雄"
+   },
+   "ODFare": {
+    "Adult": 994,
+    "Child": 497,
+    "Senior": 497
+   },
+   "OriginStationID": "1000",
+   "OriginStationName": {
+    "En": "Taipei",
+    "Zh_tw": "臺北"
+   },
+   "StandardSeatStatus": "X",
+   "TrainDate": "2026-12-20",
+   "TrainNo": "121",
+   "TrainTypeCode": 11,
+   "TravelTime": 276,
+   "TripLine": 1,
+   "UpdateTime": "2026-12-19T19:48:00+08:00"
+  }
+ ],
+ "SrcUpdateInterval": -1,
+ "SrcUpdateTime": "2026-12-19T19:48:00+08:00",
+ "UpdateInterval": -1,
+ "UpdateTime": "2026-12-19T19:48:00+08:00"
+}

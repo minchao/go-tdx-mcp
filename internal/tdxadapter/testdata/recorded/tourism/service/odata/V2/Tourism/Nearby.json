@@ -1,0 +1,828 @@
+{
+ "RelatedAirportCarParks": [],
+ "RelatedAirports": [],
+ "RelatedAttractions": [
+  {
+   "AttractionID": "Attraction_379000000A_000032",
+   "AttractionName": "台北當代藝術館",
+   "PositionLat": 25.05072,
+   "PositionLon": 121.51892
+  },
+  {
+   "AttractionID": "Attraction_379000000A_000348",
+   "AttractionName": "臺北市交通資訊中心",
+   "PositionLat": 25.04925,
+   "PositionLon": 121.51873
+  },
+  {
+   "AttractionID": "Attraction_379000000A_001583",
+   "AttractionName": "後站商圈",
+   "PositionLat": 25.05038,
+   "PositionLon": 121.51357
+  },
+  {
+   "AttractionID": "Attraction_379000000A_001591",
+   "AttractionName": "台北地下街",
+   "PositionLat": 25.04956,
+   "PositionLon": 121.51389
+  },
+  {
+   "AttractionID": "Attraction_379000000A_001726",
+   "AttractionName": "臺鐵臺北車站",
+   "PositionLat": 25.04775,
+   "PositionLon": 121.51704
+  },
+  {
+   "AttractionID": "Attraction_379000000A_001733",
+   "AttractionName": "逸仙公園",
+   "PositionLat": 25.04774,
+   "PositionLon": 121.52007
+  },
+  {
+   "AttractionID": "Attraction_A25000000E_000100",
+   "AttractionName": "日星鑄字行",
+   "PositionLat": 25.05218,
+   "PositionLon": 121.51638
+  }
+ ],
+ "RelatedBikeStations": [
+  {
+   "PositionLat": 25.04503,
+   "PositionLon": 121.51968,
+   "StationID": "500106071",
+   "StationName": "YouBike2.0_中山青島路口",
+   "StationUID": "TPE500106071"
+  },
+  {
+   "PositionLat": 25.04461,
+   "PositionLon": 121.5188,
+   "StationID": "500106105",
+   "StationName": "YouBike2.0_臺大醫院兒童醫院",
+   "StationUID": "TPE500106105"
+  },
+  {
+   "PositionLat": 25.04925,
+   "PositionLon": 121.51468,
+   "StationID": "500103037",
+   "StationName": "YouBike2.0_太原廣場",
+   "StationUID": "TPE500103037"
+  },
+  {
+   "PositionLat": 25.04937,
+   "PositionLon": 121.51914,
+   "StationID": "500103051",
+   "StationName": "YouBike2.0_臺北轉運站(華陰街)",
+   "StationUID": "TPE500103051"
+  },
+  {
+   "PositionLat": 25.04879,
+   "PositionLon": 121.51626,
+   "StationID": "500103059",
+   "StationName": "YouBike2.0_承德鄭州路口(市民高架下)",
+   "StationUID": "TPE500103059"
+  },
+  {
+   "PositionLat": 25.05066,
+   "PositionLon": 121.51846,
+   "StationID": "500103090",
+   "StationName": "YouBike2.0_臺北當代藝術館",
+   "StationUID": "TPE500103090"
+  },
+  {
+   "PositionLat": 25.04842,
+   "PositionLon": 121.51994,
+   "StationID": "500106067",
+   "StationName": "YouBike2.0_臺北轉運站",
+   "StationUID": "TPE500106067"
+  },
+  {
+   "PositionLat": 25.04821,
+   "PositionLon": 121.51903,
+   "StationID": "500106080",
+   "StationName": "YouBike2.0_捷運臺北車站(M2出口)",
+   "StationUID": "TPE500106080"
+  },
+  {
+   "PositionLat": 25.04779,
+   "PositionLon": 121.52042,
+   "StationID": "500106083",
+   "StationName": "YouBike2.0_臺北市國父史蹟館(逸仙公園)",
+   "StationUID": "TPE500106083"
+  },
+  {
+   "PositionLat": 25.04724,
+   "PositionLon": 121.51272,
+   "StationID": "500106112",
+   "StationName": "YouBike2.0_忠孝西重慶南路口",
+   "StationUID": "TPE500106112"
+  }
+ ],
+ "RelatedBusStations": [
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StationID": "1000082",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "TPE1000082"
+  },
+  {
+   "PositionLat": 25.04741,
+   "PositionLon": 121.513985,
+   "StationID": "1165604589",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "TPE1165604589"
+  },
+  {
+   "PositionLat": 25.047175,
+   "PositionLon": 121.514053,
+   "StationID": "1165604592",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "TPE1165604592"
+  },
+  {
+   "PositionLat": 25.046456,
+   "PositionLon": 121.51776,
+   "StationID": "1165609645",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "TPE1165609645"
+  },
+  {
+   "PositionLat": 25.050735,
+   "PositionLon": 121.516773,
+   "StationID": "1411",
+   "StationName": "臺北車站(承德)",
+   "StationUID": "TPE1411"
+  },
+  {
+   "PositionLat": 25.050289,
+   "PositionLon": 121.51694,
+   "StationID": "16254",
+   "StationName": "臺北車站(承德)",
+   "StationUID": "TPE16254"
+  },
+  {
+   "PositionLat": 25.044844,
+   "PositionLon": 121.517704,
+   "StationID": "1890",
+   "StationName": "臺北車站(青島)",
+   "StationUID": "TPE1890"
+  },
+  {
+   "PositionLat": 25.046564,
+   "PositionLon": 121.515689,
+   "StationID": "1882",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "TPE1882"
+  },
+  {
+   "PositionLat": 25.043929,
+   "PositionLon": 121.516775,
+   "StationID": "1884",
+   "StationName": "臺北車站(公園)",
+   "StationUID": "TPE1884"
+  },
+  {
+   "PositionLat": 25.046256,
+   "PositionLon": 121.517004,
+   "StationID": "1886",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "TPE1886"
+  },
+  {
+   "PositionLat": 25.046815,
+   "PositionLon": 121.514522,
+   "StationID": "1888",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "TPE1888"
+  },
+  {
+   "PositionLat": 25.046552,
+   "PositionLon": 121.513162,
+   "StationID": "1891",
+   "StationName": "臺北車站(重慶)",
+   "StationUID": "TPE1891"
+  },
+  {
+   "PositionLat": 25.046027,
+   "PositionLon": 121.513879,
+   "StationID": "1892",
+   "StationName": "臺北車站(開封)",
+   "StationUID": "TPE1892"
+  },
+  {
+   "PositionLat": 25.048497,
+   "PositionLon": 121.517198,
+   "StationID": "1895",
+   "StationName": "臺北車站(鄭州)",
+   "StationUID": "TPE1895"
+  },
+  {
+   "PositionLat": 25.04881,
+   "PositionLon": 121.517471,
+   "StationID": "50042",
+   "StationName": "臺北車站(鄭州)",
+   "StationUID": "TPE50042"
+  },
+  {
+   "PositionLat": 25.04741,
+   "PositionLon": 121.513985,
+   "StationID": "1165604589",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "NWT1165604589"
+  },
+  {
+   "PositionLat": 25.047175,
+   "PositionLon": 121.514053,
+   "StationID": "1165604592",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "NWT1165604592"
+  },
+  {
+   "PositionLat": 25.050735,
+   "PositionLon": 121.516773,
+   "StationID": "1411",
+   "StationName": "臺北車站(承德)",
+   "StationUID": "NWT1411"
+  },
+  {
+   "PositionLat": 25.046564,
+   "PositionLon": 121.515689,
+   "StationID": "1882",
+   "StationName": "臺北車站(忠孝)",
+   "StationUID": "NWT1882"
+  },
+  {
+   "PositionLat": 25.044844,
+   "PositionLon": 121.517704,
+   "StationID": "1890",
+   "StationName": "臺北車站(青島)",
+   "StationUID": "NWT1890"
+  },
+  {
+   "PositionLat": 25.046552,
+   "PositionLon": 121.513162,
+   "StationID": "1891",
+   "StationName": "臺北車站(重慶)",
+   "StationUID": "NWT1891"
+  },
+  {
+   "PositionLat": 25.046027,
+   "PositionLon": 121.513879,
+   "StationID": "1892",
+   "StationName": "臺北車站(開封)",
+   "StationUID": "NWT1892"
+  },
+  {
+   "PositionLat": 25.048497,
+   "PositionLon": 121.517198,
+   "StationID": "1895",
+   "StationName": "臺北車站(鄭州)",
+   "StationUID": "NWT1895"
+  }
+ ],
+ "RelatedBusStops": [
+  {
+   "PositionLat": 25.046256,
+   "PositionLon": 121.517004,
+   "StopID": "10175",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE10175"
+  },
+  {
+   "PositionLat": 25.04741,
+   "PositionLon": 121.513985,
+   "StopID": "10242",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE10242"
+  },
+  {
+   "PositionLat": 25.046552,
+   "PositionLon": 121.513162,
+   "StopID": "10330",
+   "StopName": "臺北車站(重慶)",
+   "StopUID": "TPE10330"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "10654",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE10654"
+  },
+  {
+   "PositionLat": 25.046256,
+   "PositionLon": 121.517004,
+   "StopID": "10672",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE10672"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "10794",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE10794"
+  },
+  {
+   "PositionLat": 25.046256,
+   "PositionLon": 121.517004,
+   "StopID": "10834",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE10834"
+  },
+  {
+   "PositionLat": 25.046256,
+   "PositionLon": 121.517004,
+   "StopID": "10942",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE10942"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "11039",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE11039"
+  },
+  {
+   "PositionLat": 25.044844,
+   "PositionLon": 121.517704,
+   "StopID": "11434",
+   "StopName": "臺北車站(青島)",
+   "StopUID": "TPE11434"
+  },
+  {
+   "PositionLat": 25.043929,
+   "PositionLon": 121.516775,
+   "StopID": "11476",
+   "StopName": "臺北車站(公園)",
+   "StopUID": "TPE11476"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "11725",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE11725"
+  },
+  {
+   "PositionLat": 25.046815,
+   "PositionLon": 121.514522,
+   "StopID": "11730",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE11730"
+  },
+  {
+   "PositionLat": 25.048497,
+   "PositionLon": 121.517198,
+   "StopID": "12112",
+   "StopName": "臺北車站(鄭州)",
+   "StopUID": "TPE12112"
+  },
+  {
+   "PositionLat": 25.047175,
+   "PositionLon": 121.514053,
+   "StopID": "12114",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE12114"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "125336",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE125336"
+  },
+  {
+   "PositionLat": 25.046256,
+   "PositionLon": 121.517004,
+   "StopID": "125357",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE125357"
+  },
+  {
+   "PositionLat": 25.050735,
+   "PositionLon": 121.516773,
+   "StopID": "129900",
+   "StopName": "臺北車站(承德)",
+   "StopUID": "TPE129900"
+  },
+  {
+   "PositionLat": 25.050289,
+   "PositionLon": 121.51694,
+   "StopID": "129903",
+   "StopName": "臺北車站(承德)",
+   "StopUID": "TPE129903"
+  },
+  {
+   "PositionLat": 25.044844,
+   "PositionLon": 121.517704,
+   "StopID": "13660",
+   "StopName": "臺北車站(青島)",
+   "StopUID": "TPE13660"
+  },
+  {
+   "PositionLat": 25.046564,
+   "PositionLon": 121.515689,
+   "StopID": "15250",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE15250"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "15315",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE15315"
+  },
+  {
+   "PositionLat": 25.043929,
+   "PositionLon": 121.516775,
+   "StopID": "153801",
+   "StopName": "臺北車站(公園)",
+   "StopUID": "TPE153801"
+  },
+  {
+   "PositionLat": 25.048497,
+   "PositionLon": 121.517198,
+   "StopID": "15422",
+   "StopName": "臺北車站(鄭州)",
+   "StopUID": "TPE15422"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "15456",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE15456"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "15607",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE15607"
+  },
+  {
+   "PositionLat": 25.050735,
+   "PositionLon": 121.516773,
+   "StopID": "16580",
+   "StopName": "臺北車站(承德)",
+   "StopUID": "TPE16580"
+  },
+  {
+   "PositionLat": 25.046541,
+   "PositionLon": 121.516722,
+   "StopID": "16691",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE16691"
+  },
+  {
+   "PositionLat": 25.046815,
+   "PositionLon": 121.514522,
+   "StopID": "16984",
+   "StopName": "臺北車站(忠孝)",
+   "StopUID": "TPE16984"
+  },
+  {
+   "PositionLat": 25.044844,
+   "PositionLon": 121.517704,
+   "StopID": "170429",
+   "StopName": "臺北車站(青島)",
+   "StopUID": "TPE170429"
+  }
+ ],
+ "RelatedCityCarParks": [
+  {
+   "CarParkID": "TPE0047",
+   "CarParkName": "臺北車站東區地下停車場",
+   "PositionLat": 25.04769,
+   "PositionLon": 121.51769
+  },
+  {
+   "CarParkID": "TPE0871",
+   "CarParkName": "臺北車站西區地下停車場",
+   "PositionLat": 25.04785,
+   "PositionLon": 121.51662
+  },
+  {
+   "CarParkID": "TPE0085",
+   "CarParkName": "臺北車站西側地上停車場",
+   "PositionLat": 25.04763,
+   "PositionLon": 121.51653
+  },
+  {
+   "CarParkID": "TPE1760",
+   "CarParkName": "皇翔臺北廣場停車場",
+   "PositionLat": 25.04947,
+   "PositionLon": 121.51637
+  },
+  {
+   "CarParkID": "TPE0220",
+   "CarParkName": "台北地下街停車場",
+   "PositionLat": 25.04851,
+   "PositionLon": 121.51801
+  },
+  {
+   "CarParkID": "TPE1934",
+   "CarParkName": "USPACE台北鉑萃酒店停車場",
+   "PositionLat": 25.04513,
+   "PositionLon": 121.51881
+  },
+  {
+   "CarParkID": "TPE0446",
+   "CarParkName": "台北車站K區地下街停車場",
+   "PositionLat": 25.04701,
+   "PositionLon": 121.51756
+  }
+ ],
+ "RelatedCyclingRoutes": [],
+ "RelatedEvents": [
+  {
+   "EventID": "Event_A15010000H_081941",
+   "EventName": "2026台灣部落觀光嘉年華",
+   "PositionLat": 25.04732,
+   "PositionLon": 121.516
+  },
+  {
+   "EventID": "Event_A15010800H_003510",
+   "EventName": "2026仲夏．來阿里山（產業展）",
+   "PositionLat": 25.0473,
+   "PositionLon": 121.51984
+  }
+ ],
+ "RelatedFreewayCarParks": [],
+ "RelatedHotels": [
+  {
+   "HotelID": "Hotel_A15010000H_003391",
+   "HotelName": "璞漣商務旅館臺北車站店",
+   "PositionLat": 25.050169,
+   "PositionLon": 121.515258
+  },
+  {
+   "HotelID": "Hotel_A15010000H_001187",
+   "HotelName": "台北君品大酒店",
+   "PositionLat": 25.049456,
+   "PositionLon": 121.51687
+  },
+  {
+   "HotelID": "Hotel_A15010000H_006020",
+   "HotelName": "雀客快捷台北車站",
+   "PositionLat": 25.051658,
+   "PositionLon": 121.515466
+  },
+  {
+   "HotelID": "Hotel_A15010000H_009748",
+   "HotelName": "台北青年國際旅館",
+   "PositionLat": 25.045644,
+   "PositionLon": 121.516551
+  },
+  {
+   "HotelID": "Hotel_A15010000H_010571",
+   "HotelName": "台北凱撒大飯店",
+   "PositionLat": 25.046215,
+   "PositionLon": 121.516597
+  },
+  {
+   "HotelID": "Hotel_A15010000H_017029",
+   "HotelName": "新驛旅店台北車站三館",
+   "PositionLat": 25.050978,
+   "PositionLon": 121.516706
+  },
+  {
+   "HotelID": "Hotel_A15010000H_020348",
+   "HotelName": "新驛旅店台北車站二館",
+   "PositionLat": 25.051103,
+   "PositionLon": 121.516561
+  },
+  {
+   "HotelID": "Hotel_A15010000H_032943",
+   "HotelName": "台北棧",
+   "PositionLat": 25.045402,
+   "PositionLon": 121.515611
+  },
+  {
+   "HotelID": "Hotel_A15010000H_036572",
+   "HotelName": "天雲旅棧台北開封",
+   "PositionLat": 25.046098,
+   "PositionLon": 121.514815
+  }
+ ],
+ "RelatedInterCityBusStations": [
+  {
+   "PositionLat": 25.04887,
+   "PositionLon": 121.51761,
+   "StationID": "107352",
+   "StationName": "臺北轉運站",
+   "StationUID": "THB107352"
+  },
+  {
+   "PositionLat": 25.04882,
+   "PositionLon": 121.51764,
+   "StationID": "136440",
+   "StationName": "臺北車站(鄭州)",
+   "StationUID": "THB136440"
+  },
+  {
+   "PositionLat": 25.048361,
+   "PositionLon": 121.517615,
+   "StationID": "136462",
+   "StationName": "臺北車站(鄭州)",
+   "StationUID": "THB136462"
+  },
+  {
+   "PositionLat": 25.047926,
+   "PositionLon": 121.518407,
+   "StationID": "136463",
+   "StationName": "臺北車站(東三門)",
+   "StationUID": "THB136463"
+  },
+  {
+   "PositionLat": 25.05042,
+   "PositionLon": 121.51669,
+   "StationID": "141923",
+   "StationName": "臺北轉運站",
+   "StationUID": "THB141923"
+  }
+ ],
+ "RelatedInterCityBusStops": [
+  {
+   "PositionLat": 25.04887,
+   "PositionLon": 121.51761,
+   "StopID": "237066",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB237066"
+  },
+  {
+   "PositionLat": 25.04887,
+   "PositionLon": 121.51761,
+   "StopID": "289792",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB289792"
+  },
+  {
+   "PositionLat": 25.048851,
+   "PositionLon": 121.51747,
+   "StopID": "289793",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB289793"
+  },
+  {
+   "PositionLat": 25.049405,
+   "PositionLon": 121.516778,
+   "StopID": "289796",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB289796"
+  },
+  {
+   "PositionLat": 25.04887,
+   "PositionLon": 121.51761,
+   "StopID": "289798",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB289798"
+  },
+  {
+   "PositionLat": 25.04885,
+   "PositionLon": 121.51747,
+   "StopID": "289799",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB289799"
+  },
+  {
+   "PositionLat": 25.04885,
+   "PositionLon": 121.51747,
+   "StopID": "289800",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB289800"
+  },
+  {
+   "PositionLat": 25.04882,
+   "PositionLon": 121.51764,
+   "StopID": "300475",
+   "StopName": "臺北車站(鄭州)",
+   "StopUID": "THB300475"
+  },
+  {
+   "PositionLat": 25.048361,
+   "PositionLon": 121.517615,
+   "StopID": "300514",
+   "StopName": "臺北車站(鄭州)",
+   "StopUID": "THB300514"
+  },
+  {
+   "PositionLat": 25.047926,
+   "PositionLon": 121.518407,
+   "StopID": "300516",
+   "StopName": "臺北車站(東三門)",
+   "StopUID": "THB300516"
+  },
+  {
+   "PositionLat": 25.05042,
+   "PositionLon": 121.51669,
+   "StopID": "307595",
+   "StopName": "臺北轉運站",
+   "StopUID": "THB307595"
+  }
+ ],
+ "RelatedMetroStations": [
+  {
+   "PositionLat": 25.04631,
+   "PositionLon": 121.517415,
+   "StationID": "BL12",
+   "StationName": "台北車站",
+   "StationUID": "TRTC-BL12"
+  },
+  {
+   "PositionLat": 25.04631,
+   "PositionLon": 121.517415,
+   "StationID": "R10",
+   "StationName": "台北車站",
+   "StationUID": "TRTC-R10"
+  },
+  {
+   "PositionLat": 25.04869,
+   "PositionLon": 121.51428,
+   "StationID": "A1",
+   "StationName": "台北車站",
+   "StationUID": "TYMC-A1"
+  }
+ ],
+ "RelatedPortCarParks": [],
+ "RelatedPorts": [],
+ "RelatedRailStationCarParks": [
+  {
+   "CarParkID": "TRAJLY0105W",
+   "CarParkName": "臺北車站西區地下停車場",
+   "PositionLat": 25.047541,
+   "PositionLon": 121.515388
+  },
+  {
+   "CarParkID": "TRAJLY0104",
+   "CarParkName": "臺北車站西側地上停車場",
+   "PositionLat": 25.04801,
+   "PositionLon": 121.515732
+  },
+  {
+   "CarParkID": "TRAJLY0105E",
+   "CarParkName": "臺北車站東區地下停車場",
+   "PositionLat": 25.047319,
+   "PositionLon": 121.519798
+  }
+ ],
+ "RelatedRestaurants": [],
+ "RelatedThsrRailStations": [
+  {
+   "PositionLat": 25.04767,
+   "PositionLon": 121.516983,
+   "StationID": "1000",
+   "StationName": "台北",
+   "StationUID": "THSR-1000"
+  }
+ ],
+ "RelatedTourismCarParks": [],
+ "RelatedTourismServiceSites": [
+  {
+   "PositionLat": 25.04772,
+   "PositionLon": 121.5174,
+   "TourismServiceSiteID": "TourismServiceSite_A15010000H_000005",
+   "TourismServiceSiteName": "臺北火車站旅遊服務中心"
+  },
+  {
+   "PositionLat": 25.04874,
+   "PositionLon": 121.5135,
+   "TourismServiceSiteID": "TourismServiceSite_A15010000H_000160",
+   "TourismServiceSiteName": "桃園捷運A1台北車站旅遊服務中心"
+  },
+  {
+   "PositionLat": 25.0487,
+   "PositionLon": 121.515,
+   "TourismServiceSiteID": "TourismServiceSite_A15010000H_000193",
+   "TourismServiceSiteName": "台北地下街"
+  },
+  {
+   "PositionLat": 25.05101,
+   "PositionLon": 121.5153,
+   "TourismServiceSiteID": "TourismServiceSite_A15010000H_000262",
+   "TourismServiceSiteName": "東東玩具城"
+  }
+ ],
+ "RelatedTraRailStations": [
+  {
+   "PositionLat": 25.04775,
+   "PositionLon": 121.51711,
+   "StationID": "1000",
+   "StationName": "臺北",
+   "StationUID": "TRA-1000"
+  },
+  {
+   "PositionLat": 25.04774,
+   "PositionLon": 121.51711,
+   "StationID": "1001",
+   "StationName": "臺北-環島",
+   "StationUID": "TRA-1001"
+  }
+ ],
+ "RelatedTrails": [],
+ "RelationClass": "Nearby",
+ "UpdateTime": "2026-12-19T16:55:23.4678089+08:00"
+}

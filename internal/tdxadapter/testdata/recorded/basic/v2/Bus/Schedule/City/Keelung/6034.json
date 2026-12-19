@@ -1,0 +1,76 @@
+[
+ {
+  "Direction": 0,
+  "OperatorCode": "",
+  "OperatorID": "109",
+  "OperatorNo": "1107",
+  "RouteID": "0180",
+  "RouteName": {
+   "En": "6034",
+   "Zh_tw": "6034"
+  },
+  "RouteUID": "KEE0180",
+  "SubRouteID": "018001",
+  "SubRouteName": {
+   "En": "6034",
+   "Zh_tw": "6034"
+  },
+  "SubRouteUID": "KEE018001",
+  "Timetables": [
+   {
+    "IsLowFloor": false,
+    "ServiceDay": {
+     "Friday": 1,
+     "Monday": 1,
+     "Saturday": 0,
+     "Sunday": 0,
+     "Thursday": 1,
+     "Tuesday": 1,
+     "Wednesday": 1
+    },
+    "SpecialDays": [
+     {
+      "Dates": [
+       "2026-12-25",
+       "2026-12-26"
+      ],
+      "Description": "未營運",
+      "ServiceStatus": 0
+     },
+     {
+      "DatePeriod": {
+       "EndDate": "2026-12-27",
+       "StartDate": "2026-12-25"
+      },
+      "Description": "國定假日停駛",
+      "ServiceStatus": 0
+     },
+     {
+      "DatePeriod": {
+       "EndDate": "2027-01-03",
+       "StartDate": "2027-01-01"
+      },
+      "Description": "國定假日停駛",
+      "ServiceStatus": 0
+     }
+    ],
+    "StopTimes": [
+     {
+      "ArrivalTime": "07:20",
+      "DepartureTime": "07:20",
+      "StopID": "306845",
+      "StopName": {
+       "En": "Dongan Temple",
+       "Zh_tw": "東安宮"
+      },
+      "StopSequence": 1,
+      "StopUID": "KEE306845"
+     }
+    ],
+    "TripID": "1"
+   }
+  ],
+  "UpdateTime": "2026-12-19T14:53:21+08:00",
+  "VersionID": 8222
+ }
+]

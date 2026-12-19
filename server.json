@@ -1,0 +1,46 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.minchao/go-tdx-mcp",
+  "title": "Taiwan TDX Transport MCP Server",
+  "description": "Model Context Protocol server for Taiwan's TDX transport data: bus, rail, metro, bike, flights, ferries and tourism, built on minchao/go-tdx.",
+  "repository": {
+    "url": "https://github.com/minchao/go-tdx-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/minchao/go-tdx-mcp:0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TDX_CLIENT_ID",
+          "description": "TDX API Client Id (https://tdx.transportdata.tw/)",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "TDX_CLIENT_SECRET",
+          "description": "TDX API Client Secret",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "TDX_MCP_RATE_LIMIT",
+          "description": "API requests allowed by your TDX plan, N/s or N/m (default 5/m for the free plan)",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "TDX_MCP_TOOLSETS",
+          "description": "Enabled toolsets: default, all, or comma-separated names",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

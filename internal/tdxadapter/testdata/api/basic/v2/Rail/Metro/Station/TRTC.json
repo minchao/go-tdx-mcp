@@ -1,0 +1,41 @@
+[
+ {
+  "StationUID": "TRTC-BL12",
+  "StationID": "BL12",
+  "StationName": {
+   "Zh_tw": "台北車站",
+   "En": "Taipei Main Station"
+  },
+  "StationAddress": "a",
+  "BikeAllowOnHoliday": true,
+  "SrcUpdateTime": "x",
+  "UpdateTime": "x",
+  "VersionID": 1
+ },
+ {
+  "StationUID": "TRTC-R10",
+  "StationID": "R10",
+  "StationName": {
+   "Zh_tw": "台北車站",
+   "En": "Taipei Main Station"
+  },
+  "StationAddress": "a",
+  "BikeAllowOnHoliday": true,
+  "SrcUpdateTime": "x",
+  "UpdateTime": "x",
+  "VersionID": 1
+ },
+ {
+  "StationUID": "TRTC-G07",
+  "StationID": "G07",
+  "StationName": {
+   "Zh_tw": "公館",
+   "En": "Gongguan"
+  },
+  "StationAddress": "a",
+  "BikeAllowOnHoliday": true,
+  "SrcUpdateTime": "x",
+  "UpdateTime": "x",
+  "VersionID": 1
+ }
+]

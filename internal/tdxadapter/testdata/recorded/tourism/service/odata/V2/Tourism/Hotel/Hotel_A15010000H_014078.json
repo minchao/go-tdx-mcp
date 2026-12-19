@@ -1,0 +1,167 @@
+{
+ "AccessibleRooms": 5,
+ "AlternateNames": [],
+ "CeilingPrice": 480000,
+ "CheckTimes": [],
+ "Description": "圓山飯店創立於西元1952年，十四層宮殿式大樓，巍峨高聳於圓山之腰，前臨基隆河、後倚陽明山、東望松山、西眺淡水。飯店紅柱金瓦氣勢宏偉的外觀，襯托富麗堂皇的氣氛，傳達了東方宮殿建築之美，是台北市的代表地標之一，聞名世界，是中外人士觀光住宿或商務會議的最佳選擇。 飯店擁有408間客房，白天鳥瞰台北市的繁華市容，夜晚一覽台北市的寧靜夜景，是圓山飯店提供給貴賓的絕妙享受。飯店內設有中、西式餐廳，提供極致美食佳餚。圓山大飯店五星級的優質設施與服務，誠摯邀請您前來體驗與感受這獨一無二的圓山風情。",
+ "Facilities": [],
+ "Geometry": null,
+ "HotelCertificationMarks": [],
+ "HotelClasses": [
+  1
+ ],
+ "HotelID": "Hotel_A15010000H_014078",
+ "HotelLicenseNumber": "交觀宿字第1594號",
+ "HotelName": "圓山大飯店",
+ "HotelStars": 5,
+ "Images": [
+  {
+   "Description": "約28坪的菁英環景套房，位於14層宮殿式大樓7~9樓四個角落，寬廠空間兼具現代化居住設備，並以近代中國飾品點綴西式室內設計為主軸，運用柔和色系營造古典雅緻、舒適氛圍。視野絕佳的落地窗，白日青山綠水與夜晚燈火通明的台北市景盡入眼底，為高品味的嘉賓們最佳居處。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "菁英環景套房7-9F",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60764.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約20坪的天際套房，自客房內落地窗遠眺遠處，讓您心曠神怡。中國式沉穩的設計風格，搭配現代化科技設備，呈現高質感與舒適的氛圍，提供旅客古典脫俗的休憩空間。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "天際套房2-6F",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60765.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約11坪的高級客房，提供貼心的客房備品、現代化的設備與專業的飯店服務。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "高級客房(後館麒麟)",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60766.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約8坪的無景溫馨客房，經由設計師巧妙設計，為住客構築簡約、溫馨的居住氛圍。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "精緻無窗客房2-9F",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60767.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約28坪的環景套房，位於14層宮殿式大樓2~6樓中東、西側四個角落，以簡約大方的中國式設計風格為主軸，透露沉穩氣質。空間寬敞的獨立起居室與臥室，適合家人共處或商務洽談。不論步出室外陽台或憑窗遠眺，遠方青山綠水與台北市璀燦的夜景一幕幕映入眼簾，賞心悅目的景觀緻，將令您永生難忘。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "環景套房2-6F",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60768.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約20坪的菁英天際套房，位於14層宮殿式大樓7~9樓中東、西側，以寬敞無壓迫感的居住空間迎接嘉賓的蒞臨，獨立起居室與臥室提供嘉賓洽商理想空間。精心提供之頂級布品與現代化設備，融和西方與東方元素的設計風，配合窗外台北市山水怡人景緻，是您舒緩情緒的最佳選擇。同時住客享有菁英樓層嘉賓獨享禮遇。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "菁英天際套房7-9F",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60769.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約14坪的景觀豪華客房，位於14層宮殿式大樓中2~6樓，提供貴賓寬廣生活空間，室內古色古香深具中國品味之沙發與燈飾，更顯中國建築元素的魅力，窗外台北市景或青山綠水誘人的景緻，更為您帶來心靈愉悅的氛圍。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "豪華客房2-6F",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60770.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約14坪的菁英豪華客房，位於14層宮殿式大樓7~9樓外側景觀房，當代頂級備品與現代化設備，搭配近代中國元素裝飾，襯托出清新脫俗、典雅高貴的設計氛圍。大落地窗外遠山綠水開闊天空，吸引著旅客們的目光，讓您頓時拋開世俗一切煩憂，盡情享受這大自然的美，並享有菁英樓層貴賓獨享貼心禮遇。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "菁英豪華客房7-9F",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/60771.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約14坪的景觀豪華客房，位於14層宮殿式大樓中2~6樓，提供貴賓寬廣生活空間，室內古色古香深具中國品味之沙發與燈飾，更顯中國建築元素的魅力，窗外台北市景誘人的景緻，更為您帶來心靈愉悅的氛圍。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "天際客房",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/185224.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約14坪的菁英天際客房，位於14層宮殿式大樓7~9樓外側景觀房，當代頂級備品與現代化設備，搭配近代中國元素裝飾，襯托出清新脫俗、典雅高貴的設計氛圍。大落地窗外眺望台北市景，吸引著旅客們的目光，讓您頓時拋開世俗一切煩憂，盡情享受這大自然的美，並享有菁英樓層貴賓獨享貼心禮遇。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "菁英天際客房7-9樓",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/185223.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約8坪的無景溫馨客房，經由設計師巧妙設計，為住客構築簡約、溫馨的居住氛圍。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "精緻無窗客房(無障礙房)",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/233292.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "約10坪的高級客房，提供貼心的客房備品、現代化的設備與專業的飯店服務。",
+   "Height": null,
+   "Keywords": [],
+   "Name": "高級客房(本館側景)",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/234202.jpg?v=20261219",
+   "Width": null
+  },
+  {
+   "Description": "圓山行館",
+   "Height": null,
+   "Keywords": [],
+   "Name": "圓山行館",
+   "URL": "https://taiwan.taiwanstay.net.tw/twpic/234212.jpg?v=20261219",
+   "Width": null
+  }
+ ],
+ "LiftingEquipments": 1,
+ "LocatedCities": [],
+ "LowestPrice": 8800,
+ "MapURLs": [],
+ "Organizations": [
+  {
+   "AgencyCode": null,
+   "Class": "Operator",
+   "Email": null,
+   "Faxes": [],
+   "MobilePhones": [],
+   "Name": "財團法人台灣敦睦聯誼會所屬作業組織圓山大飯店",
+   "TaxCode": "11731806",
+   "URL": null
+  }
+ ],
+ "ParkingInfo": "車位:小客車357輛、機車0輛、大客車9輛",
+ "ParkingSpaces": 366,
+ "PaymentMethods": [],
+ "PositionLat": 25.078575,
+ "PositionLon": 121.5261429,
+ "PostalAddress": {
+  "City": "臺北市",
+  "CityCode": "63000",
+  "StreetAddress": "中山北路4段1巷1號",
+  "Town": "中山區",
+  "TownCode": "63000040",
+  "ZipCode": "104"
+ },
+ "Remarks": "",
+ "ReservationURLs": [],
+ "RoomInfo": "套房36000;套房22000;雙人房12000;雙人房8800;套房30000;套房26000;雙人房12800;雙人房13800;雙人房14800;雙人房15800;雙人房(無障礙客房)8800;雙人房12000;雙人房480000;雙人房14800;套房26000;套房30000;",
+ "SameAsURLs": [],
+ "ServiceInfo": "餐廳,會議場所,咖啡廳,酒吧,宴會廳,健身房,商店,游泳池,無線網路,三溫暖,國民旅遊卡,停車場,無障礙客房,上網電腦(免費),洗衣服務,郵電服務,商務旅遊中心,貴重物品保管專櫃,接送服務,行動支付,導覽解說,穆斯林餐廳,哺乳室,AED,外幣兌換",
+ "ServiceStatus": 1,
+ "ServiceTimeInfo": "",
+ "SocialMediaURLs": [],
+ "TaiwanHost": 1,
+ "Toilets": 2,
+ "TotalCapacity": 816,
+ "TotalRooms": 408,
+ "TrafficInfo": "",
+ "UpdateTime": "2026-04-21T12:00:26+08:00",
+ "WebsiteUrl": "http://www.grand-hotel.org"
+}

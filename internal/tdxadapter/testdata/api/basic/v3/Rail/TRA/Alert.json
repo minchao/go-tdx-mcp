@@ -1,0 +1,8 @@
+{"UpdateTime":"2026-12-21T07:58:00+08:00","UpdateInterval":60,"SrcUpdateTime":"2026-12-21T07:55:00+08:00","SrcUpdateInterval":60,"AuthorityCode":"TRA","Count":3,
+"Alerts":[
+ {"AlertID":"A1","Title":"全線營運正常","Description":"","Status":1,"UpdateTime":"2026-12-21T07:58:00+08:00"},
+ {"AlertID":"A2","Title":"山線號誌故障","Description":"因號誌故障，山線部分列車延誤約 20 分鐘。","Status":2,"Level":2,"Effect":"列車延誤","Reason":"號誌故障","Direction":2,
+  "Scope":{"LineSections":[{"LineID":"TL-M","StartingStationName":"竹南","EndingStationName":"豐原"}],"Trains":[{"TrainNo":"123"}]},
+  "StartTime":"2026-12-21T06:30:00+08:00","EndTime":"2026-12-21T12:00:00+08:00","PublishTime":"2026-12-21T06:40:00+08:00","UpdateTime":"2026-12-21T07:58:00+08:00"},
+ {"AlertID":"A3","Title":"昨日施工","Description":"已結束","Status":2,"StartTime":"2026-12-20T00:00:00+08:00","EndTime":"2026-12-20T05:00:00+08:00","UpdateTime":"2026-12-21T07:58:00+08:00"}
+]}

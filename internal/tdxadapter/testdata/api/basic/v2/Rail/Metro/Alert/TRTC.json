@@ -1,0 +1,4 @@
+{"UpdateTime":"2026-12-21T07:59:00+08:00","UpdateInterval":60,"SrcUpdateTime":"2026-12-21T07:59:00+08:00","SrcUpdateInterval":60,"AuthorityCode":"TRTC","Count":1,
+"Alerts":[{"AlertID":"M1","Title":"文湖線暫停營運","Description":"文湖線因設備異常暫停營運，請改搭接駁公車。","Status":0,"Level":1,"Effect":"暫停營運","Reason":"設備異常",
+  "Scope":{"Lines":[{"LineID":"BR","LineName":"文湖線"}],"LineSections":[],"Stations":[],"Routes":[],"Trains":[]},
+  "StartTime":"2026-12-21T07:40:00+08:00","PublishTime":"2026-12-21T07:45:00+08:00","UpdateTime":"2026-12-21T07:59:00+08:00"}]}
